@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-11-28
+# 🗞️ Daily Tech Digest — 2026-11-29
 
-> Top 10 stories from Hacker News & Lobsters · Generated 16:53 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 16:57 ICT
 
 ---
 
-1. Michael Nielsen took down his book on neural nets
+1. Audible removes download option for purchased audiobooks
 
-🔶 Hacker News · ⬆️ 535 points · 💬 330 comments · 👤 brandonb
+🔶 Hacker News · ⬆️ 1328 points · 💬 493 comments · 👤 DeepLogin
 
-A link to neuralnetworksanddeeplearning.com titled "Michael Nielsen took down his book on neural nets", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to consumerrights.wiki titled "Audible removes download option for purchased audiobooks", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50670757) · [Source](https://neuralnetworksanddeeplearning.com/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50676723) · [Source](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
 
-2. Credit card skimming scripts using WebRTC found on popular shopping sites
+2. Does Task Framing Change How Claude Code Works? A Preliminary Study
 
-🔶 Hacker News · ⬆️ 524 points · 💬 271 comments · 👤 scanr
+🔶 Hacker News · ⬆️ 966 points · 💬 381 comments · 👤 abedelez
 
-A link to infohawk.com titled "Credit card skimming scripts using WebRTC found on popular shopping sites", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to xinyadu.github.io titled "Does Task Framing Change How Claude Code Works? A Preliminary Study", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50668145) · [Source](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
+[Discuss on HN](https://news.ycombinator.com/item?id=50676390) · [Source](https://xinyadu.github.io/blog/claude-code-sabotage.html)
 
-3. GPT 6.2 Astra Solves a Historical Mystery
+3. Silently degrading the model's capabilities is sabotage
 
-🔶 Hacker News · ⬆️ 445 points · 💬 282 comments · 👤 dr_red_dog
+🔶 Hacker News · ⬆️ 837 points · 💬 340 comments · 👤 tosh
 
-A link to generativehistory.substack.com titled "GPT 6.2 Astra Solves a Historical Mystery", a popular story on the front page, drawing significant discussion.
+A link to twitter.com titled "Silently degrading the model's capabilities is sabotage", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50643158) · [Source](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
+[Discuss on HN](https://news.ycombinator.com/item?id=50678901) · [Source](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 
-4. Google's DeepCrossAttention achieves comparable model quality up to 3x faster
+4. Show HN: I made a tiny live replica of SFO
 
-🔶 Hacker News · ⬆️ 391 points · 💬 149 comments · 👤 ComputedCamp995
+🔶 Hacker News · ⬆️ 468 points · 💬 138 comments · 👤 eiiot
 
-A link to research.google titled "Google's DeepCrossAttention achieves comparable model quality up to 3x faster", a popular story on the front page, drawing significant discussion.
+A link to tinysfo.com titled "Show HN: I made a tiny live replica of SFO", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50672565) · [Source](https://research.google/blog/supercharging-transformer-residual-connections/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50681616) · [Source](https://tinysfo.com/)
 
-5. States sue SpaceX to stop Grok from generating child sex images, revenge porn
+5. Gmail "Send as" ends January 2027
 
-🔶 Hacker News · ⬆️ 383 points · 💬 232 comments · 👤 DeepLogin
+🔶 Hacker News · ⬆️ 429 points · 💬 234 comments · 👤 tombakerbuilds
 
-A link to oag.state.va.us titled "States sue SpaceX to stop Grok from generating child sex images, revenge porn", a popular story on the front page, drawing significant discussion.
+A link to emailfa.st titled "Gmail "Send as" ends January 2027", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50670855) · [Source](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)
+[Discuss on HN](https://news.ycombinator.com/item?id=50681509) · [Source](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 
-6. Show HN: bouncemarket – a live prediction market game for a bouncing ball
+6. The importance of understanding what the fuck is going on
 
-🔶 Hacker News · ⬆️ 373 points · 💬 126 comments · 👤 mday404
+🔶 Hacker News · ⬆️ 383 points · 💬 255 comments · 👤 notfried
 
-A link to bouncemarket.minhanhday.com titled "Show HN: bouncemarket – a live prediction market game for a bouncing ball", a popular story on the front page, drawing significant discussion.
+A link to blog.jsbarretto.com titled "The importance of understanding what the fuck is going on", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50667726) · [Source](https://bouncemarket.minhanhday.com/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50682381) · [Source](https://blog.jsbarretto.com/post/understanding)
 
-7. The Balatro Timeline
+7. PocketBase has moved off GitHub
 
-🔶 Hacker News · ⬆️ 363 points · 💬 82 comments · 👤 sheepscreek
+🔶 Hacker News · ⬆️ 316 points · 💬 142 comments · 👤 p2detar
 
-A link to localthunk.com titled "The Balatro Timeline", a popular story on the front page.
+A link to github.com titled "PocketBase has moved off GitHub", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50657346) · [Source](https://localthunk.com/blog/balatro-timeline-3aarh)
+[Discuss on HN](https://news.ycombinator.com/item?id=50682659) · [Source](https://github.com/pocketbase/pocketbase/issues/7872)
 
-8. Slow Ubuntu security response times
+8. Hard Drive pricing has gotten bad
 
-🦞 Lobsters · ⬆️ 124 points · 💬 29 comments · 👤 hanno
+🦞 Lobsters · ⬆️ 87 points · 💬 30 comments · 👤 drmorr
 
-A link to openwall.com titled "Slow Ubuntu security response times".
+A link to blog.ktz.me titled "Hard Drive pricing has gotten bad".
 
-[Discuss on Lobsters](https://lobste.rs/s/wzlzlh) · [Source](https://www.openwall.com/lists/oss-security/2026/11/25/9)
+[Discuss on Lobsters](https://lobste.rs/s/96gu7o) · [Source](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)
 
-9. Taking Email Back
+9. The State of Allocators in 2026 - Finally Stabilised
 
-🦞 Lobsters · ⬆️ 88 points · 💬 45 comments · 👤 lim
+🦞 Lobsters · ⬆️ 67 points · 💬 2 comments · 👤 fanf
 
-A link to linux-magazine.com titled "Taking Email Back".
+A link to cetra3.github.io titled "The State of Allocators in 2026 - Finally Stabilised".
 
-[Discuss on Lobsters](https://lobste.rs/s/afxeri) · [Source](http://www.linux-magazine.com/Online/Features/Taking-Email-Back)
+[Discuss on Lobsters](https://lobste.rs/s/u746hs) · [Source](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 
-10. Garage v2.6.0 released with web admin, v1.x EoL & other news
+10. Objections to .php application being published on ICANN site
 
-🦞 Lobsters · ⬆️ 63 points · 💬 4 comments · 👤 armael
+🦞 Lobsters · ⬆️ 60 points · 💬 19 comments · 👤 misty
 
-A link to garagehq.deuxfleurs.fr titled "Garage v2.6.0 released with web admin, v1.x EoL & other news".
+A link to pub.roddie.digital titled "Objections to .php application being published on ICANN site".
 
-[Discuss on Lobsters](https://lobste.rs/s/2gfpu3) · [Source](https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/)
+[Discuss on Lobsters](https://lobste.rs/s/d0phlt) · [Source](https://pub.roddie.digital/3n3aavxi6hc2g)
 
-*daily-tech-digest · MileFisher · 2026-11-28T09:53:55.221Z*
+*daily-tech-digest · MileFisher · 2026-11-29T09:57:00.793Z*

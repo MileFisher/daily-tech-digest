@@ -1,145 +1,145 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "id": "item?id=50670757",
+      "id": "item?id=50676723",
       "title": {
-        "en": "Michael Nielsen took down his book on neural nets",
-        "my": "မိုက်ကယ် နေးလ်ဆင်က သူ၏ အာရုံကြောကွန်ရက်များဆိုင်ရာ စာအုပ်ကို ဖယ်ရှားလိုက်သည်။"
+        "en": "Audible removes download option for purchased audiobooks",
+        "my": "Audible သည် ဝယ်ယူထားသော အသံဖိုင်စာအုပ်များအတွက် ဒေါင်းလုဒ်ရွေးချယ်မှုကို ဖယ်ရှားလိုက်ပါသည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 535,
-      "comments": 330,
-      "author": "brandonb",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50670757"
+      "score": 1328,
+      "comments": 493,
+      "author": "DeepLogin",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "discussUrl": "https://news.ycombinator.com/item?id=50676723"
     },
     {
-      "id": "item?id=50668145",
+      "id": "item?id=50676390",
       "title": {
-        "en": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-        "my": "လူကြိုက်များသောစျေးဝယ်ဝက်ဘ်ဆိုက်များတွင် WebRTC ကို အသုံးပြု၍ ခရက်ဒစ်ကတ် အချက်အလက်ခိုးယူသည့် စခရစ်ပတ်များ တွေ့ရှိ"
+        "en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "my": "တာဝန်ပုံစံချခြင်းသည် Claude Code ၏ လုပ်ဆောင်ပုံကို ပြောင်းလဲစေပါသလား။ ရှေ့ပြေးလေ့လာမှုတစ်ခု"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 524,
-      "comments": 271,
-      "author": "scanr",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "discussUrl": "https://news.ycombinator.com/item?id=50668145"
+      "score": 966,
+      "comments": 381,
+      "author": "abedelez",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50676390"
     },
     {
-      "id": "item?id=50643158",
+      "id": "item?id=50678901",
       "title": {
-        "en": "GPT 6.2 Astra Solves a Historical Mystery",
-        "my": "GPT 6.2 Astra သည် သမိုင်းဝင်လျှို့ဝှက်ချက်တစ်ခုကို ဖြေရှင်းပေးသည်"
+        "en": "Silently degrading the model's capabilities is sabotage",
+        "my": "ပုံစံ၏ စွမ်းရည်များကို တိတ်တဆိတ် ကျဆင်းစေခြင်းသည် ပျက်စီးစေခြင်းပင် ဖြစ်သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 445,
-      "comments": 282,
-      "author": "dr_red_dog",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "discussUrl": "https://news.ycombinator.com/item?id=50643158"
+      "score": 837,
+      "comments": 340,
+      "author": "tosh",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "discussUrl": "https://news.ycombinator.com/item?id=50678901"
     },
     {
-      "id": "item?id=50672565",
+      "id": "item?id=50681616",
       "title": {
-        "en": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "my": "Google ၏ DeepCrossAttention သည် 3x အထိ ပိုမိုမြန်ဆန်စွာ နှိုင်းယှဉ်နိုင်သော မော်ဒယ်အရည်အသွေးကို ရရှိစေသည်"
+        "en": "Show HN: I made a tiny live replica of SFO",
+        "my": "HN ကိုပြပါ- ကျွန်ုပ်သည် SFO ၏ သေးငယ်သော တိုက်ရိုက်ပုံစံကို ပြုလုပ်ခဲ့ပါသည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 391,
-      "comments": 149,
-      "author": "ComputedCamp995",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50672565"
+      "score": 468,
+      "comments": 138,
+      "author": "eiiot",
+      "url": "https://tinysfo.com/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50681616"
     },
     {
-      "id": "item?id=50670855",
+      "id": "item?id=50681509",
       "title": {
-        "en": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-        "my": "SpaceX သည် Grok မှ ကလေးလိင်ပိုင်းဆိုင်ရာပုံရိပ်များ၊ လက်စားချေအပျော်ပုံများ ထုတ်လုပ်ခြင်းကို ရပ်တန့်ရန် တရားစွဲဆိုသည်"
+        "en": "Gmail \"Send as\" ends January 2027",
+        "my": "Gmail \"ဤအမည်ဖြင့် ပေးပို့ပါ\" လုပ်ဆောင်ချက်သည် ဇန်နဝါရီလ 2027 တွင် ရပ်ဆိုင်းပါမည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 429,
+      "comments": 234,
+      "author": "tombakerbuilds",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "discussUrl": "https://news.ycombinator.com/item?id=50681509"
+    },
+    {
+      "id": "item?id=50682381",
+      "title": {
+        "en": "The importance of understanding what the fuck is going on",
+        "my": "ဘာတွေဖြစ်နေလဲဆိုတာကို နားလည်ဖို့ အရေးကြီးပုံ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
       "score": 383,
-      "comments": 232,
-      "author": "DeepLogin",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "discussUrl": "https://news.ycombinator.com/item?id=50670855"
+      "comments": 255,
+      "author": "notfried",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "discussUrl": "https://news.ycombinator.com/item?id=50682381"
     },
     {
-      "id": "item?id=50667726",
+      "id": "item?id=50682659",
       "title": {
-        "en": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-        "my": "HN ကိုပြပါ- bouncemarket – ခုန်နေသော ဘောလုံးတစ်ခုအတွက် တိုက်ရိုက်ခန့်မှန်းမှုဈေးကွက်ဂိမ်း"
+        "en": "PocketBase has moved off GitHub",
+        "my": "PocketBase သည် GitHub မှ ရွှေ့ပြောင်းသွားပါပြီ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 373,
-      "comments": 126,
-      "author": "mday404",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50667726"
+      "score": 316,
+      "comments": 142,
+      "author": "p2detar",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "discussUrl": "https://news.ycombinator.com/item?id=50682659"
     },
     {
-      "id": "item?id=50657346",
+      "id": "96gu7o",
       "title": {
-        "en": "The Balatro Timeline",
-        "my": "Balatro အချိန်ဇယား"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 363,
-      "comments": 82,
-      "author": "sheepscreek",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "discussUrl": "https://news.ycombinator.com/item?id=50657346"
-    },
-    {
-      "id": "wzlzlh",
-      "title": {
-        "en": "Slow Ubuntu security response times",
-        "my": "နှေးကွေးသော Ubuntu လုံခြုံရေး တုံ့ပြန်မှု အချိန်များ"
+        "en": "Hard Drive pricing has gotten bad",
+        "my": "ဟာ့ဒ်ဒရိုက် စျေးနှုန်းများမှာ မကောင်းတော့ပါ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 124,
-      "comments": 29,
-      "author": "hanno",
-      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
-      "discussUrl": "https://lobste.rs/s/wzlzlh"
+      "score": 87,
+      "comments": 30,
+      "author": "drmorr",
+      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
+      "discussUrl": "https://lobste.rs/s/96gu7o"
     },
     {
-      "id": "afxeri",
+      "id": "u746hs",
       "title": {
-        "en": "Taking Email Back",
-        "my": "အီးမေးလ်ကို ပြန်ယူခြင်း"
+        "en": "The State of Allocators in 2026 - Finally Stabilised",
+        "my": "2026 ခုနှစ်တွင် ရင်းနှီးမြှုပ်နှံမှုစီမံခန့်ခွဲသူများ၏ အခြေအနေ - နောက်ဆုံးတွင် တည်ငြိမ်လာပြီ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 88,
-      "comments": 45,
-      "author": "lim",
-      "url": "http://www.linux-magazine.com/Online/Features/Taking-Email-Back",
-      "discussUrl": "https://lobste.rs/s/afxeri"
+      "score": 67,
+      "comments": 2,
+      "author": "fanf",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "discussUrl": "https://lobste.rs/s/u746hs"
     },
     {
-      "id": "2gfpu3",
+      "id": "d0phlt",
       "title": {
-        "en": "Garage v2.6.0 released with web admin, v1.x EoL & other news",
-        "my": "Garage v2.6.0 ကို ဝဘ်အက်ဒ်မင်၊ v1.x EoL နှင့် အခြားသတင်းများဖြင့် ထုတ်ပြန်ခဲ့သည်"
+        "en": "Objections to .php application being published on ICANN site",
+        "my": ".php လျှောက်လွှာကို ICANN ဝက်ဘ်ဆိုက်တွင် ထုတ်ဝေခြင်းအပေါ် ကန့်ကွက်မှုများ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 63,
-      "comments": 4,
-      "author": "armael",
-      "url": "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/",
-      "discussUrl": "https://lobste.rs/s/2gfpu3"
+      "score": 60,
+      "comments": 19,
+      "author": "misty",
+      "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
+      "discussUrl": "https://lobste.rs/s/d0phlt"
     }
   ]
 }
