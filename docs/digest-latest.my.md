@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-11-29
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-11-30
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:57 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 18:12 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Audible သည် ဝယ်ယူထားသော အသံဖိုင်စာအုပ်များအတွက် ဒေါင်းလုဒ်ရွေးချယ်မှုကို ဖယ်ရှားလိုက်ပါသည်
+1. Why I can't sell you a €1 email inbox
 
-🔶 Hacker News · ⬆️ 1328 points · 💬 493 comments · 👤 DeepLogin
+🔶 Hacker News · ⬆️ 865 points · 💬 394 comments · 👤 amaccuish
 
-"Audible သည် ဝယ်ယူထားသော အသံဖိုင်စာအုပ်များအတွက် ဒေါင်းလုဒ်ရွေးချယ်ခွင့်ကို ဖယ်ရှားလိုက်သည်" ဟူသော ခေါင်းစဉ်ဖြင့် consumerrights.wiki သို့ လင့်ခ်တစ်ခု၊ ၎င်းသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
+A link to jannis.io titled "Why I can't sell you a €1 email inbox", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50676723) · [Source](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+[Discuss on HN](https://news.ycombinator.com/item?id=50690685) · [Source](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 
-2. တာဝန်ပုံစံချခြင်းသည် Claude Code ၏ လုပ်ဆောင်ပုံကို ပြောင်းလဲစေပါသလား။ ရှေ့ပြေးလေ့လာမှုတစ်ခု
+2. Banned from Google?
 
-🔶 Hacker News · ⬆️ 966 points · 💬 381 comments · 👤 abedelez
+🔶 Hacker News · ⬆️ 621 points · 💬 312 comments · 👤 ondas
 
-"တာဝန်သတ်မှတ်ပုံက Claude Code အလုပ်လုပ်ပုံကို ပြောင်းလဲစေသလား။ ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "ကနဦးလေ့လာမှု" နှင့်အတူ တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
+A link to bannedfromgoogle.com titled "Banned from Google?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50676390) · [Source](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50693315) · [Source](https://bannedfromgoogle.com/)
 
-3. ပုံစံ၏ စွမ်းရည်များကို တိတ်တဆိတ် ကျဆင်းစေခြင်းသည် ပျက်စီးစေခြင်းပင် ဖြစ်သည်
+3. Anthropic has made a major breakthrough in theoretical cryptanalysis
 
-🔶 Hacker News · ⬆️ 837 points · 💬 340 comments · 👤 tosh
+🔶 Hacker News · ⬆️ 467 points · 💬 404 comments · 👤 bifftastic
 
-twitter.com သို့ ချိတ်ဆက်ထားသည့် "မော်ဒယ်၏ စွမ်းရည်များကို တိတ်တိတ်ဆိတ်ဆိတ် ကျဆင်းစေခြင်းသည် ဖျက်ဆီးခြင်းပင်ဖြစ်သည်။" ဟူသော ခေါင်းစဉ်ပါ လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ အဆင့်အမြင့်ဆုံး သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး ဆွေးနွေးမှု စာကြောင်းများလည်း တက်ကြွစွာ ရှိနေပါသည်။
+A link to twitter.com titled "Anthropic has made a major breakthrough in theoretical cryptanalysis", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50678901) · [Source](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+[Discuss on HN](https://news.ycombinator.com/item?id=50691466) · [Source](https://twitter.com/AndrewCurran_/status/2127127873802911864)
 
-4. HN ကိုပြပါ- ကျွန်ုပ်သည် SFO ၏ သေးငယ်သော တိုက်ရိုက်ပုံစံကို ပြုလုပ်ခဲ့ပါသည်
+4. If you want failover to work well, use it often
 
-🔶 Hacker News · ⬆️ 468 points · 💬 138 comments · 👤 eiiot
+🔶 Hacker News · ⬆️ 431 points · 💬 114 comments · 👤 madflojo
 
-"Show HN: ကျွန်ုပ်သည် SFO ၏ သေးငယ်သော တိုက်ရိုက်ပုံစံကို ပြုလုပ်ခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ tinysfo.com သို့ လင့်ခ်တစ်ခုသည် အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်လျက်ရှိသည့် ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်သည်။
+A link to bencane.com titled "If you want failover to work well, use it often", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50681616) · [Source](https://tinysfo.com/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50689816) · [Source](https://bencane.com/posts/2026-11-25-failover-often/)
 
-5. Gmail "ဤအမည်ဖြင့် ပေးပို့ပါ" လုပ်ဆောင်ချက်သည် ဇန်နဝါရီလ 2027 တွင် ရပ်ဆိုင်းပါမည်
+5. Claude and I found a dwarf planet candidate
 
-🔶 Hacker News · ⬆️ 429 points · 💬 234 comments · 👤 tombakerbuilds
+🔶 Hacker News · ⬆️ 388 points · 💬 151 comments · 👤 nhatcher
 
-"Gmail "အဖြစ် ပေးပို့ပါ" လုပ်ဆောင်ချက်သည် ဇန်နဝါရီလ 2027 တွင် ရပ်ဆိုင်းသွားပါမည်" ဟု ခေါင်းစဉ်တပ်ထားသည့် emailfa.st သို့ လင့်ခ်တစ်ခုသည် အဆိုပါ သတင်းစာ၏ ပထမစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+A link to joshuawolk.com titled "Claude and I found a dwarf planet candidate", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50681509) · [Source](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+[Discuss on HN](https://news.ycombinator.com/item?id=50693649) · [Source](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 
-6. ဘာတွေဖြစ်နေလဲဆိုတာကို နားလည်ဖို့ အရေးကြီးပုံ
+6. The Math Behind Counter-Strike Surfing
 
-🔶 Hacker News · ⬆️ 383 points · 💬 255 comments · 👤 notfried
+🔶 Hacker News · ⬆️ 385 points · 💬 63 comments · 👤 v3gas
 
-"ဘာတွေဖြစ်နေလဲဆိုတာကို နားလည်ဖို့ အရေးကြီးပုံ" ခေါင်းစဉ်ပါ blog.jsbarretto.com သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်သည် ဆွေးနွေးမှုများစွာကို ဆွဲဆောင်ထားသည်။
+A link to healeycodes.com titled "The Math Behind Counter-Strike Surfing", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50682381) · [Source](https://blog.jsbarretto.com/post/understanding)
+[Discuss on HN](https://news.ycombinator.com/item?id=50665337) · [Source](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 
-7. PocketBase သည် GitHub မှ ရွှေ့ပြောင်းသွားပါပြီ
+7. Post-quantum encryption adoption
 
-🔶 Hacker News · ⬆️ 316 points · 💬 142 comments · 👤 p2detar
+🔶 Hacker News · ⬆️ 297 points · 💬 153 comments · 👤 mfiguiere
 
-"PocketBase သည် GitHub မှ ရွှေ့ပြောင်းသွားပြီ" ဟူသော ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ သတင်းသည် အိမ်စာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းဖြစ်ပြီး ဆွေးနွေးမှုများစွာကို ဆွဲဆောင်ထားသည်။
+A link to radar.cloudflare.com titled "Post-quantum encryption adoption", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50682659) · [Source](https://github.com/pocketbase/pocketbase/issues/7872)
+[Discuss on HN](https://news.ycombinator.com/item?id=50693569) · [Source](https://radar.cloudflare.com/post-quantum)
 
-8. ဟာ့ဒ်ဒရိုက် စျေးနှုန်းများမှာ မကောင်းတော့ပါ
+8. Post-quantum cryptography is breaking government censors
 
-🦞 Lobsters · ⬆️ 87 points · 💬 30 comments · 👤 drmorr
+🦞 Lobsters · ⬆️ 109 points · 💬 4 comments · 👤 xetera
 
-"ဟတ်ဒစ်ဒရိုက် ဈေးနှုန်းများ ဆိုးရွားလာပြီ" ခေါင်းစဉ်ပါ blog.ktz.me သို့ လင့်ခ်တစ်ခု။
+A link to xetera.dev titled "Post-quantum cryptography is breaking government censors".
 
-[Discuss on Lobsters](https://lobste.rs/s/96gu7o) · [Source](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)
+[Discuss on Lobsters](https://lobste.rs/s/jjotej) · [Source](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
 
-9. 2026 ခုနှစ်တွင် ရင်းနှီးမြှုပ်နှံမှုစီမံခန့်ခွဲသူများ၏ အခြေအနေ - နောက်ဆုံးတွင် တည်ငြိမ်လာပြီ
+9. Knuth: Moratorium on Bug Reports
 
-🦞 Lobsters · ⬆️ 67 points · 💬 2 comments · 👤 fanf
+🦞 Lobsters · ⬆️ 96 points · 💬 21 comments · 👤 reverendpaco
 
-"2026 ခုနှစ်တွင် ရန်ပုံငွေခွဲဝေသူများ၏ အခြေအနေ - နောက်ဆုံးတွင် တည်ငြိမ်သွားပြီ" ခေါင်းစဉ်ပါ cetra3.github.io သို့ လင့်ခ်တစ်ခု။
+A link to www-cs-faculty.stanford.edu titled "Knuth: Moratorium on Bug Reports".
 
-[Discuss on Lobsters](https://lobste.rs/s/u746hs) · [Source](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
+[Discuss on Lobsters](https://lobste.rs/s/xkvuyy) · [Source](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
 
-10. .php လျှောက်လွှာကို ICANN ဝက်ဘ်ဆိုက်တွင် ထုတ်ဝေခြင်းအပေါ် ကန့်ကွက်မှုများ
+10. Why I can't sell you a €1 email inbox
 
-🦞 Lobsters · ⬆️ 60 points · 💬 19 comments · 👤 misty
+🦞 Lobsters · ⬆️ 88 points · 💬 11 comments · 👤 ahobson
 
-"ICANN ဝက်ဘ်ဆိုက်ပေါ်တွင် .php လျှောက်လွှာကို ထုတ်ဝေခြင်းအပေါ် ကန့်ကွက်မှုများ" ခေါင်းစဉ်ပါ pub.roddie.digital သို့ လင့်ခ်တစ်ခု။
+A link to jannis.io titled "Why I can't sell you a €1 email inbox".
 
-[Discuss on Lobsters](https://lobste.rs/s/d0phlt) · [Source](https://pub.roddie.digital/3n3aavxi6hc2g)
+[Discuss on Lobsters](https://lobste.rs/s/foohpo) · [Source](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 
-*daily-tech-digest · MileFisher · 2026-11-29T09:57:00.793Z*
+*daily-tech-digest · MileFisher · 2026-11-30T11:12:46.171Z*

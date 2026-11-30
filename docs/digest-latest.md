@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-11-29
+# 🗞️ Daily Tech Digest — 2026-11-30
 
-> Top 10 stories from Hacker News & Lobsters · Generated 16:57 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 18:12 ICT
 
 ---
 
-1. Audible removes download option for purchased audiobooks
+1. Why I can't sell you a €1 email inbox
 
-🔶 Hacker News · ⬆️ 1328 points · 💬 493 comments · 👤 DeepLogin
+🔶 Hacker News · ⬆️ 865 points · 💬 394 comments · 👤 amaccuish
 
-A link to consumerrights.wiki titled "Audible removes download option for purchased audiobooks", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to jannis.io titled "Why I can't sell you a €1 email inbox", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50676723) · [Source](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+[Discuss on HN](https://news.ycombinator.com/item?id=50690685) · [Source](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 
-2. Does Task Framing Change How Claude Code Works? A Preliminary Study
+2. Banned from Google?
 
-🔶 Hacker News · ⬆️ 966 points · 💬 381 comments · 👤 abedelez
+🔶 Hacker News · ⬆️ 621 points · 💬 312 comments · 👤 ondas
 
-A link to xinyadu.github.io titled "Does Task Framing Change How Claude Code Works? A Preliminary Study", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to bannedfromgoogle.com titled "Banned from Google?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50676390) · [Source](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50693315) · [Source](https://bannedfromgoogle.com/)
 
-3. Silently degrading the model's capabilities is sabotage
+3. Anthropic has made a major breakthrough in theoretical cryptanalysis
 
-🔶 Hacker News · ⬆️ 837 points · 💬 340 comments · 👤 tosh
+🔶 Hacker News · ⬆️ 467 points · 💬 404 comments · 👤 bifftastic
 
-A link to twitter.com titled "Silently degrading the model's capabilities is sabotage", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to twitter.com titled "Anthropic has made a major breakthrough in theoretical cryptanalysis", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50678901) · [Source](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+[Discuss on HN](https://news.ycombinator.com/item?id=50691466) · [Source](https://twitter.com/AndrewCurran_/status/2127127873802911864)
 
-4. Show HN: I made a tiny live replica of SFO
+4. If you want failover to work well, use it often
 
-🔶 Hacker News · ⬆️ 468 points · 💬 138 comments · 👤 eiiot
+🔶 Hacker News · ⬆️ 431 points · 💬 114 comments · 👤 madflojo
 
-A link to tinysfo.com titled "Show HN: I made a tiny live replica of SFO", a popular story on the front page, drawing significant discussion.
+A link to bencane.com titled "If you want failover to work well, use it often", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50681616) · [Source](https://tinysfo.com/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50689816) · [Source](https://bencane.com/posts/2026-11-25-failover-often/)
 
-5. Gmail "Send as" ends January 2027
+5. Claude and I found a dwarf planet candidate
 
-🔶 Hacker News · ⬆️ 429 points · 💬 234 comments · 👤 tombakerbuilds
+🔶 Hacker News · ⬆️ 388 points · 💬 151 comments · 👤 nhatcher
 
-A link to emailfa.st titled "Gmail "Send as" ends January 2027", a popular story on the front page, drawing significant discussion.
+A link to joshuawolk.com titled "Claude and I found a dwarf planet candidate", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50681509) · [Source](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+[Discuss on HN](https://news.ycombinator.com/item?id=50693649) · [Source](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 
-6. The importance of understanding what the fuck is going on
+6. The Math Behind Counter-Strike Surfing
 
-🔶 Hacker News · ⬆️ 383 points · 💬 255 comments · 👤 notfried
+🔶 Hacker News · ⬆️ 385 points · 💬 63 comments · 👤 v3gas
 
-A link to blog.jsbarretto.com titled "The importance of understanding what the fuck is going on", a popular story on the front page, drawing significant discussion.
+A link to healeycodes.com titled "The Math Behind Counter-Strike Surfing", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50682381) · [Source](https://blog.jsbarretto.com/post/understanding)
+[Discuss on HN](https://news.ycombinator.com/item?id=50665337) · [Source](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 
-7. PocketBase has moved off GitHub
+7. Post-quantum encryption adoption
 
-🔶 Hacker News · ⬆️ 316 points · 💬 142 comments · 👤 p2detar
+🔶 Hacker News · ⬆️ 297 points · 💬 153 comments · 👤 mfiguiere
 
-A link to github.com titled "PocketBase has moved off GitHub", a popular story on the front page, drawing significant discussion.
+A link to radar.cloudflare.com titled "Post-quantum encryption adoption", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50682659) · [Source](https://github.com/pocketbase/pocketbase/issues/7872)
+[Discuss on HN](https://news.ycombinator.com/item?id=50693569) · [Source](https://radar.cloudflare.com/post-quantum)
 
-8. Hard Drive pricing has gotten bad
+8. Post-quantum cryptography is breaking government censors
 
-🦞 Lobsters · ⬆️ 87 points · 💬 30 comments · 👤 drmorr
+🦞 Lobsters · ⬆️ 109 points · 💬 4 comments · 👤 xetera
 
-A link to blog.ktz.me titled "Hard Drive pricing has gotten bad".
+A link to xetera.dev titled "Post-quantum cryptography is breaking government censors".
 
-[Discuss on Lobsters](https://lobste.rs/s/96gu7o) · [Source](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)
+[Discuss on Lobsters](https://lobste.rs/s/jjotej) · [Source](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
 
-9. The State of Allocators in 2026 - Finally Stabilised
+9. Knuth: Moratorium on Bug Reports
 
-🦞 Lobsters · ⬆️ 67 points · 💬 2 comments · 👤 fanf
+🦞 Lobsters · ⬆️ 96 points · 💬 21 comments · 👤 reverendpaco
 
-A link to cetra3.github.io titled "The State of Allocators in 2026 - Finally Stabilised".
+A link to www-cs-faculty.stanford.edu titled "Knuth: Moratorium on Bug Reports".
 
-[Discuss on Lobsters](https://lobste.rs/s/u746hs) · [Source](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
+[Discuss on Lobsters](https://lobste.rs/s/xkvuyy) · [Source](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
 
-10. Objections to .php application being published on ICANN site
+10. Why I can't sell you a €1 email inbox
 
-🦞 Lobsters · ⬆️ 60 points · 💬 19 comments · 👤 misty
+🦞 Lobsters · ⬆️ 88 points · 💬 11 comments · 👤 ahobson
 
-A link to pub.roddie.digital titled "Objections to .php application being published on ICANN site".
+A link to jannis.io titled "Why I can't sell you a €1 email inbox".
 
-[Discuss on Lobsters](https://lobste.rs/s/d0phlt) · [Source](https://pub.roddie.digital/3n3aavxi6hc2g)
+[Discuss on Lobsters](https://lobste.rs/s/foohpo) · [Source](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 
-*daily-tech-digest · MileFisher · 2026-11-29T09:57:00.793Z*
+*daily-tech-digest · MileFisher · 2026-11-30T11:12:46.171Z*

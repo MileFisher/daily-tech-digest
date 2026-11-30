@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "item?id=50690685",
+      "title": {
+        "en": "Why I can't sell you a €1 email inbox",
+        "my": "Why I can't sell you a €1 email inbox"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 865,
+      "comments": 394,
+      "author": "amaccuish",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50690685"
+    },
+    {
+      "id": "item?id=50693315",
+      "title": {
+        "en": "Banned from Google?",
+        "my": "Banned from Google?"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 621,
+      "comments": 312,
+      "author": "ondas",
+      "url": "https://bannedfromgoogle.com/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50693315"
+    },
+    {
+      "id": "item?id=50691466",
+      "title": {
+        "en": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "my": "Anthropic has made a major breakthrough in theoretical cryptanalysis"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 467,
+      "comments": 404,
+      "author": "bifftastic",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "discussUrl": "https://news.ycombinator.com/item?id=50691466"
+    },
+    {
+      "id": "item?id=50689816",
+      "title": {
+        "en": "If you want failover to work well, use it often",
+        "my": "If you want failover to work well, use it often"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 431,
+      "comments": 114,
+      "author": "madflojo",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50689816"
+    },
+    {
+      "id": "item?id=50693649",
+      "title": {
+        "en": "Claude and I found a dwarf planet candidate",
+        "my": "Claude and I found a dwarf planet candidate"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 388,
+      "comments": 151,
+      "author": "nhatcher",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "discussUrl": "https://news.ycombinator.com/item?id=50693649"
+    },
+    {
+      "id": "item?id=50665337",
+      "title": {
+        "en": "The Math Behind Counter-Strike Surfing",
+        "my": "The Math Behind Counter-Strike Surfing"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 385,
+      "comments": 63,
+      "author": "v3gas",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "discussUrl": "https://news.ycombinator.com/item?id=50665337"
+    },
+    {
+      "id": "item?id=50693569",
+      "title": {
+        "en": "Post-quantum encryption adoption",
+        "my": "Post-quantum encryption adoption"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 297,
+      "comments": 153,
+      "author": "mfiguiere",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "discussUrl": "https://news.ycombinator.com/item?id=50693569"
+    },
+    {
+      "id": "jjotej",
+      "title": {
+        "en": "Post-quantum cryptography is breaking government censors",
+        "my": "Post-quantum cryptography is breaking government censors"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 109,
+      "comments": 4,
+      "author": "xetera",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "discussUrl": "https://lobste.rs/s/jjotej"
+    },
+    {
+      "id": "xkvuyy",
+      "title": {
+        "en": "Knuth: Moratorium on Bug Reports",
+        "my": "Knuth: Moratorium on Bug Reports"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 96,
+      "comments": 21,
+      "author": "reverendpaco",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "discussUrl": "https://lobste.rs/s/xkvuyy"
+    },
+    {
+      "id": "foohpo",
+      "title": {
+        "en": "Why I can't sell you a €1 email inbox",
+        "my": "Why I can't sell you a €1 email inbox"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 88,
+      "comments": 11,
+      "author": "ahobson",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "discussUrl": "https://lobste.rs/s/foohpo"
+    }
+  ]
+}
