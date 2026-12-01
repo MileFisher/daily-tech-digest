@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "item?id=50707834",
+      "title": {
+        "en": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "my": "Lattice Cryptography နှင့်ပတ်သက်၍ Anthropic ၏ ရှာဖွေတွေ့ရှိချက်များအပေါ် ကနဦးအကဲဖြတ်ချက်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 779,
+      "comments": 423,
+      "author": "nwcs",
+      "url": "https://cirg.org/statements/1/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50707834"
+    },
+    {
+      "id": "item?id=50714945",
+      "title": {
+        "en": "Advent of Code 2026",
+        "my": "ကုဒ် 2026 ရောက်ရှိလာခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 666,
+      "comments": 296,
+      "author": "meffmadd",
+      "url": "https://adventofcode.com/2026",
+      "discussUrl": "https://news.ycombinator.com/item?id=50714945"
+    },
+    {
+      "id": "item?id=50707866",
+      "title": {
+        "en": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+        "my": "Best Buy က 4K UHD ဒစ်ခ်များကို စတိုးဆိုင်များ၏ ရောင်းပစ္စည်းပြထားသည့်နေရာများတွင် ပြန်လည်ထားရှိခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 648,
+      "comments": 494,
+      "author": "kartik147",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50707866"
+    },
+    {
+      "id": "item?id=50712373",
+      "title": {
+        "en": "Bob's Company",
+        "my": "ဘော့၏ ကုမ္ပဏီ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 451,
+      "comments": 252,
+      "author": "BerislavLopac",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50712373"
+    },
+    {
+      "id": "item?id=50714812",
+      "title": {
+        "en": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+        "my": "အတု Meta Ads Manager အက်ပ်များက App Store ပြန်လည်သုံးသပ်မှုကို ကျော်လွှားခဲ့ပြီး နှစ်ခုက Apple ၏ ထိပ်တန်းကြော်ငြာအဖြစ် လုပ်ဆောင်ခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 326,
+      "comments": 145,
+      "author": "itshusseinsaleh",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50714812"
+    },
+    {
+      "id": "item?id=50709211",
+      "title": {
+        "en": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+        "my": "ဆံပင်နီရောင်ရှိသူများသည် မေ့ဆေးခံနိုင်ရည်ရှိစေသည့် မျိုးရိုးဗီဇပြောင်းလဲမှုတစ်ခုနှင့် ဆက်စပ်နေသည် (2024)"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 293,
+      "comments": 173,
+      "author": "illidan1000",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "discussUrl": "https://news.ycombinator.com/item?id=50709211"
+    },
+    {
+      "id": "item?id=50713342",
+      "title": {
+        "en": "Goals don't work. Rely on your values",
+        "my": "ရည်မှန်းချက်တွေက အလုပ်မဖြစ်ပါဘူး။ သင့်တန်ဖိုးများကို အားကိုးပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 283,
+      "comments": 109,
+      "author": "adamci",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50713342"
+    },
+    {
+      "id": "bbo39t",
+      "title": {
+        "en": "Roc version 0.1.0, eight years in the making",
+        "my": "Roc ဗားရှင်း 0.1.0၊ ရှစ်နှစ်ကြာ ဖန်တီးမှု"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 174,
+      "comments": 50,
+      "author": "rtfeldman",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "discussUrl": "https://lobste.rs/s/bbo39t"
+    },
+    {
+      "id": "jjotej",
+      "title": {
+        "en": "Post-quantum cryptography is breaking government censors",
+        "my": "ကွမ်တမ်နောက်ပိုင်း ဂုဏ်သတင်းပျက်ပြားစေရေးနည်းပညာသည် အစိုးရစိစစ်ရေးသမားများကို ဖျက်ဆီးနေသည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 144,
+      "comments": 8,
+      "author": "xetera",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "discussUrl": "https://lobste.rs/s/jjotej"
+    },
+    {
+      "id": "foohpo",
+      "title": {
+        "en": "Why I can't sell you a €1 email inbox",
+        "my": "ကျွန်ုပ်အနေဖြင့် သင့်အား €1 တန် အီးမေးလ်အဝင်စာပုံးကို မရောင်းနိုင်သည့် အကြောင်းရင်း"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 142,
+      "comments": 30,
+      "author": "ahobson",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "discussUrl": "https://lobste.rs/s/foohpo"
+    }
+  ]
+}
