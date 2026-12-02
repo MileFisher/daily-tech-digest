@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
-      "id": "item?id=50707834",
+      "id": "item?id=50730738",
       "title": {
-        "en": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-        "my": "Lattice Cryptography နှင့်ပတ်သက်၍ Anthropic ၏ ရှာဖွေတွေ့ရှိချက်များအပေါ် ကနဦးအကဲဖြတ်ချက်"
+        "en": "NSA advises immediate transition to post-quantum cryptography",
+        "my": "NSA advises immediate transition to post-quantum cryptography"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 779,
-      "comments": 423,
-      "author": "nwcs",
-      "url": "https://cirg.org/statements/1/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50707834"
+      "score": 1489,
+      "comments": 836,
+      "author": "intunderflow",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50730738"
     },
     {
-      "id": "item?id=50714945",
+      "id": "item?id=50726701",
       "title": {
-        "en": "Advent of Code 2026",
-        "my": "ကုဒ် 2026 ရောက်ရှိလာခြင်း"
+        "en": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+        "my": "CellGemma – Model built to help accelerate discovery of new cancer therapies"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 666,
-      "comments": 296,
-      "author": "meffmadd",
-      "url": "https://adventofcode.com/2026",
-      "discussUrl": "https://news.ycombinator.com/item?id=50714945"
+      "score": 559,
+      "comments": 111,
+      "author": "estebandalelr",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50726701"
     },
     {
-      "id": "item?id=50707866",
+      "id": "item?id=50734452",
       "title": {
-        "en": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-        "my": "Best Buy က 4K UHD ဒစ်ခ်များကို စတိုးဆိုင်များ၏ ရောင်းပစ္စည်းပြထားသည့်နေရာများတွင် ပြန်လည်ထားရှိခြင်း"
+        "en": "What to Make of the NSA Advisory",
+        "my": "What to Make of the NSA Advisory"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 648,
-      "comments": 494,
-      "author": "kartik147",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50707866"
+      "score": 446,
+      "comments": 140,
+      "author": "jvdheyden",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50734452"
     },
     {
-      "id": "item?id=50712373",
+      "id": "item?id=50735572",
       "title": {
-        "en": "Bob's Company",
-        "my": "ဘော့၏ ကုမ္ပဏီ"
+        "en": "Anthropic and OpenAI should release their secret internal models",
+        "my": "Anthropic and OpenAI should release their secret internal models"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 451,
-      "comments": 252,
-      "author": "BerislavLopac",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50712373"
+      "score": 434,
+      "comments": 258,
+      "author": "jekude",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "discussUrl": "https://news.ycombinator.com/item?id=50735572"
     },
     {
-      "id": "item?id=50714812",
+      "id": "item?id=50736464",
       "title": {
-        "en": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-        "my": "အတု Meta Ads Manager အက်ပ်များက App Store ပြန်လည်သုံးသပ်မှုကို ကျော်လွှားခဲ့ပြီး နှစ်ခုက Apple ၏ ထိပ်တန်းကြော်ငြာအဖြစ် လုပ်ဆောင်ခဲ့သည်"
+        "en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "my": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 326,
-      "comments": 145,
-      "author": "itshusseinsaleh",
-      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50714812"
+      "score": 322,
+      "comments": 69,
+      "author": "cpach",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50736464"
     },
     {
-      "id": "item?id=50709211",
+      "id": "item?id=50732864",
       "title": {
-        "en": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-        "my": "ဆံပင်နီရောင်ရှိသူများသည် မေ့ဆေးခံနိုင်ရည်ရှိစေသည့် မျိုးရိုးဗီဇပြောင်းလဲမှုတစ်ခုနှင့် ဆက်စပ်နေသည် (2024)"
+        "en": "The end of freelance web development",
+        "my": "The end of freelance web development"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 293,
-      "comments": 173,
-      "author": "illidan1000",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-      "discussUrl": "https://news.ycombinator.com/item?id=50709211"
+      "score": 292,
+      "comments": 259,
+      "author": "vishnugupta",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "discussUrl": "https://news.ycombinator.com/item?id=50732864"
     },
     {
-      "id": "item?id=50713342",
+      "id": "item?id=50730556",
       "title": {
-        "en": "Goals don't work. Rely on your values",
-        "my": "ရည်မှန်းချက်တွေက အလုပ်မဖြစ်ပါဘူး။ သင့်တန်ဖိုးများကို အားကိုးပါ"
+        "en": "Nvidia partners with SpaceX to launch datacenters into space",
+        "my": "Nvidia partners with SpaceX to launch datacenters into space"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 283,
-      "comments": 109,
-      "author": "adamci",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50713342"
+      "score": 262,
+      "comments": 764,
+      "author": "jonbaer",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "discussUrl": "https://news.ycombinator.com/item?id=50730556"
     },
     {
-      "id": "bbo39t",
+      "id": "5kmyma",
       "title": {
-        "en": "Roc version 0.1.0, eight years in the making",
-        "my": "Roc ဗားရှင်း 0.1.0၊ ရှစ်နှစ်ကြာ ဖန်တီးမှု"
+        "en": "The Big List of Slop",
+        "my": "The Big List of Slop"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 174,
-      "comments": 50,
-      "author": "rtfeldman",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "discussUrl": "https://lobste.rs/s/bbo39t"
+      "score": 163,
+      "comments": 37,
+      "author": "ohrv",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "discussUrl": "https://lobste.rs/s/5kmyma"
     },
     {
-      "id": "jjotej",
+      "id": "pyhph5",
       "title": {
-        "en": "Post-quantum cryptography is breaking government censors",
-        "my": "ကွမ်တမ်နောက်ပိုင်း ဂုဏ်သတင်းပျက်ပြားစေရေးနည်းပညာသည် အစိုးရစိစစ်ရေးသမားများကို ဖျက်ဆီးနေသည်"
+        "en": "Take care redacting WebP images",
+        "my": "Take care redacting WebP images"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 144,
-      "comments": 8,
-      "author": "xetera",
-      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
-      "discussUrl": "https://lobste.rs/s/jjotej"
+      "score": 94,
+      "comments": 11,
+      "author": "thombles",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "discussUrl": "https://lobste.rs/s/pyhph5"
     },
     {
-      "id": "foohpo",
+      "id": "bmrool",
       "title": {
-        "en": "Why I can't sell you a €1 email inbox",
-        "my": "ကျွန်ုပ်အနေဖြင့် သင့်အား €1 တန် အီးမေးလ်အဝင်စာပုံးကို မရောင်းနိုင်သည့် အကြောင်းရင်း"
+        "en": "“…and the proof is checked in Lean”",
+        "my": "“…and the proof is checked in Lean”"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 142,
-      "comments": 30,
-      "author": "ahobson",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "discussUrl": "https://lobste.rs/s/foohpo"
+      "score": 76,
+      "comments": 22,
+      "author": "freddyb",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "discussUrl": "https://lobste.rs/s/bmrool"
     }
   ]
 }

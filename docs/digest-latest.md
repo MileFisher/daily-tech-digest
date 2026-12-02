@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-02
+# 🗞️ Daily Tech Digest — 2026-12-03
 
-> Top 10 stories from Hacker News & Lobsters · Generated 01:47 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 06:58 ICT
 
 ---
 
-1. Initial Assessment of Anthropic's Findings on Lattice Cryptography
+1. NSA advises immediate transition to post-quantum cryptography
 
-🔶 Hacker News · ⬆️ 779 points · 💬 423 comments · 👤 nwcs
+🔶 Hacker News · ⬆️ 1489 points · 💬 836 comments · 👤 intunderflow
 
-A link to cirg.org titled "Initial Assessment of Anthropic's Findings on Lattice Cryptography", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to nsa.gov titled "NSA advises immediate transition to post-quantum cryptography", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50707834) · [Source](https://cirg.org/statements/1/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50730738) · [Source](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
-2. Advent of Code 2026
+2. CellGemma – Model built to help accelerate discovery of new cancer therapies
 
-🔶 Hacker News · ⬆️ 666 points · 💬 296 comments · 👤 meffmadd
+🔶 Hacker News · ⬆️ 559 points · 💬 111 comments · 👤 estebandalelr
 
-A link to adventofcode.com titled "Advent of Code 2026", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to deepmind.google titled "CellGemma – Model built to help accelerate discovery of new cancer therapies", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50714945) · [Source](https://adventofcode.com/2026)
+[Discuss on HN](https://news.ycombinator.com/item?id=50726701) · [Source](https://deepmind.google/models/gemma/cellgemma/)
 
-3. Best Buy Putting 4K UHD Discs Back on Store Shelves
+3. What to Make of the NSA Advisory
 
-🔶 Hacker News · ⬆️ 648 points · 💬 494 comments · 👤 kartik147
+🔶 Hacker News · ⬆️ 446 points · 💬 140 comments · 👤 jvdheyden
 
-A link to mediaplaynews.com titled "Best Buy Putting 4K UHD Discs Back on Store Shelves", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to words.filippo.io titled "What to Make of the NSA Advisory", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50707866) · [Source](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50734452) · [Source](https://words.filippo.io/nsa-advisory/)
 
-4. Bob's Company
+4. Anthropic and OpenAI should release their secret internal models
 
-🔶 Hacker News · ⬆️ 451 points · 💬 252 comments · 👤 BerislavLopac
+🔶 Hacker News · ⬆️ 434 points · 💬 258 comments · 👤 jekude
 
-A link to lucumr.pocoo.org titled "Bob's Company", a popular story on the front page, drawing significant discussion.
+A link to dwarkesh.com titled "Anthropic and OpenAI should release their secret internal models", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50712373) · [Source](https://lucumr.pocoo.org/2026/11/28/bob/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50735572) · [Source](https://www.dwarkesh.com/p/no-internal-external-gap)
 
-5. Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad
+5. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
 
-🔶 Hacker News · ⬆️ 326 points · 💬 145 comments · 👤 itshusseinsaleh
+🔶 Hacker News · ⬆️ 322 points · 💬 69 comments · 👤 cpach
 
-A link to husseinsaleh.com titled "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad", a popular story on the front page, drawing significant discussion.
+A link to lists.zx2c4.com titled "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50714812) · [Source](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50736464) · [Source](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
-6. Red heads are linked to a mutation that makes them resistant to anesthesia (2024)
+6. The end of freelance web development
 
-🔶 Hacker News · ⬆️ 293 points · 💬 173 comments · 👤 illidan1000
+🔶 Hacker News · ⬆️ 292 points · 💬 259 comments · 👤 vishnugupta
 
-A link to health.clevelandclinic.org titled "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)", a popular story on the front page, drawing significant discussion.
+A link to marcarea.com titled "The end of freelance web development", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50709211) · [Source](https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia)
+[Discuss on HN](https://news.ycombinator.com/item?id=50732864) · [Source](https://marcarea.com/weblog/2026/11/04/ai-and-me)
 
-7. Goals don't work. Rely on your values
+7. Nvidia partners with SpaceX to launch datacenters into space
 
-🔶 Hacker News · ⬆️ 283 points · 💬 109 comments · 👤 adamci
+🔶 Hacker News · ⬆️ 262 points · 💬 764 comments · 👤 jonbaer
 
-A link to adam.ci titled "Goals don't work. Rely on your values", a popular story on the front page, drawing significant discussion.
+A link to nextplatform.com titled "Nvidia partners with SpaceX to launch datacenters into space", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50713342) · [Source](https://adam.ci/train/goals-do-not-work/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50730556) · [Source](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)
 
-8. Roc version 0.1.0, eight years in the making
+8. The Big List of Slop
 
-🦞 Lobsters · ⬆️ 174 points · 💬 50 comments · 👤 rtfeldman
+🦞 Lobsters · ⬆️ 163 points · 💬 37 comments · 👤 ohrv
 
-A link to rtfeldman.com titled "Roc version 0.1.0, eight years in the making".
+A link to ohadravid.github.io titled "The Big List of Slop".
 
-[Discuss on Lobsters](https://lobste.rs/s/bbo39t) · [Source](https://rtfeldman.com/roc-0.1.0)
+[Discuss on Lobsters](https://lobste.rs/s/5kmyma) · [Source](https://ohadravid.github.io/posts/2026-11-list-of-slop/)
 
-9. Post-quantum cryptography is breaking government censors
+9. Take care redacting WebP images
 
-🦞 Lobsters · ⬆️ 144 points · 💬 8 comments · 👤 xetera
+🦞 Lobsters · ⬆️ 94 points · 💬 11 comments · 👤 thombles
 
-A link to xetera.dev titled "Post-quantum cryptography is breaking government censors".
+A link to octet-stream.net titled "Take care redacting WebP images".
 
-[Discuss on Lobsters](https://lobste.rs/s/jjotej) · [Source](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
+[Discuss on Lobsters](https://lobste.rs/s/pyhph5) · [Source](https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html)
 
-10. Why I can't sell you a €1 email inbox
+10. “…and the proof is checked in Lean”
 
-🦞 Lobsters · ⬆️ 142 points · 💬 30 comments · 👤 ahobson
+🦞 Lobsters · ⬆️ 76 points · 💬 22 comments · 👤 freddyb
 
-A link to jannis.io titled "Why I can't sell you a €1 email inbox".
+A link to xenaproject.wordpress.com titled "“…and the proof is checked in Lean”".
 
-[Discuss on Lobsters](https://lobste.rs/s/foohpo) · [Source](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+[Discuss on Lobsters](https://lobste.rs/s/bmrool) · [Source](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
 
-*daily-tech-digest · MileFisher · 2026-12-01T18:47:51.560Z*
+*daily-tech-digest · MileFisher · 2026-12-02T23:58:47.206Z*
