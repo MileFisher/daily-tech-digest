@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-03
+# 🗞️ Daily Tech Digest — 2026-12-04
 
-> Top 10 stories from Hacker News & Lobsters · Generated 06:58 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 09:55 ICT
 
 ---
 
-1. NSA advises immediate transition to post-quantum cryptography
+1. Prelude 9B open European model
 
-🔶 Hacker News · ⬆️ 1489 points · 💬 836 comments · 👤 intunderflow
+🔶 Hacker News · ⬆️ 826 points · 💬 206 comments · 👤 magru
 
-A link to nsa.gov titled "NSA advises immediate transition to post-quantum cryptography", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to openeurollm.eu titled "Prelude 9B open European model", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50730738) · [Source](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50749376) · [Source](https://openeurollm.eu/blog/prelude-announcement)
 
-2. CellGemma – Model built to help accelerate discovery of new cancer therapies
+2. Cloudflare will be fully post-quantum in 2027
 
-🔶 Hacker News · ⬆️ 559 points · 💬 111 comments · 👤 estebandalelr
+🔶 Hacker News · ⬆️ 770 points · 💬 410 comments · 👤 jupenur
 
-A link to deepmind.google titled "CellGemma – Model built to help accelerate discovery of new cancer therapies", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to blog.cloudflare.com titled "Cloudflare will be fully post-quantum in 2027", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50726701) · [Source](https://deepmind.google/models/gemma/cellgemma/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50744609) · [Source](https://blog.cloudflare.com/project-quantum-leap/)
 
-3. What to Make of the NSA Advisory
+3. Rex is now available to everyone
 
-🔶 Hacker News · ⬆️ 446 points · 💬 140 comments · 👤 jvdheyden
+🔶 Hacker News · ⬆️ 685 points · 💬 241 comments · 👤 kylebarron
 
-A link to words.filippo.io titled "What to Make of the NSA Advisory", a popular story on the front page, drawing significant discussion.
+A link to superlogical.com titled "Rex is now available to everyone", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50734452) · [Source](https://words.filippo.io/nsa-advisory/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50749139) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
 
-4. Anthropic and OpenAI should release their secret internal models
+4. How far behind are open-weight models?
 
-🔶 Hacker News · ⬆️ 434 points · 💬 258 comments · 👤 jekude
+🔶 Hacker News · ⬆️ 544 points · 💬 446 comments · 👤 ModelForge
 
-A link to dwarkesh.com titled "Anthropic and OpenAI should release their secret internal models", a popular story on the front page, drawing significant discussion.
+A link to sebastianraschka.com titled "How far behind are open-weight models?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50735572) · [Source](https://www.dwarkesh.com/p/no-internal-external-gap)
+[Discuss on HN](https://news.ycombinator.com/item?id=50748168) · [Source](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
 
-5. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+5. MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model
 
-🔶 Hacker News · ⬆️ 322 points · 💬 69 comments · 👤 cpach
+🔶 Hacker News · ⬆️ 429 points · 💬 147 comments · 👤 cmrdporcupine
 
-A link to lists.zx2c4.com titled "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth", a popular story on the front page.
+A link to github.com titled "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50736464) · [Source](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50747624) · [Source](https://github.com/MiniMax-AI/MiniMax-M4)
 
-6. The end of freelance web development
+6. NixOS 26.11
 
-🔶 Hacker News · ⬆️ 292 points · 💬 259 comments · 👤 vishnugupta
+🔶 Hacker News · ⬆️ 408 points · 💬 172 comments · 👤 lostmsu
 
-A link to marcarea.com titled "The end of freelance web development", a popular story on the front page, drawing significant discussion.
+A link to nixos.org titled "NixOS 26.11", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50732864) · [Source](https://marcarea.com/weblog/2026/11/04/ai-and-me)
+[Discuss on HN](https://news.ycombinator.com/item?id=50751083) · [Source](https://nixos.org/blog/announcements/2026/nixos-2611/)
 
-7. Nvidia partners with SpaceX to launch datacenters into space
+7. Laravel for COBOL
 
-🔶 Hacker News · ⬆️ 262 points · 💬 764 comments · 👤 jonbaer
+🔶 Hacker News · ⬆️ 390 points · 💬 122 comments · 👤 choult
 
-A link to nextplatform.com titled "Nvidia partners with SpaceX to launch datacenters into space", a popular story on the front page, with an active discussion thread.
+A link to github.com titled "Laravel for COBOL", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50730556) · [Source](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)
+[Discuss on HN](https://news.ycombinator.com/item?id=50748433) · [Source](https://github.com/pihedy/laravel-cobol)
 
-8. The Big List of Slop
+8. NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security
 
-🦞 Lobsters · ⬆️ 163 points · 💬 37 comments · 👤 ohrv
+🦞 Lobsters · ⬆️ 171 points · 💬 107 comments · 👤 boramalper
 
-A link to ohadravid.github.io titled "The Big List of Slop".
+A link to nsa.gov titled "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security", drawing significant discussion.
 
-[Discuss on Lobsters](https://lobste.rs/s/5kmyma) · [Source](https://ohadravid.github.io/posts/2026-11-list-of-slop/)
+[Discuss on Lobsters](https://lobste.rs/s/ysw16u) · [Source](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
 9. Take care redacting WebP images
 
-🦞 Lobsters · ⬆️ 94 points · 💬 11 comments · 👤 thombles
+🦞 Lobsters · ⬆️ 119 points · 💬 16 comments · 👤 thombles
 
 A link to octet-stream.net titled "Take care redacting WebP images".
 
 [Discuss on Lobsters](https://lobste.rs/s/pyhph5) · [Source](https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html)
 
-10. “…and the proof is checked in Lean”
+10. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
 
-🦞 Lobsters · ⬆️ 76 points · 💬 22 comments · 👤 freddyb
+🦞 Lobsters · ⬆️ 83 points · 💬 6 comments · 👤 giffengrabber
 
-A link to xenaproject.wordpress.com titled "“…and the proof is checked in Lean”".
+A link to lists.zx2c4.com titled "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth".
 
-[Discuss on Lobsters](https://lobste.rs/s/bmrool) · [Source](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
+[Discuss on Lobsters](https://lobste.rs/s/mvjmqo) · [Source](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
-*daily-tech-digest · MileFisher · 2026-12-02T23:58:47.206Z*
+*daily-tech-digest · MileFisher · 2026-12-04T02:55:23.260Z*

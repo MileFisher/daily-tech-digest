@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "id": "item?id=50730738",
+      "id": "item?id=50749376",
       "title": {
-        "en": "NSA advises immediate transition to post-quantum cryptography",
-        "my": "NSA advises immediate transition to post-quantum cryptography"
+        "en": "Prelude 9B open European model",
+        "my": "Prelude 9B ဖွင့်ထားသော ဥရောပပုံစံ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1489,
-      "comments": 836,
-      "author": "intunderflow",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50730738"
+      "score": 826,
+      "comments": 206,
+      "author": "magru",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "discussUrl": "https://news.ycombinator.com/item?id=50749376"
     },
     {
-      "id": "item?id=50726701",
+      "id": "item?id=50744609",
       "title": {
-        "en": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-        "my": "CellGemma – Model built to help accelerate discovery of new cancer therapies"
+        "en": "Cloudflare will be fully post-quantum in 2027",
+        "my": "Cloudflare သည် ၂၀၂၇ ခုနှစ်တွင် ကွမ်တမ်လွန်အဆင့်သို့ အပြည့်အဝရောက်ရှိပါမည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 559,
-      "comments": 111,
-      "author": "estebandalelr",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50726701"
+      "score": 770,
+      "comments": 410,
+      "author": "jupenur",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50744609"
     },
     {
-      "id": "item?id=50734452",
+      "id": "item?id=50749139",
       "title": {
-        "en": "What to Make of the NSA Advisory",
-        "my": "What to Make of the NSA Advisory"
+        "en": "Rex is now available to everyone",
+        "my": "Rex ကို ယခုအခါ လူတိုင်းရရှိနိုင်ပါပြီ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 446,
-      "comments": 140,
-      "author": "jvdheyden",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50734452"
+      "score": 685,
+      "comments": 241,
+      "author": "kylebarron",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "discussUrl": "https://news.ycombinator.com/item?id=50749139"
     },
     {
-      "id": "item?id=50735572",
+      "id": "item?id=50748168",
       "title": {
-        "en": "Anthropic and OpenAI should release their secret internal models",
-        "my": "Anthropic and OpenAI should release their secret internal models"
+        "en": "How far behind are open-weight models?",
+        "my": "အဖွင့်အလေးချိန်မော်ဒယ်များသည် မည်မျှနောက်ကျနေသနည်း။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 434,
-      "comments": 258,
-      "author": "jekude",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "discussUrl": "https://news.ycombinator.com/item?id=50735572"
+      "score": 544,
+      "comments": 446,
+      "author": "ModelForge",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50748168"
     },
     {
-      "id": "item?id=50736464",
+      "id": "item?id=50747624",
       "title": {
-        "en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "my": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+        "en": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "my": "MiniMax-M4၊ ပွင့်လင်းသော အလေးချိန်ရှိသော၊ မူလအားဖြင့် ဘက်စုံသုံး Mixture-of-Experts မော်ဒယ်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 322,
-      "comments": 69,
-      "author": "cpach",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50736464"
+      "score": 429,
+      "comments": 147,
+      "author": "cmrdporcupine",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "discussUrl": "https://news.ycombinator.com/item?id=50747624"
     },
     {
-      "id": "item?id=50732864",
+      "id": "item?id=50751083",
       "title": {
-        "en": "The end of freelance web development",
-        "my": "The end of freelance web development"
+        "en": "NixOS 26.11",
+        "my": "NixOS 26.11"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 292,
-      "comments": 259,
-      "author": "vishnugupta",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "discussUrl": "https://news.ycombinator.com/item?id=50732864"
+      "score": 408,
+      "comments": 172,
+      "author": "lostmsu",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50751083"
     },
     {
-      "id": "item?id=50730556",
+      "id": "item?id=50748433",
       "title": {
-        "en": "Nvidia partners with SpaceX to launch datacenters into space",
-        "my": "Nvidia partners with SpaceX to launch datacenters into space"
+        "en": "Laravel for COBOL",
+        "my": "COBOL အတွက် Laravel"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 262,
-      "comments": 764,
-      "author": "jonbaer",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "discussUrl": "https://news.ycombinator.com/item?id=50730556"
+      "score": 390,
+      "comments": 122,
+      "author": "choult",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "discussUrl": "https://news.ycombinator.com/item?id=50748433"
     },
     {
-      "id": "5kmyma",
+      "id": "ysw16u",
       "title": {
-        "en": "The Big List of Slop",
-        "my": "The Big List of Slop"
+        "en": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+        "my": "အမျိုးသားလုံခြုံရေးကို ကာကွယ်ရန် NSA က ကွမ်တမ်ခေတ်လွန် ကုဒ်ဝှက်နည်းပညာသို့ ချက်ချင်းပြောင်းလဲရန် အကြံပြုထားသည်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 163,
-      "comments": 37,
-      "author": "ohrv",
-      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
-      "discussUrl": "https://lobste.rs/s/5kmyma"
+      "score": 171,
+      "comments": 107,
+      "author": "boramalper",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "discussUrl": "https://lobste.rs/s/ysw16u"
     },
     {
       "id": "pyhph5",
       "title": {
         "en": "Take care redacting WebP images",
-        "my": "Take care redacting WebP images"
+        "my": "WebP ရုပ်ပုံများကို ပြင်ဆင်ရာတွင် ဂရုစိုက်ပါ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 94,
-      "comments": 11,
+      "score": 119,
+      "comments": 16,
       "author": "thombles",
       "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
       "discussUrl": "https://lobste.rs/s/pyhph5"
     },
     {
-      "id": "bmrool",
+      "id": "mvjmqo",
       "title": {
-        "en": "“…and the proof is checked in Lean”",
-        "my": "“…and the proof is checked in Lean”"
+        "en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "my": "Post Quantum WireGuard၊ WireGuard v2၊ ဆက်လက်ဖြစ်ပေါ်နေသော AI ရှာဖွေတွေ့ရှိမှုများနှင့် အခြားအရာများ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 76,
-      "comments": 22,
-      "author": "freddyb",
-      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
-      "discussUrl": "https://lobste.rs/s/bmrool"
+      "score": 83,
+      "comments": 6,
+      "author": "giffengrabber",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "discussUrl": "https://lobste.rs/s/mvjmqo"
     }
   ]
 }
