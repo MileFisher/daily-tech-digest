@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "id": "item?id=50762585",
+      "title": {
+        "en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "my": "AI သည် NSA သိရှိထားသည့် ၂၀၁၅ ခုနှစ်မှစ၍ ခရစ်ပ္တိုဂရပ်ဖစ် တိုက်ခိုက်မှုတစ်ခုကို ပြန်လည်ရှာဖွေတွေ့ရှိခဲ့ပါသလား။"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 896,
+      "comments": 614,
+      "author": "cbeuw",
+      "url": "https://an.dywa.ng/ecc.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50762585"
+    },
+    {
+      "id": "item?id=50768834",
+      "title": {
+        "en": "My OpenAI Dot made a discovery without me asking",
+        "my": "ကျွန်ုပ် မမေးဘဲ ကျွန်ုပ်၏ OpenAI Dot က ရှာဖွေတွေ့ရှိမှုတစ်ခု ပြုလုပ်ခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 597,
+      "comments": 279,
+      "author": "maplet",
+      "url": "https://echo.ls/dots-cwc/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50768834"
+    },
+    {
+      "id": "item?id=50757517",
+      "title": {
+        "en": "Intellectual Debt After Generative AI",
+        "my": "ထုတ်လုပ်မှုဆိုင်ရာ AI အပြီးတွင် စိတ်ပိုင်းဆိုင်ရာ အကြွေး"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 585,
+      "comments": 396,
+      "author": "theanonymousone",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50757517"
+    },
+    {
+      "id": "item?id=50762368",
+      "title": {
+        "en": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "my": "CleanYourTV- Android TV နှင့် Google TV မှ ကြော်ငြာများနှင့် အသုံးမကျသော အက်ပ်များကို ဖယ်ရှားပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 520,
+      "comments": 177,
+      "author": "kls0e",
+      "url": "https://cleanyour.tv",
+      "discussUrl": "https://news.ycombinator.com/item?id=50762368"
+    },
+    {
+      "id": "item?id=50764235",
+      "title": {
+        "en": "Into which trinitarian heresy hath ye fallen?",
+        "my": "သင်တို့သည် မည်သည့် သုံးဘုံသဘောတရားဆိုင်ရာ အယူဝါဒမှားထဲသို့ ကျရောက်သွားကြပြီနည်း။"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 486,
+      "comments": 355,
+      "author": "rachelshu",
+      "url": "https://blesswrong.com",
+      "discussUrl": "https://news.ycombinator.com/item?id=50764235"
+    },
+    {
+      "id": "item?id=50767100",
+      "title": {
+        "en": "I just heard from a reliable source that ECC P-256 was broken",
+        "my": "ECC P-256 ကို ဖေါက်ထုတ်နိုင်ခဲ့ကြောင်း ယုံကြည်ရသော သတင်းရင်းမြစ်တစ်ခုမှ ကျွန်ုပ်方 acaba de ouvir"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 434,
+      "comments": 189,
+      "author": "arto",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50767100"
+    },
+    {
+      "id": "item?id=50764475",
+      "title": {
+        "en": "Claude still falls for old jailbreak exploits",
+        "my": "Claude သည် အကျဉ်းထောင်မှ ထွက်ပြေးမှုဆိုင်ရာ အသုံးချမှုဟောင်းများအတွက် ယခုတိုင် အသုံးချနေဆဲဖြစ်သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 367,
+      "comments": 214,
+      "author": "speckx",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "discussUrl": "https://news.ycombinator.com/item?id=50764475"
+    },
+    {
+      "id": "pqbxd3",
+      "title": {
+        "en": "NixOS 26.11 released",
+        "my": "NixOS 26.11 ကို ထုတ်ပြန်ခဲ့သည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 100,
+      "comments": 13,
+      "author": "hugoarnal",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "discussUrl": "https://lobste.rs/s/pqbxd3"
+    },
+    {
+      "id": "hfgpx2",
+      "title": {
+        "en": "Rex is now available to everyone",
+        "my": "Rex ကို ယခုအခါ လူတိုင်းရရှိနိုင်ပါပြီ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 85,
+      "comments": 109,
+      "author": "philocalyst",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "discussUrl": "https://lobste.rs/s/hfgpx2"
+    },
+    {
+      "id": "xibh7v",
+      "title": {
+        "en": "Post-Quantum GitHub SSH",
+        "my": "ကွမ်တမ်နောက်ပိုင်း GitHub SSH"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 79,
+      "comments": 16,
+      "author": "pmbauer",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "discussUrl": "https://lobste.rs/s/xibh7v"
+    }
+  ]
+}

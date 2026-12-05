@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-04
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-05
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 09:55 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 17:19 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Prelude 9B ဖွင့်ထားသော ဥရောပပုံစံ
+1. AI သည် NSA သိရှိထားသည့် ၂၀၁၅ ခုနှစ်မှစ၍ ခရစ်ပ္တိုဂရပ်ဖစ် တိုက်ခိုက်မှုတစ်ခုကို ပြန်လည်ရှာဖွေတွေ့ရှိခဲ့ပါသလား။
 
-🔶 Hacker News · ⬆️ 826 points · 💬 206 comments · 👤 magru
+🔶 Hacker News · ⬆️ 896 points · 💬 614 comments · 👤 cbeuw
 
-အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "Prelude 9B open European model" ဟု ခေါင်းစဉ်တပ်ထားသော openeurollm.eu သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခု။
+"NSA က ၂၀၁၅ ခုနှစ်ကတည်းက သိရှိထားခဲ့သည့် ကုဒ်ဝှက်တိုက်ခိုက်မှုတစ်ခုကို AI က ပြန်လည်ရှာဖွေတွေ့ရှိခဲ့ပါသလား။" ဟူသည့် ခေါင်းစဉ်ပါ an.dywa.ng သို့ လင့်ခ်တစ်ခု၊ ၎င်းသည် ရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံးရရှိထားသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50749376) · [Source](https://openeurollm.eu/blog/prelude-announcement)
+[Discuss on HN](https://news.ycombinator.com/item?id=50762585) · [Source](https://an.dywa.ng/ecc.html)
 
-2. Cloudflare သည် ၂၀၂၇ ခုနှစ်တွင် ကွမ်တမ်လွန်အဆင့်သို့ အပြည့်အဝရောက်ရှိပါမည်
+2. ကျွန်ုပ် မမေးဘဲ ကျွန်ုပ်၏ OpenAI Dot က ရှာဖွေတွေ့ရှိမှုတစ်ခု ပြုလုပ်ခဲ့သည်
 
-🔶 Hacker News · ⬆️ 770 points · 💬 410 comments · 👤 jupenur
+🔶 Hacker News · ⬆️ 597 points · 💬 279 comments · 👤 maplet
 
-"Cloudflare သည် 2027 ခုနှစ်တွင် ကွမ်တမ်လွန်အဆင့်သို့ အပြည့်အဝရောက်ရှိပါမည်" ဟူသော ခေါင်းစဉ်ပါ blog.cloudflare.com သို့ လင့်ခ်တစ်ခု၊ ၎င်းသည် ရှေ့စာမျက်နှာရှိ အမှတ်အများဆုံးရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုပြုနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
+"ကျွန်ုပ် မမေးဘဲ ကျွန်ုပ်၏ OpenAI Dot က ရှာဖွေတွေ့ရှိမှုတစ်ခု ပြုလုပ်ခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ echo.ls သို့ လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50744609) · [Source](https://blog.cloudflare.com/project-quantum-leap/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50768834) · [Source](https://echo.ls/dots-cwc/)
 
-3. Rex ကို ယခုအခါ လူတိုင်းရရှိနိုင်ပါပြီ
+3. ထုတ်လုပ်မှုဆိုင်ရာ AI အပြီးတွင် စိတ်ပိုင်းဆိုင်ရာ အကြွေး
 
-🔶 Hacker News · ⬆️ 685 points · 💬 241 comments · 👤 kylebarron
+🔶 Hacker News · ⬆️ 585 points · 💬 396 comments · 👤 theanonymousone
 
-"Rex သည် ယခုအခါ လူတိုင်းအတွက် ရရှိနိုင်ပြီ" ဟူသော ခေါင်းစဉ်ပါ superlogical.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိထားသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု ပါဝင်သည့် "Generative AI နောက်ပိုင်းတွင် ပညာရပ်ဆိုင်ရာ အကြွေး" ခေါင်းစဉ်ပါ noemamag.com သို့ ချိတ်ဆက်သည့် လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50749139) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
+[Discuss on HN](https://news.ycombinator.com/item?id=50757517) · [Source](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
 
-4. အဖွင့်အလေးချိန်မော်ဒယ်များသည် မည်မျှနောက်ကျနေသနည်း။
+4. CleanYourTV- Android TV နှင့် Google TV မှ ကြော်ငြာများနှင့် အသုံးမကျသော အက်ပ်များကို ဖယ်ရှားပါ
 
-🔶 Hacker News · ⬆️ 544 points · 💬 446 comments · 👤 ModelForge
+🔶 Hacker News · ⬆️ 520 points · 💬 177 comments · 👤 kls0e
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခုရှိသည့် "Open-weight မော်ဒယ်များ မည်မျှနောက်ကျနေသနည်း။" ဟူသော ခေါင်းစဉ်ပါ sebastianraschka.com သို့ လင့်ခ်တစ်ခု။
+"CleanYourTV- Android TV နှင့် Google TV မှ ကြော်ငြာများနှင့် အသုံးမဝင်သော အက်ပ်များကို ဖယ်ရှားပါ" ဟူသော ခေါင်းစဉ်ဖြင့် cleanyour.tv သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ အဆင့်အမြင့်ဆုံး သတင်းတစ်ပုဒ်ဖြစ်ပြီး ဆွေးနွေးမှုများစွာကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50748168) · [Source](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50762368) · [Source](https://cleanyour.tv)
 
-5. MiniMax-M4၊ ပွင့်လင်းသော အလေးချိန်ရှိသော၊ မူလအားဖြင့် ဘက်စုံသုံး Mixture-of-Experts မော်ဒယ်
+5. သင်တို့သည် မည်သည့် သုံးဘုံသဘောတရားဆိုင်ရာ အယူဝါဒမှားထဲသို့ ကျရောက်သွားကြပြီနည်း။
 
-🔶 Hacker News · ⬆️ 429 points · 💬 147 comments · 👤 cmrdporcupine
+🔶 Hacker News · ⬆️ 486 points · 💬 355 comments · 👤 rachelshu
 
-"MiniMax-M4၊ ပွင့်လင်းသော အလေးချိန်ရှိသော၊ မူလအားဖြင့် ဘက်စုံလုပ်ဆောင်နိုင်သော Mixture-of-Experts မော်ဒယ်" ဟူသော ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ ခေါင်းစဉ်သည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+"သင်သည် မည်သည့် သုံးပါးပေါင်းတစ်ဆူ ဘာသာရေးအယူဝါဒမှားထဲသို့ ကျရောက်သွားပြီနည်း" ဟူသော ခေါင်းစဉ်ပါ blesswrong.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု၊ အဆိုပါလင့်ခ်သည် အဆိုပါဝက်ဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50747624) · [Source](https://github.com/MiniMax-AI/MiniMax-M4)
+[Discuss on HN](https://news.ycombinator.com/item?id=50764235) · [Source](https://blesswrong.com)
 
-6. NixOS 26.11
+6. ECC P-256 ကို ဖေါက်ထုတ်နိုင်ခဲ့ကြောင်း ယုံကြည်ရသော သတင်းရင်းမြစ်တစ်ခုမှ ကျွန်ုပ်方 acaba de ouvir
 
-🔶 Hacker News · ⬆️ 408 points · 💬 172 comments · 👤 lostmsu
+🔶 Hacker News · ⬆️ 434 points · 💬 189 comments · 👤 arto
 
-"NixOS 26.11" ဟု ခေါင်းစဉ်တပ်ထားသော nixos.org သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အဆိုပါဝက်ဘ်ဆိုက်၏ အရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+schneier.com သို့ "ကျွန်ုပ်သည် ECC P-256 ကို ဖေါက်ထုတ်နိုင်ခဲ့ကြောင်း ယုံကြည်စိတ်ချရသော အရင်းအမြစ်တစ်ခုမှ ကြားသိခဲ့ရသည်" ဟူသော ခေါင်းစဉ်ဖြင့် ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50751083) · [Source](https://nixos.org/blog/announcements/2026/nixos-2611/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50767100) · [Source](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
 
-7. COBOL အတွက် Laravel
+7. Claude သည် အကျဉ်းထောင်မှ ထွက်ပြေးမှုဆိုင်ရာ အသုံးချမှုဟောင်းများအတွက် ယခုတိုင် အသုံးချနေဆဲဖြစ်သည်
 
-🔶 Hacker News · ⬆️ 390 points · 💬 122 comments · 👤 choult
+🔶 Hacker News · ⬆️ 367 points · 💬 214 comments · 👤 speckx
 
-အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် အရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းဖြစ်သည့် "Laravel for COBOL" ခေါင်းစဉ်ပါရှိသော github.com သို့ လင့်ခ်တစ်ခု။
+"Claude သည် အကျဉ်းထောင်မှ လွတ်မြောက်ရန် အသုံးချမှုဟောင်းများကို ယခုတိုင် ယုံကြည်နေဆဲဖြစ်သည်" ဟူသော ခေါင်းစဉ်ပါ spectrum.ieee.org သို့ လင့်ခ်တစ်ခုဖြစ်ပြီး၊ ၎င်းသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာတွင် လူသိများသော သတင်းဖြစ်ကာ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50748433) · [Source](https://github.com/pihedy/laravel-cobol)
+[Discuss on HN](https://news.ycombinator.com/item?id=50764475) · [Source](https://spectrum.ieee.org/anthropic-ipo-security)
 
-8. အမျိုးသားလုံခြုံရေးကို ကာကွယ်ရန် NSA က ကွမ်တမ်ခေတ်လွန် ကုဒ်ဝှက်နည်းပညာသို့ ချက်ချင်းပြောင်းလဲရန် အကြံပြုထားသည်
+8. NixOS 26.11 ကို ထုတ်ပြန်ခဲ့သည်
 
-🦞 Lobsters · ⬆️ 171 points · 💬 107 comments · 👤 boramalper
+🦞 Lobsters · ⬆️ 100 points · 💬 13 comments · 👤 hugoarnal
 
-"အမျိုးသားလုံခြုံရေးကို ကာကွယ်ရန် ပိုစ့-ကွမ်တမ် ကုဒ်ဝှက်နည်းပညာသို့ ချက်ချင်းပြောင်းလဲရန် NSA မှ အကြံပြုချက်" ခေါင်းစဉ်ဖြင့် nsa.gov သို့ လင့်ခ်တစ်ခုသည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
+"NixOS 26.11 ထုတ်ဝေပြီ" ဟူသော ခေါင်းစဉ်ပါ nixos.org သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/ysw16u) · [Source](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+[Discuss on Lobsters](https://lobste.rs/s/pqbxd3) · [Source](https://nixos.org/blog/announcements/2026/nixos-2611/)
 
-9. WebP ရုပ်ပုံများကို ပြင်ဆင်ရာတွင် ဂရုစိုက်ပါ
+9. Rex ကို ယခုအခါ လူတိုင်းရရှိနိုင်ပါပြီ
 
-🦞 Lobsters · ⬆️ 119 points · 💬 16 comments · 👤 thombles
+🦞 Lobsters · ⬆️ 85 points · 💬 109 comments · 👤 philocalyst
 
-"WebP ရုပ်ပုံများကို ပြင်ဆင်ရာတွင် သတိထားပါ" ဟူသော ခေါင်းစဉ်ပါ octet-stream.net သို့ လင့်ခ်တစ်ခု။
+"Rex ကို ယခုအခါ လူတိုင်းရရှိနိုင်ပြီ" ဟူသော ခေါင်းစဉ်ပါ superlogical.com သို့ လင့်ခ်တစ်ခုသည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
 
-[Discuss on Lobsters](https://lobste.rs/s/pyhph5) · [Source](https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html)
+[Discuss on Lobsters](https://lobste.rs/s/hfgpx2) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
 
-10. Post Quantum WireGuard၊ WireGuard v2၊ ဆက်လက်ဖြစ်ပေါ်နေသော AI ရှာဖွေတွေ့ရှိမှုများနှင့် အခြားအရာများ
+10. ကွမ်တမ်နောက်ပိုင်း GitHub SSH
 
-🦞 Lobsters · ⬆️ 83 points · 💬 6 comments · 👤 giffengrabber
+🦞 Lobsters · ⬆️ 79 points · 💬 16 comments · 👤 pmbauer
 
-"ကွမ်တမ်ခေတ်လွန် WireGuard၊ WireGuard v2၊ ဆက်လက်ဖြစ်ပေါ်နေသော AI ရှာဖွေတွေ့ရှိမှုများနှင့် အခြားအရာများ" ဟူသော ခေါင်းစဉ်ပါ lists.zx2c4.com သို့ လင့်ခ်တစ်ခု။
+"Post-Quantum GitHub SSH" ဟု ခေါင်းစဉ်တပ်ထားသော bauer.codes သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/mvjmqo) · [Source](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+[Discuss on Lobsters](https://lobste.rs/s/xibh7v) · [Source](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
 
-*daily-tech-digest · MileFisher · 2026-12-04T02:55:23.260Z*
+*daily-tech-digest · MileFisher · 2026-12-05T10:19:24.935Z*

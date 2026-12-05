@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-04
+# 🗞️ Daily Tech Digest — 2026-12-05
 
-> Top 10 stories from Hacker News & Lobsters · Generated 09:55 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 17:19 ICT
 
 ---
 
-1. Prelude 9B open European model
+1. Did AI rediscover a cryptographic attack NSA had known since 2015?
 
-🔶 Hacker News · ⬆️ 826 points · 💬 206 comments · 👤 magru
+🔶 Hacker News · ⬆️ 896 points · 💬 614 comments · 👤 cbeuw
 
-A link to openeurollm.eu titled "Prelude 9B open European model", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to an.dywa.ng titled "Did AI rediscover a cryptographic attack NSA had known since 2015?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50749376) · [Source](https://openeurollm.eu/blog/prelude-announcement)
+[Discuss on HN](https://news.ycombinator.com/item?id=50762585) · [Source](https://an.dywa.ng/ecc.html)
 
-2. Cloudflare will be fully post-quantum in 2027
+2. My OpenAI Dot made a discovery without me asking
 
-🔶 Hacker News · ⬆️ 770 points · 💬 410 comments · 👤 jupenur
+🔶 Hacker News · ⬆️ 597 points · 💬 279 comments · 👤 maplet
 
-A link to blog.cloudflare.com titled "Cloudflare will be fully post-quantum in 2027", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to echo.ls titled "My OpenAI Dot made a discovery without me asking", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50744609) · [Source](https://blog.cloudflare.com/project-quantum-leap/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50768834) · [Source](https://echo.ls/dots-cwc/)
 
-3. Rex is now available to everyone
+3. Intellectual Debt After Generative AI
 
-🔶 Hacker News · ⬆️ 685 points · 💬 241 comments · 👤 kylebarron
+🔶 Hacker News · ⬆️ 585 points · 💬 396 comments · 👤 theanonymousone
 
-A link to superlogical.com titled "Rex is now available to everyone", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to noemamag.com titled "Intellectual Debt After Generative AI", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50749139) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
+[Discuss on HN](https://news.ycombinator.com/item?id=50757517) · [Source](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
 
-4. How far behind are open-weight models?
+4. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
 
-🔶 Hacker News · ⬆️ 544 points · 💬 446 comments · 👤 ModelForge
+🔶 Hacker News · ⬆️ 520 points · 💬 177 comments · 👤 kls0e
 
-A link to sebastianraschka.com titled "How far behind are open-weight models?", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to cleanyour.tv titled "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50748168) · [Source](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50762368) · [Source](https://cleanyour.tv)
 
-5. MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model
+5. Into which trinitarian heresy hath ye fallen?
 
-🔶 Hacker News · ⬆️ 429 points · 💬 147 comments · 👤 cmrdporcupine
+🔶 Hacker News · ⬆️ 486 points · 💬 355 comments · 👤 rachelshu
 
-A link to github.com titled "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model", a popular story on the front page, drawing significant discussion.
+A link to blesswrong.com titled "Into which trinitarian heresy hath ye fallen?", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50747624) · [Source](https://github.com/MiniMax-AI/MiniMax-M4)
+[Discuss on HN](https://news.ycombinator.com/item?id=50764235) · [Source](https://blesswrong.com)
 
-6. NixOS 26.11
+6. I just heard from a reliable source that ECC P-256 was broken
 
-🔶 Hacker News · ⬆️ 408 points · 💬 172 comments · 👤 lostmsu
+🔶 Hacker News · ⬆️ 434 points · 💬 189 comments · 👤 arto
 
-A link to nixos.org titled "NixOS 26.11", a popular story on the front page, drawing significant discussion.
+A link to schneier.com titled "I just heard from a reliable source that ECC P-256 was broken", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50751083) · [Source](https://nixos.org/blog/announcements/2026/nixos-2611/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50767100) · [Source](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
 
-7. Laravel for COBOL
+7. Claude still falls for old jailbreak exploits
 
-🔶 Hacker News · ⬆️ 390 points · 💬 122 comments · 👤 choult
+🔶 Hacker News · ⬆️ 367 points · 💬 214 comments · 👤 speckx
 
-A link to github.com titled "Laravel for COBOL", a popular story on the front page, drawing significant discussion.
+A link to spectrum.ieee.org titled "Claude still falls for old jailbreak exploits", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50748433) · [Source](https://github.com/pihedy/laravel-cobol)
+[Discuss on HN](https://news.ycombinator.com/item?id=50764475) · [Source](https://spectrum.ieee.org/anthropic-ipo-security)
 
-8. NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security
+8. NixOS 26.11 released
 
-🦞 Lobsters · ⬆️ 171 points · 💬 107 comments · 👤 boramalper
+🦞 Lobsters · ⬆️ 100 points · 💬 13 comments · 👤 hugoarnal
 
-A link to nsa.gov titled "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security", drawing significant discussion.
+A link to nixos.org titled "NixOS 26.11 released".
 
-[Discuss on Lobsters](https://lobste.rs/s/ysw16u) · [Source](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+[Discuss on Lobsters](https://lobste.rs/s/pqbxd3) · [Source](https://nixos.org/blog/announcements/2026/nixos-2611/)
 
-9. Take care redacting WebP images
+9. Rex is now available to everyone
 
-🦞 Lobsters · ⬆️ 119 points · 💬 16 comments · 👤 thombles
+🦞 Lobsters · ⬆️ 85 points · 💬 109 comments · 👤 philocalyst
 
-A link to octet-stream.net titled "Take care redacting WebP images".
+A link to superlogical.com titled "Rex is now available to everyone", drawing significant discussion.
 
-[Discuss on Lobsters](https://lobste.rs/s/pyhph5) · [Source](https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html)
+[Discuss on Lobsters](https://lobste.rs/s/hfgpx2) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
 
-10. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+10. Post-Quantum GitHub SSH
 
-🦞 Lobsters · ⬆️ 83 points · 💬 6 comments · 👤 giffengrabber
+🦞 Lobsters · ⬆️ 79 points · 💬 16 comments · 👤 pmbauer
 
-A link to lists.zx2c4.com titled "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth".
+A link to bauer.codes titled "Post-Quantum GitHub SSH".
 
-[Discuss on Lobsters](https://lobste.rs/s/mvjmqo) · [Source](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+[Discuss on Lobsters](https://lobste.rs/s/xibh7v) · [Source](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
 
-*daily-tech-digest · MileFisher · 2026-12-04T02:55:23.260Z*
+*daily-tech-digest · MileFisher · 2026-12-05T10:19:24.935Z*
