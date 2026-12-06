@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-05
+# 🗞️ Daily Tech Digest — 2026-12-06
 
-> Top 10 stories from Hacker News & Lobsters · Generated 17:19 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 16:59 ICT
 
 ---
 
-1. Did AI rediscover a cryptographic attack NSA had known since 2015?
+1. Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
-🔶 Hacker News · ⬆️ 896 points · 💬 614 comments · 👤 cbeuw
+🔶 Hacker News · ⬆️ 1102 points · 💬 738 comments · 👤 aghuang
 
-A link to an.dywa.ng titled "Did AI rediscover a cryptographic attack NSA had known since 2015?", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to anthropic.com titled "Joint statement from Anthropic and OpenAI on recent advances in cryptography", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50762585) · [Source](https://an.dywa.ng/ecc.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50775641) · [Source](https://www.anthropic.com/news/joint-statement-cryptography)
 
-2. My OpenAI Dot made a discovery without me asking
+2. Owls in Towels
 
-🔶 Hacker News · ⬆️ 597 points · 💬 279 comments · 👤 maplet
+🔶 Hacker News · ⬆️ 473 points · 💬 46 comments · 👤 jjgreen
 
-A link to echo.ls titled "My OpenAI Dot made a discovery without me asking", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to owlsintowels.org titled "Owls in Towels", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50768834) · [Source](https://echo.ls/dots-cwc/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50761662) · [Source](https://owlsintowels.org/)
 
-3. Intellectual Debt After Generative AI
+3. Mistral Vibe: The coding agent for chonky codebases
 
-🔶 Hacker News · ⬆️ 585 points · 💬 396 comments · 👤 theanonymousone
+🔶 Hacker News · ⬆️ 418 points · 💬 143 comments · 👤 doener
 
-A link to noemamag.com titled "Intellectual Debt After Generative AI", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to mistral.ai titled "Mistral Vibe: The coding agent for chonky codebases", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50757517) · [Source](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50774578) · [Source](https://mistral.ai/products/vibe/)
 
-4. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+4. The bitter lesson for agent memory
 
-🔶 Hacker News · ⬆️ 520 points · 💬 177 comments · 👤 kls0e
+🔶 Hacker News · ⬆️ 327 points · 💬 110 comments · 👤 tosh
 
-A link to cleanyour.tv titled "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to hatchery.build titled "The bitter lesson for agent memory", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50762368) · [Source](https://cleanyour.tv)
+[Discuss on HN](https://news.ycombinator.com/item?id=50779419) · [Source](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
-5. Into which trinitarian heresy hath ye fallen?
+5. Yes, P-256 is probably cooked
 
-🔶 Hacker News · ⬆️ 486 points · 💬 355 comments · 👤 rachelshu
+🔶 Hacker News · ⬆️ 323 points · 💬 171 comments · 👤 int08h
 
-A link to blesswrong.com titled "Into which trinitarian heresy hath ye fallen?", a popular story on the front page, with an active discussion thread.
+A link to int08h.com titled "Yes, P-256 is probably cooked", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50764235) · [Source](https://blesswrong.com)
+[Discuss on HN](https://news.ycombinator.com/item?id=50775795) · [Source](https://www.int08h.com/post/how-cooked-are-your-keys/)
 
-6. I just heard from a reliable source that ECC P-256 was broken
+6. OpenBridge, a modern standard for industrial UIs
 
-🔶 Hacker News · ⬆️ 434 points · 💬 189 comments · 👤 arto
+🔶 Hacker News · ⬆️ 316 points · 💬 65 comments · 👤 starkparker
 
-A link to schneier.com titled "I just heard from a reliable source that ECC P-256 was broken", a popular story on the front page, drawing significant discussion.
+A link to openbridge.no titled "OpenBridge, a modern standard for industrial UIs", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50767100) · [Source](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50778049) · [Source](https://www.openbridge.no)
 
-7. Claude still falls for old jailbreak exploits
+7. The need for at least a third mobile OS option
 
-🔶 Hacker News · ⬆️ 367 points · 💬 214 comments · 👤 speckx
+🔶 Hacker News · ⬆️ 274 points · 💬 191 comments · 👤 brazukadev
 
-A link to spectrum.ieee.org titled "Claude still falls for old jailbreak exploits", a popular story on the front page, drawing significant discussion.
+A link to blog.ovalerio.net titled "The need for at least a third mobile OS option", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50764475) · [Source](https://spectrum.ieee.org/anthropic-ipo-security)
+[Discuss on HN](https://news.ycombinator.com/item?id=50776982) · [Source](https://blog.ovalerio.net/archives/3359)
 
-8. NixOS 26.11 released
+8. Rex is now available to everyone
 
-🦞 Lobsters · ⬆️ 100 points · 💬 13 comments · 👤 hugoarnal
-
-A link to nixos.org titled "NixOS 26.11 released".
-
-[Discuss on Lobsters](https://lobste.rs/s/pqbxd3) · [Source](https://nixos.org/blog/announcements/2026/nixos-2611/)
-
-9. Rex is now available to everyone
-
-🦞 Lobsters · ⬆️ 85 points · 💬 109 comments · 👤 philocalyst
+🦞 Lobsters · ⬆️ 94 points · 💬 114 comments · 👤 philocalyst
 
 A link to superlogical.com titled "Rex is now available to everyone", drawing significant discussion.
 
 [Discuss on Lobsters](https://lobste.rs/s/hfgpx2) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
 
-10. Post-Quantum GitHub SSH
+9. My second-hand 5G router came with a Tailscale backdoor named after me
 
-🦞 Lobsters · ⬆️ 79 points · 💬 16 comments · 👤 pmbauer
+🦞 Lobsters · ⬆️ 87 points · 💬 27 comments · 👤 mtlynch
 
-A link to bauer.codes titled "Post-Quantum GitHub SSH".
+A link to blog.euhe.eu titled "My second-hand 5G router came with a Tailscale backdoor named after me".
 
-[Discuss on Lobsters](https://lobste.rs/s/xibh7v) · [Source](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
+[Discuss on Lobsters](https://lobste.rs/s/zr7ndo) · [Source](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
 
-*daily-tech-digest · MileFisher · 2026-12-05T10:19:24.935Z*
+10. Wax: A User-Friendly Syntax for WebAssembly
+
+🦞 Lobsters · ⬆️ 78 points · 💬 10 comments · 👤 rs86
+
+A link to tarides.com titled "Wax: A User-Friendly Syntax for WebAssembly".
+
+[Discuss on Lobsters](https://lobste.rs/s/qdmolf) · [Source](https://tarides.com/blog/2026-11-26-wax/)
+
+*daily-tech-digest · MileFisher · 2026-12-06T09:59:50.570Z*
