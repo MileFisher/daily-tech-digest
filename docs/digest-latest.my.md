@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-06
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-07
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:59 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 18:06 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. ကုဒ်ဝှက်နည်းပညာဆိုင်ရာ မကြာသေးမီက တိုးတက်မှုများနှင့် ပတ်သက်၍ Anthropic နှင့် OpenAI တို့၏ ပူးတွဲထုတ်ပြန်ချက်
+1. LLM UI အားနည်းချက်များနှင့် ၎င်းတို့ကို ရှောင်ရှားနည်း
 
-🔶 Hacker News · ⬆️ 1102 points · 💬 738 comments · 👤 aghuang
+🔶 Hacker News · ⬆️ 980 points · 💬 315 comments · 👤 supermatt
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "ကနဦးကုဒ်ရေးသားခြင်းဆိုင်ရာ မကြာသေးမီက တိုးတက်မှုများနှင့် ပတ်သက်၍ Anthropic နှင့် OpenAI တို့၏ ပူးတွဲထုတ်ပြန်ချက်" ခေါင်းစဉ်ပါ anthropic.com သို့ လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းတစ်ခု။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "LLM UI အားနည်းချက်များနှင့် ၎င်းတို့ကို ရှောင်ရှားနည်း" ခေါင်းစဉ်ပါ gist.github.com သို့ လင့်ခ်တစ်ခု၊ တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုနှင့်အတူ။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50775641) · [Source](https://www.anthropic.com/news/joint-statement-cryptography)
+[Discuss on HN](https://news.ycombinator.com/item?id=50783703) · [Source](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 
-2. ချည်ထည်များထဲရှိ ကြက်တူရွေးများ
+2. ပွင့်လင်းအရင်းအမြစ်မော်ဒယ်များကို သင်္ချာပညာရှင်များအတွက် ယုံကြည်စိတ်ချရသော သုတေသနလက်ထောက်များအဖြစ် ပြုလုပ်ခြင်း
 
-🔶 Hacker News · ⬆️ 473 points · 💬 46 comments · 👤 jjgreen
+🔶 Hacker News · ⬆️ 922 points · 💬 322 comments · 👤 iamjs
 
-"Owls in Towels" ခေါင်းစဉ်ပါ owlsintowels.org သို့ လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု ပါဝင်သည့် "ဂဏិតပညာရှင်များအတွက် အဖွင့်အရင်းအမြစ် မော်ဒယ်များကို ယုံကြည်စိတ်ချရသော သုတေသနလက်ထောက်များ ဖြစ်စေခြင်း" ခေါင်းစဉ်ပါ hy.tencent.ai သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50761662) · [Source](https://owlsintowels.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50784883) · [Source](https://hy.tencent.ai/research/hymath?langVersion=en)
 
-3. Mistral Vibe- အကြီးစားကုဒ်အခြေခံများအတွက် ကုဒ်ရေးသားခြင်းအေးဂျင့်
+3. လတ်နစ်သည် Nvidia စုံစမ်းစစ်ဆေးမှုများတွင် အလွန်များစွာ ကြားဝင်စွက်ဖက်ခဲ့သဖြင့် သူ့လက်ထောက်များသည် FBI သို့ သွားခဲ့ကြသည်
 
-🔶 Hacker News · ⬆️ 418 points · 💬 143 comments · 👤 doener
+🔶 Hacker News · ⬆️ 671 points · 💬 368 comments · 👤 cdrnsf
 
-"Mistral Vibe- ကြီးမားသောကုဒ်အခြေခံများအတွက် ကုဒ်ရေးသားရေး အေးဂျင့်" ဟု ခေါင်းစဉ်တပ်ထားသော mistral.ai သို့ လင့်ခ်တစ်ခု၊ ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်၊ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+ပထမစာမျက်နှာပေါ်ရှိ အဆင့်အမြင့်ဆုံး သတင်းဆောင်းပါးများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုများ ပြုလုပ်နေသည့် "Lutnick သည် Nvidia စုံစမ်းစစ်ဆေးမှုများတွင် အလွန်များစွာ ကြားဝင်စွက်ဖက်ခဲ့သဖြင့် သူ့လက်ထောက်များသည် FBI သို့ သွားရောက်ခဲ့သည်" ဟု ခေါင်းစဉ်တပ်ထားသည့် newrepublic.com သို့ ချိတ်ဆက်ထားသော လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50774578) · [Source](https://mistral.ai/products/vibe/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50787332) · [Source](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
 
 4. ကိုယ်စားလှယ်မှတ်ဉာဏ်အတွက် ခါးသီးသော သင်ခန်းစာ
 
-🔶 Hacker News · ⬆️ 327 points · 💬 110 comments · 👤 tosh
+🔶 Hacker News · ⬆️ 633 points · 💬 187 comments · 👤 tosh
 
-"အေးဂျင့်မှတ်ဉာဏ်အတွက် ခါးသီးသောသင်ခန်းစာ" ဟူသော ခေါင်းစဉ်ဖြင့် hatchery.build သို့ ချိတ်ဆက်ထားသည့် ချိတ်ဆက်မှုတစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "အေးဂျင့်မှတ်ဉာဏ်အတွက် ခါးသီးသော သင်ခန်းစာ" ခေါင်းစဉ်ပါ hatchery.build သို့ ချိတ်ဆက်မှုတစ်ခု။
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50779419) · [Source](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
-5. ဟုတ်ကဲ့၊ P-256 သည် ဖြစ်နိုင်ခြေအရ ပျက်စီးသွားပါပြီ
+5. ဇူးရစ်မြို့ရှိ ရှေ့နေရုံးတစ်ရုံး၏ ပြတင်းပေါက်ပေါ်ရှိ ကုဒ်ဝှက်စာကို ဖော်ထုတ်ခြင်း
 
-🔶 Hacker News · ⬆️ 323 points · 💬 171 comments · 👤 int08h
+🔶 Hacker News · ⬆️ 549 points · 💬 89 comments · 👤 thetrustworthy
 
-"ဟုတ်ပါတယ်၊ P-256 မှာ ဖြစ်နိုင်ခြေရှိတဲ့ ပြဿနာတစ်ခု ရှိပါတယ်" ဟူသော ခေါင်းစဉ်ပါရှိသည့် int08h.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အဆိုပါဝက်ဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
+ပထမစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်သော "ဇူရစ်မြို့ရှိ ရှေ့နေရုံးတစ်ရုံး၏ ပြတင်းပေါက်ပေါ်ရှိ ကုဒ်ဝှက်စာကို ဖေါက်ထုတ်ခြင်း" ခေါင်းစဉ်ပါ dogatekin.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50775795) · [Source](https://www.int08h.com/post/how-cooked-are-your-keys/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50785014) · [Source](https://www.dogatekin.com/blog/zurich-cryptogram/)
 
-6. OpenBridge၊ စက်မှုလုပ်ငန်းဆိုင်ရာ UI များအတွက် ခေတ်မီစံနှုန်းတစ်ခု
+6. Pelican Ride – စက်ဘီးစီးနေသော 3D ASCII ပေလီကန်ငှက်တစ်ကောင်ကို <pre>
 
-🔶 Hacker News · ⬆️ 316 points · 💬 65 comments · 👤 starkparker
+🔶 Hacker News · ⬆️ 512 points · 💬 105 comments · 👤 FiderHi
 
-"OpenBridge၊ စက်မှုလုပ်ငန်းဆိုင်ရာ UI များအတွက် ခေတ်မီစံနှုန်းတစ်ခု" ဟူသော ခေါင်းစဉ်ပါ openbridge.no သို့ လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
+"Pelican Ride – စက်ဘီးစီးနေသော 3D ASCII ပေလီကန်ငှက်တစ်ကောင်ကို တစ်ခုတည်းသော  ဖြင့် ရုပ်ပြထားသည်<pre>" ဟူသော ခေါင်းစဉ်ပါ chetaslua.github.io သို့ ချိတ်ဆက်မှုတစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50778049) · [Source](https://www.openbridge.no)
+[Discuss on HN](https://news.ycombinator.com/item?id=50790743) · [Source](https://chetaslua.github.io/pelican-ride/)
 
-7. အနည်းဆုံး တတိယမြောက် မိုဘိုင်း OS ရွေးချယ်စရာ လိုအပ်ချက်
+7. ကျွန်တော် မတော်တဆပဲ ပေါင်မုန့်သီးရည်ကို စိတ်ဝင်စားလာခဲ့တယ်
 
-🔶 Hacker News · ⬆️ 274 points · 💬 191 comments · 👤 brazukadev
+🔶 Hacker News · ⬆️ 464 points · 💬 306 comments · 👤 mcbobgorge
 
-"အနည်းဆုံး မိုဘိုင်း OS ရွေးချယ်စရာ တတိယတစ်ခု လိုအပ်ချက်" ခေါင်းစဉ်ဖြင့် blog.ovalerio.net သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ ခေါင်းစဉ်သည် ရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော ဇာတ်လမ်းတစ်ခုဖြစ်သည့် "ကျွန်ုပ်သည် ပေါင်မုန့်သီးရည်ကို မတော်တဆ စိတ်ဝင်စားလာခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ natewooding.com သို့ လင့်ခ်တစ်ခုနှင့်အတူ တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းများ။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50776982) · [Source](https://blog.ovalerio.net/archives/3359)
+[Discuss on HN](https://news.ycombinator.com/item?id=50716851) · [Source](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
 
-8. Rex ကို ယခုအခါ လူတိုင်းရရှိနိုင်ပါပြီ
+8. ကျွန်ုပ်၏ ဒုတိယအသုံးပြုသူ 5G ရောင်တာသည် ကျွန်ုပ်အမည်ဖြင့် မှည့်ထားသော Tailscale နောက်တံခါးတစ်ခုနှင့်အတူ ပါလာခဲ့သည်
 
-🦞 Lobsters · ⬆️ 94 points · 💬 114 comments · 👤 philocalyst
+🦞 Lobsters · ⬆️ 124 points · 💬 39 comments · 👤 mtlynch
 
-"Rex သည် ယခုအခါ လူတိုင်းရရှိနိုင်ပြီ" ဟူသော ခေါင်းစဉ်ပါ superlogical.com သို့ လင့်ခ်တစ်ခုသည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
-
-[Discuss on Lobsters](https://lobste.rs/s/hfgpx2) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
-
-9. ကျွန်ုပ်၏ ဒုတိယအသုံးပြု 5G ရူတာတွင် ကျွန်ုပ်အမည်ဖြင့် မှည့်ထားသော Tailscale နောက်တံခါးပါဝင်လာသည်
-
-🦞 Lobsters · ⬆️ 87 points · 💬 27 comments · 👤 mtlynch
-
-"ကျွန်ုပ်အမည်ကို အစွဲပြုထားသော Tailscale backdoor ပါဝင်သည့် ကျွန်ုပ်၏ ဒုတိယအသုံးပြု 5G ရောင်တာ" ခေါင်းစဉ်ပါ blog.euhe.eu သို့ လင့်ခ်တစ်ခု။
+"ကျွန်ုပ်အမည်ဖြင့် မှည့်ထားသော Tailscale backdoor ပါရှိသည့် ကျွန်ုပ်၏ ဒုတိယအဆင့် 5G ရောင်တာ" ခေါင်းစဉ်ပါ blog.euhe.eu သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on Lobsters](https://lobste.rs/s/zr7ndo) · [Source](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
 
-10. ဝက်စ်- ဝက်ဘ်အက်ဆင်ဘလီအတွက် အသုံးပြုရလွယ်ကူသော စာလုံးပေါင်းပုံစံ
+9. Minisign 2 ရောက်ရှိပါပြီ
 
-🦞 Lobsters · ⬆️ 78 points · 💬 10 comments · 👤 rs86
+🦞 Lobsters · ⬆️ 72 points · 💬 10 comments · 👤 trousers
 
-"Wax- WebAssembly အတွက် အသုံးပြုရလွယ်ကူသော ဝေါဟာရပုံစံ" ခေါင်းစဉ်ပါ tarides.com သို့ လင့်ခ်တစ်ခု။
+"Minisign 2 ရောက်ရှိပြီ" ဟူသော ခေါင်းစဉ်ပါ 00f.net သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/qdmolf) · [Source](https://tarides.com/blog/2026-11-26-wax/)
+[Discuss on Lobsters](https://lobste.rs/s/iczq80) · [Source](https://00f.net/2026/12/04/minisign2/)
 
-*daily-tech-digest · MileFisher · 2026-12-06T09:59:50.570Z*
+10. Nix အတွက် ရည်ရွယ်ချက်ရှိရှိ တည်ဆောက်ထားသော ဆော့ဖ်ဝဲ
+
+🦞 Lobsters · ⬆️ 60 points · 💬 16 comments · 👤 diktomat
+
+"Nix အတွက် ရည်ရွယ်ချက်ရှိရှိ တည်ဆောက်ထားသော ဆော့ဖ်ဝဲ" ခေါင်းစဉ်ပါ fzakaria.com သို့ လင့်ခ်တစ်ခု။
+
+[Discuss on Lobsters](https://lobste.rs/s/9brqxl) · [Source](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix)
+
+*daily-tech-digest · MileFisher · 2026-12-07T11:06:32.378Z*

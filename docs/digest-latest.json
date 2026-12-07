@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
-      "id": "item?id=50775641",
+      "id": "item?id=50783703",
       "title": {
-        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "my": "ကုဒ်ဝှက်နည်းပညာဆိုင်ရာ မကြာသေးမီက တိုးတက်မှုများနှင့် ပတ်သက်၍ Anthropic နှင့် OpenAI တို့၏ ပူးတွဲထုတ်ပြန်ချက်"
+        "en": "LLM UI smells and how to avoid them",
+        "my": "LLM UI အားနည်းချက်များနှင့် ၎င်းတို့ကို ရှောင်ရှားနည်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1102,
-      "comments": 738,
-      "author": "aghuang",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "discussUrl": "https://news.ycombinator.com/item?id=50775641"
+      "score": 980,
+      "comments": 315,
+      "author": "supermatt",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "discussUrl": "https://news.ycombinator.com/item?id=50783703"
     },
     {
-      "id": "item?id=50761662",
+      "id": "item?id=50784883",
       "title": {
-        "en": "Owls in Towels",
-        "my": "ချည်ထည်များထဲရှိ ကြက်တူရွေးများ"
+        "en": "Making open-source models reliable research assistants for mathematicians",
+        "my": "ပွင့်လင်းအရင်းအမြစ်မော်ဒယ်များကို သင်္ချာပညာရှင်များအတွက် ယုံကြည်စိတ်ချရသော သုတေသနလက်ထောက်များအဖြစ် ပြုလုပ်ခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 473,
-      "comments": 46,
-      "author": "jjgreen",
-      "url": "https://owlsintowels.org/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50761662"
+      "score": 922,
+      "comments": 322,
+      "author": "iamjs",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "discussUrl": "https://news.ycombinator.com/item?id=50784883"
     },
     {
-      "id": "item?id=50774578",
+      "id": "item?id=50787332",
       "title": {
-        "en": "Mistral Vibe: The coding agent for chonky codebases",
-        "my": "Mistral Vibe- အကြီးစားကုဒ်အခြေခံများအတွက် ကုဒ်ရေးသားခြင်းအေးဂျင့်"
+        "en": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+        "my": "လတ်နစ်သည် Nvidia စုံစမ်းစစ်ဆေးမှုများတွင် အလွန်များစွာ ကြားဝင်စွက်ဖက်ခဲ့သဖြင့် သူ့လက်ထောက်များသည် FBI သို့ သွားခဲ့ကြသည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 418,
-      "comments": 143,
-      "author": "doener",
-      "url": "https://mistral.ai/products/vibe/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50774578"
+      "score": 671,
+      "comments": 368,
+      "author": "cdrnsf",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "discussUrl": "https://news.ycombinator.com/item?id=50787332"
     },
     {
       "id": "item?id=50779419",
@@ -51,95 +51,95 @@
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 327,
-      "comments": 110,
+      "score": 633,
+      "comments": 187,
       "author": "tosh",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "discussUrl": "https://news.ycombinator.com/item?id=50779419"
     },
     {
-      "id": "item?id=50775795",
+      "id": "item?id=50785014",
       "title": {
-        "en": "Yes, P-256 is probably cooked",
-        "my": "ဟုတ်ကဲ့၊ P-256 သည် ဖြစ်နိုင်ခြေအရ ပျက်စီးသွားပါပြီ"
+        "en": "Cracking the cryptogram in a Zürich law firm's window",
+        "my": "ဇူးရစ်မြို့ရှိ ရှေ့နေရုံးတစ်ရုံး၏ ပြတင်းပေါက်ပေါ်ရှိ ကုဒ်ဝှက်စာကို ဖော်ထုတ်ခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 323,
-      "comments": 171,
-      "author": "int08h",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50775795"
+      "score": 549,
+      "comments": 89,
+      "author": "thetrustworthy",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50785014"
     },
     {
-      "id": "item?id=50778049",
+      "id": "item?id=50790743",
       "title": {
-        "en": "OpenBridge, a modern standard for industrial UIs",
-        "my": "OpenBridge၊ စက်မှုလုပ်ငန်းဆိုင်ရာ UI များအတွက် ခေတ်မီစံနှုန်းတစ်ခု"
+        "en": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "my": "Pelican Ride – စက်ဘီးစီးနေသော 3D ASCII ပေလီကန်ငှက်တစ်ကောင်ကို <pre>"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 316,
-      "comments": 65,
-      "author": "starkparker",
-      "url": "https://www.openbridge.no",
-      "discussUrl": "https://news.ycombinator.com/item?id=50778049"
+      "score": 512,
+      "comments": 105,
+      "author": "FiderHi",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50790743"
     },
     {
-      "id": "item?id=50776982",
+      "id": "item?id=50716851",
       "title": {
-        "en": "The need for at least a third mobile OS option",
-        "my": "အနည်းဆုံး တတိယမြောက် မိုဘိုင်း OS ရွေးချယ်စရာ လိုအပ်ချက်"
+        "en": "I randomly started caring about coconut water",
+        "my": "ကျွန်တော် မတော်တဆပဲ ပေါင်မုန့်သီးရည်ကို စိတ်ဝင်စားလာခဲ့တယ်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 274,
-      "comments": 191,
-      "author": "brazukadev",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "discussUrl": "https://news.ycombinator.com/item?id=50776982"
-    },
-    {
-      "id": "hfgpx2",
-      "title": {
-        "en": "Rex is now available to everyone",
-        "my": "Rex ကို ယခုအခါ လူတိုင်းရရှိနိုင်ပါပြီ"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 94,
-      "comments": 114,
-      "author": "philocalyst",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "discussUrl": "https://lobste.rs/s/hfgpx2"
+      "score": 464,
+      "comments": 306,
+      "author": "mcbobgorge",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50716851"
     },
     {
       "id": "zr7ndo",
       "title": {
         "en": "My second-hand 5G router came with a Tailscale backdoor named after me",
-        "my": "ကျွန်ုပ်၏ ဒုတိယအသုံးပြု 5G ရူတာတွင် ကျွန်ုပ်အမည်ဖြင့် မှည့်ထားသော Tailscale နောက်တံခါးပါဝင်လာသည်"
+        "my": "ကျွန်ုပ်၏ ဒုတိယအသုံးပြုသူ 5G ရောင်တာသည် ကျွန်ုပ်အမည်ဖြင့် မှည့်ထားသော Tailscale နောက်တံခါးတစ်ခုနှင့်အတူ ပါလာခဲ့သည်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 87,
-      "comments": 27,
+      "score": 124,
+      "comments": 39,
       "author": "mtlynch",
       "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
       "discussUrl": "https://lobste.rs/s/zr7ndo"
     },
     {
-      "id": "qdmolf",
+      "id": "iczq80",
       "title": {
-        "en": "Wax: A User-Friendly Syntax for WebAssembly",
-        "my": "ဝက်စ်- ဝက်ဘ်အက်ဆင်ဘလီအတွက် အသုံးပြုရလွယ်ကူသော စာလုံးပေါင်းပုံစံ"
+        "en": "Minisign 2 is here",
+        "my": "Minisign 2 ရောက်ရှိပါပြီ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 78,
+      "score": 72,
       "comments": 10,
-      "author": "rs86",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "discussUrl": "https://lobste.rs/s/qdmolf"
+      "author": "trousers",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "discussUrl": "https://lobste.rs/s/iczq80"
+    },
+    {
+      "id": "9brqxl",
+      "title": {
+        "en": "Software purpose built for Nix",
+        "my": "Nix အတွက် ရည်ရွယ်ချက်ရှိရှိ တည်ဆောက်ထားသော ဆော့ဖ်ဝဲ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 60,
+      "comments": 16,
+      "author": "diktomat",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "discussUrl": "https://lobste.rs/s/9brqxl"
     }
   ]
 }

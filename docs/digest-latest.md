@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-06
+# 🗞️ Daily Tech Digest — 2026-12-07
 
-> Top 10 stories from Hacker News & Lobsters · Generated 16:59 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 18:06 ICT
 
 ---
 
-1. Joint statement from Anthropic and OpenAI on recent advances in cryptography
+1. LLM UI smells and how to avoid them
 
-🔶 Hacker News · ⬆️ 1102 points · 💬 738 comments · 👤 aghuang
+🔶 Hacker News · ⬆️ 980 points · 💬 315 comments · 👤 supermatt
 
-A link to anthropic.com titled "Joint statement from Anthropic and OpenAI on recent advances in cryptography", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to gist.github.com titled "LLM UI smells and how to avoid them", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50775641) · [Source](https://www.anthropic.com/news/joint-statement-cryptography)
+[Discuss on HN](https://news.ycombinator.com/item?id=50783703) · [Source](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 
-2. Owls in Towels
+2. Making open-source models reliable research assistants for mathematicians
 
-🔶 Hacker News · ⬆️ 473 points · 💬 46 comments · 👤 jjgreen
+🔶 Hacker News · ⬆️ 922 points · 💬 322 comments · 👤 iamjs
 
-A link to owlsintowels.org titled "Owls in Towels", a popular story on the front page.
+A link to hy.tencent.ai titled "Making open-source models reliable research assistants for mathematicians", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50761662) · [Source](https://owlsintowels.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50784883) · [Source](https://hy.tencent.ai/research/hymath?langVersion=en)
 
-3. Mistral Vibe: The coding agent for chonky codebases
+3. Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI
 
-🔶 Hacker News · ⬆️ 418 points · 💬 143 comments · 👤 doener
+🔶 Hacker News · ⬆️ 671 points · 💬 368 comments · 👤 cdrnsf
 
-A link to mistral.ai titled "Mistral Vibe: The coding agent for chonky codebases", a popular story on the front page, drawing significant discussion.
+A link to newrepublic.com titled "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50774578) · [Source](https://mistral.ai/products/vibe/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50787332) · [Source](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
 
 4. The bitter lesson for agent memory
 
-🔶 Hacker News · ⬆️ 327 points · 💬 110 comments · 👤 tosh
+🔶 Hacker News · ⬆️ 633 points · 💬 187 comments · 👤 tosh
 
-A link to hatchery.build titled "The bitter lesson for agent memory", a popular story on the front page, drawing significant discussion.
+A link to hatchery.build titled "The bitter lesson for agent memory", one of the highest-scoring stories on the front page, drawing significant discussion.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50779419) · [Source](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
-5. Yes, P-256 is probably cooked
+5. Cracking the cryptogram in a Zürich law firm's window
 
-🔶 Hacker News · ⬆️ 323 points · 💬 171 comments · 👤 int08h
+🔶 Hacker News · ⬆️ 549 points · 💬 89 comments · 👤 thetrustworthy
 
-A link to int08h.com titled "Yes, P-256 is probably cooked", a popular story on the front page, drawing significant discussion.
+A link to dogatekin.com titled "Cracking the cryptogram in a Zürich law firm's window", one of the highest-scoring stories on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50775795) · [Source](https://www.int08h.com/post/how-cooked-are-your-keys/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50785014) · [Source](https://www.dogatekin.com/blog/zurich-cryptogram/)
 
-6. OpenBridge, a modern standard for industrial UIs
+6. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
 
-🔶 Hacker News · ⬆️ 316 points · 💬 65 comments · 👤 starkparker
+🔶 Hacker News · ⬆️ 512 points · 💬 105 comments · 👤 FiderHi
 
-A link to openbridge.no titled "OpenBridge, a modern standard for industrial UIs", a popular story on the front page.
+A link to chetaslua.github.io titled "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50778049) · [Source](https://www.openbridge.no)
+[Discuss on HN](https://news.ycombinator.com/item?id=50790743) · [Source](https://chetaslua.github.io/pelican-ride/)
 
-7. The need for at least a third mobile OS option
+7. I randomly started caring about coconut water
 
-🔶 Hacker News · ⬆️ 274 points · 💬 191 comments · 👤 brazukadev
+🔶 Hacker News · ⬆️ 464 points · 💬 306 comments · 👤 mcbobgorge
 
-A link to blog.ovalerio.net titled "The need for at least a third mobile OS option", a popular story on the front page, drawing significant discussion.
+A link to natewooding.com titled "I randomly started caring about coconut water", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50776982) · [Source](https://blog.ovalerio.net/archives/3359)
+[Discuss on HN](https://news.ycombinator.com/item?id=50716851) · [Source](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
 
-8. Rex is now available to everyone
+8. My second-hand 5G router came with a Tailscale backdoor named after me
 
-🦞 Lobsters · ⬆️ 94 points · 💬 114 comments · 👤 philocalyst
-
-A link to superlogical.com titled "Rex is now available to everyone", drawing significant discussion.
-
-[Discuss on Lobsters](https://lobste.rs/s/hfgpx2) · [Source](https://www.superlogical.com/updates/rex-available-to-everyone)
-
-9. My second-hand 5G router came with a Tailscale backdoor named after me
-
-🦞 Lobsters · ⬆️ 87 points · 💬 27 comments · 👤 mtlynch
+🦞 Lobsters · ⬆️ 124 points · 💬 39 comments · 👤 mtlynch
 
 A link to blog.euhe.eu titled "My second-hand 5G router came with a Tailscale backdoor named after me".
 
 [Discuss on Lobsters](https://lobste.rs/s/zr7ndo) · [Source](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
 
-10. Wax: A User-Friendly Syntax for WebAssembly
+9. Minisign 2 is here
 
-🦞 Lobsters · ⬆️ 78 points · 💬 10 comments · 👤 rs86
+🦞 Lobsters · ⬆️ 72 points · 💬 10 comments · 👤 trousers
 
-A link to tarides.com titled "Wax: A User-Friendly Syntax for WebAssembly".
+A link to 00f.net titled "Minisign 2 is here".
 
-[Discuss on Lobsters](https://lobste.rs/s/qdmolf) · [Source](https://tarides.com/blog/2026-11-26-wax/)
+[Discuss on Lobsters](https://lobste.rs/s/iczq80) · [Source](https://00f.net/2026/12/04/minisign2/)
 
-*daily-tech-digest · MileFisher · 2026-12-06T09:59:50.570Z*
+10. Software purpose built for Nix
+
+🦞 Lobsters · ⬆️ 60 points · 💬 16 comments · 👤 diktomat
+
+A link to fzakaria.com titled "Software purpose built for Nix".
+
+[Discuss on Lobsters](https://lobste.rs/s/9brqxl) · [Source](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix)
+
+*daily-tech-digest · MileFisher · 2026-12-07T11:06:32.378Z*
