@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-07
+# 🗞️ Daily Tech Digest — 2026-12-08
 
-> Top 10 stories from Hacker News & Lobsters · Generated 18:06 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 19:54 ICT
 
 ---
 
-1. LLM UI smells and how to avoid them
+1. Unprivileged users can hijack TCP ports on Linux kernels since 4.11
 
-🔶 Hacker News · ⬆️ 980 points · 💬 315 comments · 👤 supermatt
+🔶 Hacker News · ⬆️ 660 points · 💬 152 comments · 👤 acossta
 
-A link to gist.github.com titled "LLM UI smells and how to avoid them", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to openwall.com titled "Unprivileged users can hijack TCP ports on Linux kernels since 4.11", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50783703) · [Source](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+[Discuss on HN](https://news.ycombinator.com/item?id=50800677) · [Source](https://www.openwall.com/lists/oss-security/2026/12/07/3)
 
-2. Making open-source models reliable research assistants for mathematicians
+2. They are vibecoding in the field
 
-🔶 Hacker News · ⬆️ 922 points · 💬 322 comments · 👤 iamjs
+🔶 Hacker News · ⬆️ 600 points · 💬 323 comments · 👤 nathanfig
 
-A link to hy.tencent.ai titled "Making open-source models reliable research assistants for mathematicians", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to fig.blue titled "They are vibecoding in the field", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50784883) · [Source](https://hy.tencent.ai/research/hymath?langVersion=en)
+[Discuss on HN](https://news.ycombinator.com/item?id=50797510) · [Source](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
 
-3. Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI
+3. No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
 
-🔶 Hacker News · ⬆️ 671 points · 💬 368 comments · 👤 cdrnsf
+🔶 Hacker News · ⬆️ 576 points · 💬 187 comments · 👤 quintussss
 
-A link to newrepublic.com titled "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to jakobmaier.at titled "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50787332) · [Source](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
+[Discuss on HN](https://news.ycombinator.com/item?id=50793627) · [Source](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
 
-4. The bitter lesson for agent memory
+4. Critical Vulnerability Chain in TeamViewer Clients
 
-🔶 Hacker News · ⬆️ 633 points · 💬 187 comments · 👤 tosh
+🔶 Hacker News · ⬆️ 560 points · 💬 151 comments · 👤 gaybees
 
-A link to hatchery.build titled "The bitter lesson for agent memory", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to teamviewer.com titled "Critical Vulnerability Chain in TeamViewer Clients", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50779419) · [Source](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+[Discuss on HN](https://news.ycombinator.com/item?id=50793983) · [Source](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
 
-5. Cracking the cryptogram in a Zürich law firm's window
+5. Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
 
-🔶 Hacker News · ⬆️ 549 points · 💬 89 comments · 👤 thetrustworthy
+🔶 Hacker News · ⬆️ 409 points · 💬 354 comments · 👤 magoghm
 
-A link to dogatekin.com titled "Cracking the cryptogram in a Zürich law firm's window", one of the highest-scoring stories on the front page.
+A link to twitter.com titled "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50785014) · [Source](https://www.dogatekin.com/blog/zurich-cryptogram/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50802204) · [Source](https://twitter.com/__alpoge__/status/2130080183470411888)
 
-6. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+6. Show HN: I found a dead Microsoft URL on a $3 shirt and registered it
 
-🔶 Hacker News · ⬆️ 512 points · 💬 105 comments · 👤 FiderHi
+🔶 Hacker News · ⬆️ 402 points · 💬 87 comments · 👤 blnkhz
 
-A link to chetaslua.github.io titled "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to defyallchallenges.com titled "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50790743) · [Source](https://chetaslua.github.io/pelican-ride/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50799160) · [Source](https://defyallchallenges.com/)
 
-7. I randomly started caring about coconut water
+7. Small acts of kindness matter more than you think (2023)
 
-🔶 Hacker News · ⬆️ 464 points · 💬 306 comments · 👤 mcbobgorge
+🔶 Hacker News · ⬆️ 394 points · 💬 230 comments · 👤 NaOH
 
-A link to natewooding.com titled "I randomly started caring about coconut water", a popular story on the front page, with an active discussion thread.
+A link to vox.com titled "Small acts of kindness matter more than you think (2023)", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50716851) · [Source](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50797321) · [Source](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
 
-8. My second-hand 5G router came with a Tailscale backdoor named after me
+8. Sans AI reads fine to AI. It doesn't read at all to me
 
-🦞 Lobsters · ⬆️ 124 points · 💬 39 comments · 👤 mtlynch
+🦞 Lobsters · ⬆️ 52 points · 💬 27 comments · 👤 ettolrach
 
-A link to blog.euhe.eu titled "My second-hand 5G router came with a Tailscale backdoor named after me".
+A link to xogium.me titled "Sans AI reads fine to AI. It doesn't read at all to me".
 
-[Discuss on Lobsters](https://lobste.rs/s/zr7ndo) · [Source](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
+[Discuss on Lobsters](https://lobste.rs/s/zvdlk0) · [Source](https://xogium.me/sans-ai-reads-fine-to-ai)
 
-9. Minisign 2 is here
+9. The Tech Stack for My First Book
 
-🦞 Lobsters · ⬆️ 72 points · 💬 10 comments · 👤 trousers
+🦞 Lobsters · ⬆️ 33 points · 💬 22 comments · 👤 mtlynch
 
-A link to 00f.net titled "Minisign 2 is here".
+A link to refactoringenglish.com titled "The Tech Stack for My First Book".
 
-[Discuss on Lobsters](https://lobste.rs/s/iczq80) · [Source](https://00f.net/2026/12/04/minisign2/)
+[Discuss on Lobsters](https://lobste.rs/s/kffzv8) · [Source](https://refactoringenglish.com/blog/tech-stack-first-book/)
 
-10. Software purpose built for Nix
+10. Yes, P-256 is probably cooked
 
-🦞 Lobsters · ⬆️ 60 points · 💬 16 comments · 👤 diktomat
+🦞 Lobsters · ⬆️ 33 points · 💬 84 comments · 👤 dhruvp
 
-A link to fzakaria.com titled "Software purpose built for Nix".
+A link to int08h.com titled "Yes, P-256 is probably cooked".
 
-[Discuss on Lobsters](https://lobste.rs/s/9brqxl) · [Source](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix)
+[Discuss on Lobsters](https://lobste.rs/s/vjmkx5) · [Source](https://www.int08h.com/post/how-cooked-are-your-keys/)
 
-*daily-tech-digest · MileFisher · 2026-12-07T11:06:32.378Z*
+*daily-tech-digest · MileFisher · 2026-12-08T12:54:57.856Z*

@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-07
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-08
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 18:06 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 19:54 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. LLM UI အားနည်းချက်များနှင့် ၎င်းတို့ကို ရှောင်ရှားနည်း
+1. အခွင့်အရေးမရှိသော အသုံးပြုသူများသည် ၄.၁၁ မှစ၍ Linux ကာနယ်များရှိ TCP ပေါက်များကို သိမ်းယူနိုင်သည်
 
-🔶 Hacker News · ⬆️ 980 points · 💬 315 comments · 👤 supermatt
+🔶 Hacker News · ⬆️ 660 points · 💬 152 comments · 👤 acossta
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "LLM UI အားနည်းချက်များနှင့် ၎င်းတို့ကို ရှောင်ရှားနည်း" ခေါင်းစဉ်ပါ gist.github.com သို့ လင့်ခ်တစ်ခု၊ တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုနှင့်အတူ။
+"Linux ကာနယ်များ 4.11 မှစ၍ အခွင့်အရေးမရှိသော အသုံးပြုသူများသည် TCP ပေါက်များကို သိမ်းယူနိုင်သည်" ဟူသော ခေါင်းစဉ်ဖြင့် openwall.com သို့ ချိတ်ဆက်မှုတစ်ခုသည် ရှေ့စာမျက်နှာရှိ အမှတ်အများဆုံးရရှိသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50783703) · [Source](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+[Discuss on HN](https://news.ycombinator.com/item?id=50800677) · [Source](https://www.openwall.com/lists/oss-security/2026/12/07/3)
 
-2. ပွင့်လင်းအရင်းအမြစ်မော်ဒယ်များကို သင်္ချာပညာရှင်များအတွက် ယုံကြည်စိတ်ချရသော သုတေသနလက်ထောက်များအဖြစ် ပြုလုပ်ခြင်း
+2. ၎င်းတို့သည် ကွင်းဆင်းလုပ်ဆောင်ရာတွင် Vibecoding ပြုလုပ်နေကြပါသည်။
 
-🔶 Hacker News · ⬆️ 922 points · 💬 322 comments · 👤 iamjs
+🔶 Hacker News · ⬆️ 600 points · 💬 323 comments · 👤 nathanfig
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု ပါဝင်သည့် "ဂဏិតပညာရှင်များအတွက် အဖွင့်အရင်းအမြစ် မော်ဒယ်များကို ယုံကြည်စိတ်ချရသော သုတေသနလက်ထောက်များ ဖြစ်စေခြင်း" ခေါင်းစဉ်ပါ hy.tencent.ai သို့ လင့်ခ်တစ်ခု။
+ပထမစာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "၎င်းတို့သည် ကွင်းဆင်းပြီး Vibecoding ပြုလုပ်နေကြသည်" ဟူသော ခေါင်းစဉ်ပါ fig.blue သို့ လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50784883) · [Source](https://hy.tencent.ai/research/hymath?langVersion=en)
+[Discuss on HN](https://news.ycombinator.com/item?id=50797510) · [Source](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
 
-3. လတ်နစ်သည် Nvidia စုံစမ်းစစ်ဆေးမှုများတွင် အလွန်များစွာ ကြားဝင်စွက်ဖက်ခဲ့သဖြင့် သူ့လက်ထောက်များသည် FBI သို့ သွားခဲ့ကြသည်
+3. အင်တာနက်မရှိပါ၊ ပြဿနာမရှိပါ- လျှပ်စစ်မီးလိုင်းမရှိသော အယ်လ်ပင်းတောင်ပေါ်ရှိ သစ်သားတဲငယ်အတွက် LoRa
 
-🔶 Hacker News · ⬆️ 671 points · 💬 368 comments · 👤 cdrnsf
+🔶 Hacker News · ⬆️ 576 points · 💬 187 comments · 👤 quintussss
 
-ပထမစာမျက်နှာပေါ်ရှိ အဆင့်အမြင့်ဆုံး သတင်းဆောင်းပါးများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုများ ပြုလုပ်နေသည့် "Lutnick သည် Nvidia စုံစမ်းစစ်ဆေးမှုများတွင် အလွန်များစွာ ကြားဝင်စွက်ဖက်ခဲ့သဖြင့် သူ့လက်ထောက်များသည် FBI သို့ သွားရောက်ခဲ့သည်" ဟု ခေါင်းစဉ်တပ်ထားသည့် newrepublic.com သို့ ချိတ်ဆက်ထားသော လင့်ခ်တစ်ခု။
+"အင်တာနက်မရှိပါ၊ ပြဿနာမရှိပါ- အော့ဖ်-ဂရစ်ဒ် အယ်လ်ပင်းတဲအတွက် LoRa" ဟု ခေါင်းစဉ်တပ်ထားသည့် jakobmaier.at သို့ ချိတ်ဆက်မှုသည် အရှေ့စာမျက်နှာရှိ အမှတ်အများဆုံး ရရှိထားသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50787332) · [Source](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
+[Discuss on HN](https://news.ycombinator.com/item?id=50793627) · [Source](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
 
-4. ကိုယ်စားလှယ်မှတ်ဉာဏ်အတွက် ခါးသီးသော သင်ခန်းစာ
+4. TeamViewer Client များရှိ အရေးကြီးသောအားနည်းချက်ကြိုးပွား
 
-🔶 Hacker News · ⬆️ 633 points · 💬 187 comments · 👤 tosh
+🔶 Hacker News · ⬆️ 560 points · 💬 151 comments · 👤 gaybees
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "အေးဂျင့်မှတ်ဉာဏ်အတွက် ခါးသီးသော သင်ခန်းစာ" ခေါင်းစဉ်ပါ hatchery.build သို့ ချိတ်ဆက်မှုတစ်ခု။
+"TeamViewer Client များတွင် အရေးပါသော လုံခြုံရေးချွတ်ယွင်းချက်များ" ခေါင်းစဉ်ဖြင့် teamviewer.com သို့ ချိတ်ဆက်ထားသော လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာရှိ အဆင့်အမြင့်ဆုံး သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး ဆွေးနွေးမှုများစွာကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50779419) · [Source](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+[Discuss on HN](https://news.ycombinator.com/item?id=50793983) · [Source](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
 
-5. ဇူးရစ်မြို့ရှိ ရှေ့နေရုံးတစ်ရုံး၏ ပြတင်းပေါက်ပေါ်ရှိ ကုဒ်ဝှက်စာကို ဖော်ထုတ်ခြင်း
+5. အယ်ပိုးဂေးသည် ABC၊ ဗွိုက်တာနှင့် အခြားသော အဓိက ကိန်းဂဏန်းသီအိုရီ ခန့်မှန်းချက်များအတွက် သက်သေအထောက်အထားများရှိကြောင်း ပြောဆိုထားသည်
 
-🔶 Hacker News · ⬆️ 549 points · 💬 89 comments · 👤 thetrustworthy
+🔶 Hacker News · ⬆️ 409 points · 💬 354 comments · 👤 magoghm
 
-ပထမစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်သော "ဇူရစ်မြို့ရှိ ရှေ့နေရုံးတစ်ရုံး၏ ပြတင်းပေါက်ပေါ်ရှိ ကုဒ်ဝှက်စာကို ဖေါက်ထုတ်ခြင်း" ခေါင်းစဉ်ပါ dogatekin.com သို့ လင့်ခ်တစ်ခု။
+"Alpöge သည် ABC၊ Vojta နှင့် အခြားအဓိက ကိန်းဂဏန်းသီအိုရီ ခန့်မှန်းချက်များအတွက် အထောက်အထားများရှိကြောင်း ပြောဆိုထားသည်" ဟူသော ခေါင်းစဉ်ပါ twitter.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် လူကြိုက်များသော သတင်းဖြစ်ပြီး ပင်မစာမျက်နှာတွင် ဖော်ပြထားကာ တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုလည်း ရှိပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50785014) · [Source](https://www.dogatekin.com/blog/zurich-cryptogram/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50802204) · [Source](https://twitter.com/__alpoge__/status/2130080183470411888)
 
-6. Pelican Ride – စက်ဘီးစီးနေသော 3D ASCII ပေလီကန်ငှက်တစ်ကောင်ကို <pre>
+6. HN ကိုပြပါ- ကျွန်ုပ်သည် ဒေါ်လာ ၃ တန် တီရှပ်အင်္ကျီတစ်ထည်ပေါ်တွင် သုံး၍မရတော့သော Microsoft URL တစ်ခုကို တွေ့ခဲ့ပြီး ၎င်းကို မှတ်ပုံတင်ခဲ့ပါသည်
 
-🔶 Hacker News · ⬆️ 512 points · 💬 105 comments · 👤 FiderHi
+🔶 Hacker News · ⬆️ 402 points · 💬 87 comments · 👤 blnkhz
 
-"Pelican Ride – စက်ဘီးစီးနေသော 3D ASCII ပေလီကန်ငှက်တစ်ကောင်ကို တစ်ခုတည်းသော  ဖြင့် ရုပ်ပြထားသည်<pre>" ဟူသော ခေါင်းစဉ်ပါ chetaslua.github.io သို့ ချိတ်ဆက်မှုတစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+"Show HN- ကျွန်ုပ်သည် ဒေါ်လာ ၃ တန် ဈေးရှိ အင်္ကျီတစ်ထည်ပေါ်တွင် သုံး၍မရသော Microsoft URL တစ်ခုကို တွေ့ရှိခဲ့ပြီး ၎င်းကို မှတ်ပုံတင်ခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ defyallchallenges.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် ပင်မစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50790743) · [Source](https://chetaslua.github.io/pelican-ride/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50799160) · [Source](https://defyallchallenges.com/)
 
-7. ကျွန်တော် မတော်တဆပဲ ပေါင်မုန့်သီးရည်ကို စိတ်ဝင်စားလာခဲ့တယ်
+7. သင်ထင်ထားသည်ထက် သေးငယ်သော ကရုဏာတရားပြမှုများသည် ပို၍အရေးကြီးသည် (2023)
 
-🔶 Hacker News · ⬆️ 464 points · 💬 306 comments · 👤 mcbobgorge
+🔶 Hacker News · ⬆️ 394 points · 💬 230 comments · 👤 NaOH
 
-ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော ဇာတ်လမ်းတစ်ခုဖြစ်သည့် "ကျွန်ုပ်သည် ပေါင်မုန့်သီးရည်ကို မတော်တဆ စိတ်ဝင်စားလာခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ natewooding.com သို့ လင့်ခ်တစ်ခုနှင့်အတူ တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းများ။
+"သင့်ထင်ထားတာထက် ပိုအရေးကြီးတဲ့ ကရုဏာတရားပြတဲ့ အသေးစားအပြုအမူများ (၂၀၂၃)" ခေါင်းစဉ်ပါ vox.com သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ သတင်းမှာ ရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့ပါတယ်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50716851) · [Source](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50797321) · [Source](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
 
-8. ကျွန်ုပ်၏ ဒုတိယအသုံးပြုသူ 5G ရောင်တာသည် ကျွန်ုပ်အမည်ဖြင့် မှည့်ထားသော Tailscale နောက်တံခါးတစ်ခုနှင့်အတူ ပါလာခဲ့သည်
+8. Sans AI ကို AI က ကောင်းကောင်းဖတ်နိုင်ပါတယ်။ ကျွန်ုပ်အတွက်တော့ လုံးဝမဖတ်နိုင်ပါဘူး
 
-🦞 Lobsters · ⬆️ 124 points · 💬 39 comments · 👤 mtlynch
+🦞 Lobsters · ⬆️ 52 points · 💬 27 comments · 👤 ettolrach
 
-"ကျွန်ုပ်အမည်ဖြင့် မှည့်ထားသော Tailscale backdoor ပါရှိသည့် ကျွန်ုပ်၏ ဒုတိယအဆင့် 5G ရောင်တာ" ခေါင်းစဉ်ပါ blog.euhe.eu သို့ လင့်ခ်တစ်ခု။
+"Sans AI သည် AI အတွက် ကောင်းစွာဖတ်နိုင်သည်။ ကျွန်ုပ်အတွက်တော့ လုံးဝမဖတ်နိုင်ပါဘူး။"
 
-[Discuss on Lobsters](https://lobste.rs/s/zr7ndo) · [Source](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
+[Discuss on Lobsters](https://lobste.rs/s/zvdlk0) · [Source](https://xogium.me/sans-ai-reads-fine-to-ai)
 
-9. Minisign 2 ရောက်ရှိပါပြီ
+9. ကျွန်ုပ်၏ ပထမဆုံးစာအုပ်အတွက် နည်းပညာစုစည်းမှု
 
-🦞 Lobsters · ⬆️ 72 points · 💬 10 comments · 👤 trousers
+🦞 Lobsters · ⬆️ 33 points · 💬 22 comments · 👤 mtlynch
 
-"Minisign 2 ရောက်ရှိပြီ" ဟူသော ခေါင်းစဉ်ပါ 00f.net သို့ လင့်ခ်တစ်ခု။
+"ကျွန်ုပ်၏ ပထမဆုံးစာအုပ်အတွက် နည်းပညာစနစ်စုစည်းမှု" ခေါင်းစဉ်ပါ refactoringenglish.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/iczq80) · [Source](https://00f.net/2026/12/04/minisign2/)
+[Discuss on Lobsters](https://lobste.rs/s/kffzv8) · [Source](https://refactoringenglish.com/blog/tech-stack-first-book/)
 
-10. Nix အတွက် ရည်ရွယ်ချက်ရှိရှိ တည်ဆောက်ထားသော ဆော့ဖ်ဝဲ
+10. ဟုတ်ကဲ့၊ P-256 သည် ဖြစ်နိုင်ခြေအရ ပျက်စီးသွားပြီဖြစ်သည်
 
-🦞 Lobsters · ⬆️ 60 points · 💬 16 comments · 👤 diktomat
+🦞 Lobsters · ⬆️ 33 points · 💬 84 comments · 👤 dhruvp
 
-"Nix အတွက် ရည်ရွယ်ချက်ရှိရှိ တည်ဆောက်ထားသော ဆော့ဖ်ဝဲ" ခေါင်းစဉ်ပါ fzakaria.com သို့ လင့်ခ်တစ်ခု။
+"ဟုတ်ပါတယ်၊ P-256 မှာ ဖြစ်နိုင်ခြေရှိတဲ့အတိုင်း ပြဿနာရှိနေပါတယ်" ဟု ခေါင်းစဉ်တပ်ထားသည့် int08h.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/9brqxl) · [Source](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix)
+[Discuss on Lobsters](https://lobste.rs/s/vjmkx5) · [Source](https://www.int08h.com/post/how-cooked-are-your-keys/)
 
-*daily-tech-digest · MileFisher · 2026-12-07T11:06:32.378Z*
+*daily-tech-digest · MileFisher · 2026-12-08T12:54:57.856Z*
