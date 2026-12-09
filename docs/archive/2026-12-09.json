@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "item?id=50810966",
+      "title": {
+        "en": "Nano Banana 3",
+        "my": "နနို ငှက်ပျောသီး 3"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1170,
+      "comments": 538,
+      "author": "ollin",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50810966"
+    },
+    {
+      "id": "item?id=50809071",
+      "title": {
+        "en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "my": "ဒေါ်နယ် ကနတ်၏ “ကလော့နှင့် ကွန်ပျူတာပရိုဂရမ်ရေးသားခြင်းအနုပညာ” ဟောပြောပွဲတွင်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 963,
+      "comments": 611,
+      "author": "encyclopedism",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "discussUrl": "https://news.ycombinator.com/item?id=50809071"
+    },
+    {
+      "id": "item?id=50818064",
+      "title": {
+        "en": "Anneal – Formal verification for Rust programs in Lean 4",
+        "my": "Anneal – Lean 4 ရှိ Rust ပရိုဂရမ်များအတွက် တရားဝင်စိစစ်အတည်ပြုခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 529,
+      "comments": 148,
+      "author": "droidjj",
+      "url": "https://github.com/google/anneal",
+      "discussUrl": "https://news.ycombinator.com/item?id=50818064"
+    },
+    {
+      "id": "item?id=50810899",
+      "title": {
+        "en": "State of AI, 2026",
+        "my": "AI ၏ အခြေအနေ၊ 2026"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 527,
+      "comments": 177,
+      "author": "vinhnx",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "discussUrl": "https://news.ycombinator.com/item?id=50810899"
+    },
+    {
+      "id": "item?id=50813095",
+      "title": {
+        "en": "Vega",
+        "my": "Vega"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 448,
+      "comments": 109,
+      "author": "lnivlac",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "discussUrl": "https://news.ycombinator.com/item?id=50813095"
+    },
+    {
+      "id": "item?id=50806994",
+      "title": {
+        "en": "Local LLM development is here?",
+        "my": "ဒေသတွင်း LLM ဖွံ့ဖြိုးတိုးတက်မှုသည် ဤနေရာတွင်ရှိပါသလား။"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 426,
+      "comments": 373,
+      "author": "mpweiher",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50806994"
+    },
+    {
+      "id": "item?id=50813672",
+      "title": {
+        "en": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "my": "Un cri de Cœur chiffré- ကုဒ်ဝှက်နည်းသုတေသနအတွက် LLM အသုံးပြုမှုကို ကန့်သတ်ခြင်းသည် မကောင်းပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 413,
+      "comments": 165,
+      "author": "tptacek",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50813672"
+    },
+    {
+      "id": "zvdlk0",
+      "title": {
+        "en": "Sans AI reads fine to AI. It doesn't read at all to me",
+        "my": "Sans AI ကို AI က ကောင်းကောင်းဖတ်နိုင်ပါတယ်။ ကျွန်ုပ်အတွက်တော့ လုံးဝမဖတ်ရပါဘူး"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 70,
+      "comments": 31,
+      "author": "ettolrach",
+      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "discussUrl": "https://lobste.rs/s/zvdlk0"
+    },
+    {
+      "id": "kffzv8",
+      "title": {
+        "en": "The Tech Stack for My First Book",
+        "my": "ကျွန်ုပ်၏ ပထမဆုံးစာအုပ်အတွက် နည်းပညာစုစည်းမှု"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 57,
+      "comments": 33,
+      "author": "mtlynch",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "discussUrl": "https://lobste.rs/s/kffzv8"
+    },
+    {
+      "id": "y9vqdq",
+      "title": {
+        "en": "Document Everything",
+        "my": "အရာအားလုံးကို မှတ်တမ်းတင်ပါ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 48,
+      "comments": 18,
+      "author": "liberty",
+      "url": "https://gracefulliberty.com/articles/document-everything/",
+      "discussUrl": "https://lobste.rs/s/y9vqdq"
+    }
+  ]
+}

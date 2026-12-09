@@ -1,68 +1,68 @@
-# 🗞️ Daily Tech Digest — 2026-12-08
+# 🗞️ Daily Tech Digest — 2026-12-09
 
-> Top 10 stories from Hacker News & Lobsters · Generated 19:54 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 21:24 ICT
 
 ---
 
-1. Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+1. Nano Banana 3
 
-🔶 Hacker News · ⬆️ 660 points · 💬 152 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 1170 points · 💬 538 comments · 👤 ollin
 
-A link to openwall.com titled "Unprivileged users can hijack TCP ports on Linux kernels since 4.11", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to blog.google titled "Nano Banana 3", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50800677) · [Source](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+[Discuss on HN](https://news.ycombinator.com/item?id=50810966) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 
-2. They are vibecoding in the field
+2. On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
 
-🔶 Hacker News · ⬆️ 600 points · 💬 323 comments · 👤 nathanfig
+🔶 Hacker News · ⬆️ 963 points · 💬 611 comments · 👤 encyclopedism
 
-A link to fig.blue titled "They are vibecoding in the field", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to lesswrong.com titled "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50797510) · [Source](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50809071) · [Source](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
 
-3. No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
+3. Anneal – Formal verification for Rust programs in Lean 4
 
-🔶 Hacker News · ⬆️ 576 points · 💬 187 comments · 👤 quintussss
+🔶 Hacker News · ⬆️ 529 points · 💬 148 comments · 👤 droidjj
 
-A link to jakobmaier.at titled "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to github.com titled "Anneal – Formal verification for Rust programs in Lean 4", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50793627) · [Source](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50818064) · [Source](https://github.com/google/anneal)
 
-4. Critical Vulnerability Chain in TeamViewer Clients
+4. State of AI, 2026
 
-🔶 Hacker News · ⬆️ 560 points · 💬 151 comments · 👤 gaybees
+🔶 Hacker News · ⬆️ 527 points · 💬 177 comments · 👤 vinhnx
 
-A link to teamviewer.com titled "Critical Vulnerability Chain in TeamViewer Clients", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to openrouter.ai titled "State of AI, 2026", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50793983) · [Source](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50810899) · [Source](https://openrouter.ai/state-of-ai/2026)
 
-5. Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
+5. Vega
 
-🔶 Hacker News · ⬆️ 409 points · 💬 354 comments · 👤 magoghm
+🔶 Hacker News · ⬆️ 448 points · 💬 109 comments · 👤 lnivlac
 
-A link to twitter.com titled "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures", a popular story on the front page, with an active discussion thread.
+A link to nianticspatial.com titled "Vega", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50802204) · [Source](https://twitter.com/__alpoge__/status/2130080183470411888)
+[Discuss on HN](https://news.ycombinator.com/item?id=50813095) · [Source](https://www.nianticspatial.com/blog/vega)
 
-6. Show HN: I found a dead Microsoft URL on a $3 shirt and registered it
+6. Local LLM development is here?
 
-🔶 Hacker News · ⬆️ 402 points · 💬 87 comments · 👤 blnkhz
+🔶 Hacker News · ⬆️ 426 points · 💬 373 comments · 👤 mpweiher
 
-A link to defyallchallenges.com titled "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it", a popular story on the front page.
+A link to blog.klabbet.com titled "Local LLM development is here?", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50799160) · [Source](https://defyallchallenges.com/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50806994) · [Source](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
 
-7. Small acts of kindness matter more than you think (2023)
+7. Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
 
-🔶 Hacker News · ⬆️ 394 points · 💬 230 comments · 👤 NaOH
+🔶 Hacker News · ⬆️ 413 points · 💬 165 comments · 👤 tptacek
 
-A link to vox.com titled "Small acts of kindness matter more than you think (2023)", a popular story on the front page, drawing significant discussion.
+A link to web.eecs.umich.edu titled "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50797321) · [Source](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
+[Discuss on HN](https://news.ycombinator.com/item?id=50813672) · [Source](https://web.eecs.umich.edu/~paulgrub/essay.html)
 
 8. Sans AI reads fine to AI. It doesn't read at all to me
 
-🦞 Lobsters · ⬆️ 52 points · 💬 27 comments · 👤 ettolrach
+🦞 Lobsters · ⬆️ 70 points · 💬 31 comments · 👤 ettolrach
 
 A link to xogium.me titled "Sans AI reads fine to AI. It doesn't read at all to me".
 
@@ -70,18 +70,18 @@ A link to xogium.me titled "Sans AI reads fine to AI. It doesn't read at all to 
 
 9. The Tech Stack for My First Book
 
-🦞 Lobsters · ⬆️ 33 points · 💬 22 comments · 👤 mtlynch
+🦞 Lobsters · ⬆️ 57 points · 💬 33 comments · 👤 mtlynch
 
 A link to refactoringenglish.com titled "The Tech Stack for My First Book".
 
 [Discuss on Lobsters](https://lobste.rs/s/kffzv8) · [Source](https://refactoringenglish.com/blog/tech-stack-first-book/)
 
-10. Yes, P-256 is probably cooked
+10. Document Everything
 
-🦞 Lobsters · ⬆️ 33 points · 💬 84 comments · 👤 dhruvp
+🦞 Lobsters · ⬆️ 48 points · 💬 18 comments · 👤 liberty
 
-A link to int08h.com titled "Yes, P-256 is probably cooked".
+A link to gracefulliberty.com titled "Document Everything".
 
-[Discuss on Lobsters](https://lobste.rs/s/vjmkx5) · [Source](https://www.int08h.com/post/how-cooked-are-your-keys/)
+[Discuss on Lobsters](https://lobste.rs/s/y9vqdq) · [Source](https://gracefulliberty.com/articles/document-everything/)
 
-*daily-tech-digest · MileFisher · 2026-12-08T12:54:57.856Z*
+*daily-tech-digest · MileFisher · 2026-12-09T14:24:15.700Z*
