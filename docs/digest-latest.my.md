@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-09
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-10
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 21:24 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 23:30 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. နနို ငှက်ပျောသီး 3
+1. GitHub ပံ့ပိုးသူများသည် $1k လှူဒါန်းမှုမှ $1k ကျသင့်ငွေကောက်ခံခဲ့သည်
 
-🔶 Hacker News · ⬆️ 1170 points · 💬 538 comments · 👤 ollin
+🔶 Hacker News · ⬆️ 1852 points · 💬 395 comments · 👤 hyperknot
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းပါဝင်သည့် "Nano Banana 3" ခေါင်းစဉ်ပါ blog.google သို့ လင့်ခ်တစ်ခု။
+"GitHub Sponsors သည် $1k လှူဒါန်းမှုတစ်ခုမှ $1k အခကြေးငွေကောက်ယူခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ hyperknot.com သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50810966) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50837118) · [Source](https://hyperknot.com/blog/github-sponsors-fee-bug/)
 
-2. ဒေါ်နယ် ကနတ်၏ “ကလော့နှင့် ကွန်ပျူတာပရိုဂရမ်ရေးသားခြင်းအနုပညာ” ဟောပြောပွဲတွင်
+2. အင်တာနက်သည် လုံခြုံရေးစနစ်အသစ်များ လိုအပ်ပါသည်။ NSA ကို ၎င်းတို့ကို ရွေးချယ်ခွင့်မပေးပါနှင့်။
 
-🔶 Hacker News · ⬆️ 963 points · 💬 611 comments · 👤 encyclopedism
+🔶 Hacker News · ⬆️ 1241 points · 💬 501 comments · 👤 charlieok
 
-အရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံးရသည့် သတင်းတစ်ပုဒ်ဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခုပါဝင်သည့် "Claude and The Art of Computer Programming" ဟူသော ဒေါ်နယ် ကနတ်၏ ဟောပြောချက်အကြောင်း" ခေါင်းစဉ်ပါ lesswrong.com သို့ လင့်ခ်တစ်ခု။
+"အင်တာနက်သည် လော့ခ်အသစ်များ လိုအပ်သည်။ NSA ကို ၎င်းတို့ကို ရွေးချယ်ခွင့်မပေးပါနှင့်" ဟူသော ခေါင်းစဉ်ပါသည့် လင့်ခ်တစ်ခုသည် ပင်မစာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းတစ်ခု ပါဝင်ပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50809071) · [Source](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+[Discuss on HN](https://news.ycombinator.com/item?id=50826306) · [Source](https://soghoian.net/blog/internet-needs-new-locks/)
 
-3. Anneal – Lean 4 ရှိ Rust ပရိုဂရမ်များအတွက် တရားဝင်စိစစ်အတည်ပြုခြင်း
+3. Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း
 
-🔶 Hacker News · ⬆️ 529 points · 💬 148 comments · 👤 droidjj
+🔶 Hacker News · ⬆️ 711 points · 💬 438 comments · 👤 janee
 
-"Anneal – Lean 4 ရှိ Rust ပရိုဂရမ်များအတွက် တရားဝင်အတည်ပြုချက်" ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခုသည် အဆိုပါရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု ပါဝင်သည့် "Cloudflare ၏ ဘယ်လ်ဂျီယံမှ 1.1.1.1 ကို မဖြစ်မနေရုပ်သိမ်းမှု" ခေါင်းစဉ်ပါ blog.cloudflare.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50818064) · [Source](https://github.com/google/anneal)
+[Discuss on HN](https://news.ycombinator.com/item?id=50836021) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 
-4. AI ၏ အခြေအနေ၊ 2026
+4. Theta – တိုက်ရိုက်နျူးရွန်ကွန်ရက်အလေးချိန်များဖြင့် လေ့ကျင့်ထားသော အခြေခံမော်ဒယ်တစ်ခု
 
-🔶 Hacker News · ⬆️ 527 points · 💬 177 comments · 👤 vinhnx
+🔶 Hacker News · ⬆️ 586 points · 💬 189 comments · 👤 goatley
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "State of AI, 2026" ခေါင်းစဉ်ပါ openrouter.ai သို့ လင့်ခ်တစ်ခု။
+"Theta – တိုက်ရိုက်နျူးရွန်ကွန်ရက်အလေးချိန်များဖြင့် လေ့ကျင့်ထားသော အခြေခံပုံစံ" ဟူသော ခေါင်းစဉ်ပါ weightspacelabs.ai သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50810899) · [Source](https://openrouter.ai/state-of-ai/2026)
+[Discuss on HN](https://news.ycombinator.com/item?id=50823377) · [Source](https://weightspacelabs.ai/theta/)
 
-5. Vega
+5. ဒိန်းမတ်နိုင်ငံမှ အကျိုးအမြတ်မယူသော ဖေ့စ်ဘွတ်ခ် အစားထိုးကွန်ရက်သည် ၎င်း၏ နှစ်နှစ်တာ အသုံးပြုသူပန်းတိုင်ကို နှစ်ရက်အတွင်းပင် ဖြတ်ကျော်ခဲ့သည်
 
-🔶 Hacker News · ⬆️ 448 points · 💬 109 comments · 👤 lnivlac
+🔶 Hacker News · ⬆️ 541 points · 💬 237 comments · 👤 qznc
 
-nianticspatial.com သို့ "Vega" ဟုခေါင်းစဉ်တပ်ထားသော လင့်ခ်တစ်ခုသည် အဆိုပါဝက်ဘ်ဆိုက်၏ ပထမစာမျက်နှာတွင် လူသိများသော သတင်းဖြစ်ပြီး ဆွေးနွေးမှုများစွာကို ဆွဲဆောင်ထားသည်။
+"ဒိန်းမတ်နိုင်ငံမှ အကျိုးအမြတ်မယူသော Facebook အစားထိုးကွန်ရက်သည် ၎င်း၏ နှစ်နှစ်တာ အသုံးပြုသူပစ်မှတ်ကို နှစ်ရက်အတွင်း ကျော်လွန်ခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ maccus.fr သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50813095) · [Source](https://www.nianticspatial.com/blog/vega)
+[Discuss on HN](https://news.ycombinator.com/item?id=50836606) · [Source](https://maccus.fr/en/theta-danish-social-network/)
 
-6. ဒေသတွင်း LLM ဖွံ့ဖြိုးတိုးတက်မှုသည် ဤနေရာတွင်ရှိပါသလား။
+6. Olo – BeOS စိတ်ဓာတ်ဖြင့် Linux အတွက် ဒက်စ်တော့တစ်ခုလုံး
 
-🔶 Hacker News · ⬆️ 426 points · 💬 373 comments · 👤 mpweiher
+🔶 Hacker News · ⬆️ 529 points · 💬 258 comments · 👤 akka47
 
-ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းဖြစ်သည့် ဆွေးနွေးချက်များစွာ ပါဝင်သည့် "ဒေသတွင်း LLM ဖွံ့ဖြိုးတိုးတက်မှု ရောက်ရှိလာပြီလား" ခေါင်းစဉ်ပါ blog.klabbet.com သို့ လင့်ခ်တစ်ခု။
+"Olo – BeOS စိတ်ဓာတ်ဖြင့် Linux အတွက် ဒက်စ်တော့တစ်ခုလုံး" ဟူသော ခေါင်းစဉ်ဖြင့် olo-desktop.com သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ အမှတ်အများဆုံးရရှိသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50806994) · [Source](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50829167) · [Source](https://olo-desktop.com/)
 
-7. Un cri de Cœur chiffré- ကုဒ်ဝှက်နည်းသုတေသနအတွက် LLM အသုံးပြုမှုကို ကန့်သတ်ခြင်းသည် မကောင်းပါ
+7. iOS 27 ကို Android ရှိ အက်ပ်တစ်ခုအဖြစ်ဖွင့်ပါ
 
-🔶 Hacker News · ⬆️ 413 points · 💬 165 comments · 👤 tptacek
+🔶 Hacker News · ⬆️ 424 points · 💬 140 comments · 👤 jeswin
 
-"Un cri de Cœur chiffré: LLM အသုံးပြုမှုကို ကုဒ်ဝှက်စနစ်ဆိုင်ရာ သုတေသနအတွက် ကန့်သတ်ခြင်းသည် မကောင်းပါ" ဟု ခေါင်းစဉ်တပ်ထားသည့် web.eecs.umich.edu သို့ ချိတ်ဆက်သည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+ရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းဖြစ်သည့် "iOS 27 ကို Android ရှိ အက်ပ်တစ်ခုအဖြစ် လုပ်ဆောင်ပါ" ဟူသော ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခု။ ၎င်းသည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50813672) · [Source](https://web.eecs.umich.edu/~paulgrub/essay.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50833569) · [Source](https://github.com/tiann/iDroid)
 
-8. Sans AI ကို AI က ကောင်းကောင်းဖတ်နိုင်ပါတယ်။ ကျွန်ုပ်အတွက်တော့ လုံးဝမဖတ်ရပါဘူး
+8. အခမဲ့ပုံစံပြပုံများ
 
-🦞 Lobsters · ⬆️ 70 points · 💬 31 comments · 👤 ettolrach
+🦞 Lobsters · ⬆️ 80 points · 💬 34 comments · 👤 giacomo_cavalieri
 
-"Sans AI သည် AI အတွက် ကောင်းစွာဖတ်နိုင်သည်။ ကျွန်ုပ်အတွက်တော့ လုံးဝဖတ်လို့မရပါဘူး"။
+"အခမဲ့ အထောက်အထားများ" ခေါင်းစဉ်ပါ elm-lang.org သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/zvdlk0) · [Source](https://xogium.me/sans-ai-reads-fine-to-ai)
+[Discuss on Lobsters](https://lobste.rs/s/rdrc21) · [Source](https://elm-lang.org/news/proofs-for-free)
 
-9. ကျွန်ုပ်၏ ပထမဆုံးစာအုပ်အတွက် နည်းပညာစုစည်းမှု
+9. Neovim 0.13- မာလ်တီကာဆာ၊ ရီမုတ်-SSH၊ vim.async
 
-🦞 Lobsters · ⬆️ 57 points · 💬 33 comments · 👤 mtlynch
+🦞 Lobsters · ⬆️ 67 points · 💬 31 comments · 👤 lukasmwerner
 
-"ကျွန်ုပ်၏ ပထမဆုံးစာအုပ်အတွက် နည်းပညာစုစည်းမှု" ခေါင်းစဉ်ပါ refactoringenglish.com သို့ လင့်ခ်တစ်ခု။
+"Neovim 0.13- မာလ်တီကာဆာ၊ ရီမုတ်-SSH၊ vim.async" ဟူသော ခေါင်းစဉ်ပါ neovim.io သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/kffzv8) · [Source](https://refactoringenglish.com/blog/tech-stack-first-book/)
+[Discuss on Lobsters](https://lobste.rs/s/caqnj4) · [Source](https://neovim.io/news/release-0.13/)
 
-10. အရာအားလုံးကို မှတ်တမ်းတင်ပါ
+10. Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း
 
-🦞 Lobsters · ⬆️ 48 points · 💬 18 comments · 👤 liberty
+🦞 Lobsters · ⬆️ 28 points · 💬 10 comments · 👤 robalex
 
-"အရာအားလုံးကို မှတ်တမ်းတင်ပါ" ဟု ခေါင်းစဉ်တပ်ထားသော gracefulliberty.com သို့ လင့်ခ်တစ်ခု။
+"Cloudflare ၏ ဘယ်လ်ဂျီယံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းမှု" ခေါင်းစဉ်ပါ blog.cloudflare.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/y9vqdq) · [Source](https://gracefulliberty.com/articles/document-everything/)
+[Discuss on Lobsters](https://lobste.rs/s/ezlwzo) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 
-*daily-tech-digest · MileFisher · 2026-12-09T14:24:15.700Z*
+*daily-tech-digest · MileFisher · 2026-12-10T16:30:08.728Z*

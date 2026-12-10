@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "item?id=50837118",
+      "title": {
+        "en": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "my": "GitHub ပံ့ပိုးသူများသည် $1k လှူဒါန်းမှုမှ $1k ကျသင့်ငွေကောက်ခံခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1852,
+      "comments": 395,
+      "author": "hyperknot",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50837118"
+    },
+    {
+      "id": "item?id=50826306",
+      "title": {
+        "en": "The internet needs new locks. Don't let NSA pick them",
+        "my": "အင်တာနက်သည် လုံခြုံရေးစနစ်အသစ်များ လိုအပ်ပါသည်။ NSA ကို ၎င်းတို့ကို ရွေးချယ်ခွင့်မပေးပါနှင့်။"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1241,
+      "comments": 501,
+      "author": "charlieok",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50826306"
+    },
+    {
+      "id": "item?id=50836021",
+      "title": {
+        "en": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "my": "Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 711,
+      "comments": 438,
+      "author": "janee",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50836021"
+    },
+    {
+      "id": "item?id=50823377",
+      "title": {
+        "en": "Theta – A foundation model trained on neural network weights directly",
+        "my": "Theta – တိုက်ရိုက်နျူးရွန်ကွန်ရက်အလေးချိန်များဖြင့် လေ့ကျင့်ထားသော အခြေခံမော်ဒယ်တစ်ခု"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 586,
+      "comments": 189,
+      "author": "goatley",
+      "url": "https://weightspacelabs.ai/theta/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50823377"
+    },
+    {
+      "id": "item?id=50836606",
+      "title": {
+        "en": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "my": "ဒိန်းမတ်နိုင်ငံမှ အကျိုးအမြတ်မယူသော ဖေ့စ်ဘွတ်ခ် အစားထိုးကွန်ရက်သည် ၎င်း၏ နှစ်နှစ်တာ အသုံးပြုသူပန်းတိုင်ကို နှစ်ရက်အတွင်းပင် ဖြတ်ကျော်ခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 541,
+      "comments": 237,
+      "author": "qznc",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50836606"
+    },
+    {
+      "id": "item?id=50829167",
+      "title": {
+        "en": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+        "my": "Olo – BeOS စိတ်ဓာတ်ဖြင့် Linux အတွက် ဒက်စ်တော့တစ်ခုလုံး"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 529,
+      "comments": 258,
+      "author": "akka47",
+      "url": "https://olo-desktop.com/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50829167"
+    },
+    {
+      "id": "item?id=50833569",
+      "title": {
+        "en": "Run iOS 27 as an App on Android",
+        "my": "iOS 27 ကို Android ရှိ အက်ပ်တစ်ခုအဖြစ်ဖွင့်ပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 424,
+      "comments": 140,
+      "author": "jeswin",
+      "url": "https://github.com/tiann/iDroid",
+      "discussUrl": "https://news.ycombinator.com/item?id=50833569"
+    },
+    {
+      "id": "rdrc21",
+      "title": {
+        "en": "Proofs for free",
+        "my": "အခမဲ့ပုံစံပြပုံများ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 80,
+      "comments": 34,
+      "author": "giacomo_cavalieri",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "discussUrl": "https://lobste.rs/s/rdrc21"
+    },
+    {
+      "id": "caqnj4",
+      "title": {
+        "en": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+        "my": "Neovim 0.13- မာလ်တီကာဆာ၊ ရီမုတ်-SSH၊ vim.async"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 67,
+      "comments": 31,
+      "author": "lukasmwerner",
+      "url": "https://neovim.io/news/release-0.13/",
+      "discussUrl": "https://lobste.rs/s/caqnj4"
+    },
+    {
+      "id": "ezlwzo",
+      "title": {
+        "en": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+        "my": "Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 28,
+      "comments": 10,
+      "author": "robalex",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "discussUrl": "https://lobste.rs/s/ezlwzo"
+    }
+  ]
+}

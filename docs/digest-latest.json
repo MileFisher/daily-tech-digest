@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
-      "id": "item?id=50810966",
+      "id": "item?id=50837118",
       "title": {
-        "en": "Nano Banana 3",
-        "my": "နနို ငှက်ပျောသီး 3"
+        "en": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "my": "GitHub ပံ့ပိုးသူများသည် $1k လှူဒါန်းမှုမှ $1k ကျသင့်ငွေကောက်ခံခဲ့သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1170,
-      "comments": 538,
-      "author": "ollin",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50810966"
+      "score": 1852,
+      "comments": 395,
+      "author": "hyperknot",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50837118"
     },
     {
-      "id": "item?id=50809071",
+      "id": "item?id=50826306",
       "title": {
-        "en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "my": "ဒေါ်နယ် ကနတ်၏ “ကလော့နှင့် ကွန်ပျူတာပရိုဂရမ်ရေးသားခြင်းအနုပညာ” ဟောပြောပွဲတွင်"
+        "en": "The internet needs new locks. Don't let NSA pick them",
+        "my": "အင်တာနက်သည် လုံခြုံရေးစနစ်အသစ်များ လိုအပ်ပါသည်။ NSA ကို ၎င်းတို့ကို ရွေးချယ်ခွင့်မပေးပါနှင့်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 963,
-      "comments": 611,
-      "author": "encyclopedism",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "discussUrl": "https://news.ycombinator.com/item?id=50809071"
+      "score": 1241,
+      "comments": 501,
+      "author": "charlieok",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50826306"
     },
     {
-      "id": "item?id=50818064",
+      "id": "item?id=50836021",
       "title": {
-        "en": "Anneal – Formal verification for Rust programs in Lean 4",
-        "my": "Anneal – Lean 4 ရှိ Rust ပရိုဂရမ်များအတွက် တရားဝင်စိစစ်အတည်ပြုခြင်း"
+        "en": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "my": "Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 711,
+      "comments": 438,
+      "author": "janee",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50836021"
+    },
+    {
+      "id": "item?id=50823377",
+      "title": {
+        "en": "Theta – A foundation model trained on neural network weights directly",
+        "my": "Theta – တိုက်ရိုက်နျူးရွန်ကွန်ရက်အလေးချိန်များဖြင့် လေ့ကျင့်ထားသော အခြေခံမော်ဒယ်တစ်ခု"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 586,
+      "comments": 189,
+      "author": "goatley",
+      "url": "https://weightspacelabs.ai/theta/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50823377"
+    },
+    {
+      "id": "item?id=50836606",
+      "title": {
+        "en": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "my": "ဒိန်းမတ်နိုင်ငံမှ အကျိုးအမြတ်မယူသော ဖေ့စ်ဘွတ်ခ် အစားထိုးကွန်ရက်သည် ၎င်း၏ နှစ်နှစ်တာ အသုံးပြုသူပန်းတိုင်ကို နှစ်ရက်အတွင်းပင် ဖြတ်ကျော်ခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 541,
+      "comments": 237,
+      "author": "qznc",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50836606"
+    },
+    {
+      "id": "item?id=50829167",
+      "title": {
+        "en": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+        "my": "Olo – BeOS စိတ်ဓာတ်ဖြင့် Linux အတွက် ဒက်စ်တော့တစ်ခုလုံး"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
       "score": 529,
-      "comments": 148,
-      "author": "droidjj",
-      "url": "https://github.com/google/anneal",
-      "discussUrl": "https://news.ycombinator.com/item?id=50818064"
+      "comments": 258,
+      "author": "akka47",
+      "url": "https://olo-desktop.com/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50829167"
     },
     {
-      "id": "item?id=50810899",
+      "id": "item?id=50833569",
       "title": {
-        "en": "State of AI, 2026",
-        "my": "AI ၏ အခြေအနေ၊ 2026"
+        "en": "Run iOS 27 as an App on Android",
+        "my": "iOS 27 ကို Android ရှိ အက်ပ်တစ်ခုအဖြစ်ဖွင့်ပါ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 527,
-      "comments": 177,
-      "author": "vinhnx",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "discussUrl": "https://news.ycombinator.com/item?id=50810899"
+      "score": 424,
+      "comments": 140,
+      "author": "jeswin",
+      "url": "https://github.com/tiann/iDroid",
+      "discussUrl": "https://news.ycombinator.com/item?id=50833569"
     },
     {
-      "id": "item?id=50813095",
+      "id": "rdrc21",
       "title": {
-        "en": "Vega",
-        "my": "Vega"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 448,
-      "comments": 109,
-      "author": "lnivlac",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "discussUrl": "https://news.ycombinator.com/item?id=50813095"
-    },
-    {
-      "id": "item?id=50806994",
-      "title": {
-        "en": "Local LLM development is here?",
-        "my": "ဒေသတွင်း LLM ဖွံ့ဖြိုးတိုးတက်မှုသည် ဤနေရာတွင်ရှိပါသလား။"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 426,
-      "comments": 373,
-      "author": "mpweiher",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50806994"
-    },
-    {
-      "id": "item?id=50813672",
-      "title": {
-        "en": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "my": "Un cri de Cœur chiffré- ကုဒ်ဝှက်နည်းသုတေသနအတွက် LLM အသုံးပြုမှုကို ကန့်သတ်ခြင်းသည် မကောင်းပါ"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 413,
-      "comments": 165,
-      "author": "tptacek",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50813672"
-    },
-    {
-      "id": "zvdlk0",
-      "title": {
-        "en": "Sans AI reads fine to AI. It doesn't read at all to me",
-        "my": "Sans AI ကို AI က ကောင်းကောင်းဖတ်နိုင်ပါတယ်။ ကျွန်ုပ်အတွက်တော့ လုံးဝမဖတ်ရပါဘူး"
+        "en": "Proofs for free",
+        "my": "အခမဲ့ပုံစံပြပုံများ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 70,
+      "score": 80,
+      "comments": 34,
+      "author": "giacomo_cavalieri",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "discussUrl": "https://lobste.rs/s/rdrc21"
+    },
+    {
+      "id": "caqnj4",
+      "title": {
+        "en": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+        "my": "Neovim 0.13- မာလ်တီကာဆာ၊ ရီမုတ်-SSH၊ vim.async"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 67,
       "comments": 31,
-      "author": "ettolrach",
-      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
-      "discussUrl": "https://lobste.rs/s/zvdlk0"
+      "author": "lukasmwerner",
+      "url": "https://neovim.io/news/release-0.13/",
+      "discussUrl": "https://lobste.rs/s/caqnj4"
     },
     {
-      "id": "kffzv8",
+      "id": "ezlwzo",
       "title": {
-        "en": "The Tech Stack for My First Book",
-        "my": "ကျွန်ုပ်၏ ပထမဆုံးစာအုပ်အတွက် နည်းပညာစုစည်းမှု"
+        "en": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+        "my": "Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 57,
-      "comments": 33,
-      "author": "mtlynch",
-      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
-      "discussUrl": "https://lobste.rs/s/kffzv8"
-    },
-    {
-      "id": "y9vqdq",
-      "title": {
-        "en": "Document Everything",
-        "my": "အရာအားလုံးကို မှတ်တမ်းတင်ပါ"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 48,
-      "comments": 18,
-      "author": "liberty",
-      "url": "https://gracefulliberty.com/articles/document-everything/",
-      "discussUrl": "https://lobste.rs/s/y9vqdq"
+      "score": 28,
+      "comments": 10,
+      "author": "robalex",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "discussUrl": "https://lobste.rs/s/ezlwzo"
     }
   ]
 }

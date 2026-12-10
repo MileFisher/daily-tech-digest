@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-09
+# 🗞️ Daily Tech Digest — 2026-12-10
 
-> Top 10 stories from Hacker News & Lobsters · Generated 21:24 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 23:30 ICT
 
 ---
 
-1. Nano Banana 3
+1. GitHub Sponsors took a $1k fee on a $1k donation
 
-🔶 Hacker News · ⬆️ 1170 points · 💬 538 comments · 👤 ollin
+🔶 Hacker News · ⬆️ 1852 points · 💬 395 comments · 👤 hyperknot
 
-A link to blog.google titled "Nano Banana 3", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to hyperknot.com titled "GitHub Sponsors took a $1k fee on a $1k donation", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50810966) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50837118) · [Source](https://hyperknot.com/blog/github-sponsors-fee-bug/)
 
-2. On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
+2. The internet needs new locks. Don't let NSA pick them
 
-🔶 Hacker News · ⬆️ 963 points · 💬 611 comments · 👤 encyclopedism
+🔶 Hacker News · ⬆️ 1241 points · 💬 501 comments · 👤 charlieok
 
-A link to lesswrong.com titled "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to soghoian.net titled "The internet needs new locks. Don't let NSA pick them", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50809071) · [Source](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+[Discuss on HN](https://news.ycombinator.com/item?id=50826306) · [Source](https://soghoian.net/blog/internet-needs-new-locks/)
 
-3. Anneal – Formal verification for Rust programs in Lean 4
+3. Cloudflare's forced withdrawal of 1.1.1.1 from Belgium
 
-🔶 Hacker News · ⬆️ 529 points · 💬 148 comments · 👤 droidjj
+🔶 Hacker News · ⬆️ 711 points · 💬 438 comments · 👤 janee
 
-A link to github.com titled "Anneal – Formal verification for Rust programs in Lean 4", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to blog.cloudflare.com titled "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50818064) · [Source](https://github.com/google/anneal)
+[Discuss on HN](https://news.ycombinator.com/item?id=50836021) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 
-4. State of AI, 2026
+4. Theta – A foundation model trained on neural network weights directly
 
-🔶 Hacker News · ⬆️ 527 points · 💬 177 comments · 👤 vinhnx
+🔶 Hacker News · ⬆️ 586 points · 💬 189 comments · 👤 goatley
 
-A link to openrouter.ai titled "State of AI, 2026", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to weightspacelabs.ai titled "Theta – A foundation model trained on neural network weights directly", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50810899) · [Source](https://openrouter.ai/state-of-ai/2026)
+[Discuss on HN](https://news.ycombinator.com/item?id=50823377) · [Source](https://weightspacelabs.ai/theta/)
 
-5. Vega
+5. Danish nonprofit Facebook alternative passed its two-year user goal in two days
 
-🔶 Hacker News · ⬆️ 448 points · 💬 109 comments · 👤 lnivlac
+🔶 Hacker News · ⬆️ 541 points · 💬 237 comments · 👤 qznc
 
-A link to nianticspatial.com titled "Vega", a popular story on the front page, drawing significant discussion.
+A link to maccus.fr titled "Danish nonprofit Facebook alternative passed its two-year user goal in two days", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50813095) · [Source](https://www.nianticspatial.com/blog/vega)
+[Discuss on HN](https://news.ycombinator.com/item?id=50836606) · [Source](https://maccus.fr/en/theta-danish-social-network/)
 
-6. Local LLM development is here?
+6. Olo – A whole desktop for Linux, in the spirit of BeOS
 
-🔶 Hacker News · ⬆️ 426 points · 💬 373 comments · 👤 mpweiher
+🔶 Hacker News · ⬆️ 529 points · 💬 258 comments · 👤 akka47
 
-A link to blog.klabbet.com titled "Local LLM development is here?", a popular story on the front page, with an active discussion thread.
+A link to olo-desktop.com titled "Olo – A whole desktop for Linux, in the spirit of BeOS", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50806994) · [Source](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50829167) · [Source](https://olo-desktop.com/)
 
-7. Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
+7. Run iOS 27 as an App on Android
 
-🔶 Hacker News · ⬆️ 413 points · 💬 165 comments · 👤 tptacek
+🔶 Hacker News · ⬆️ 424 points · 💬 140 comments · 👤 jeswin
 
-A link to web.eecs.umich.edu titled "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad", a popular story on the front page, drawing significant discussion.
+A link to github.com titled "Run iOS 27 as an App on Android", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50813672) · [Source](https://web.eecs.umich.edu/~paulgrub/essay.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50833569) · [Source](https://github.com/tiann/iDroid)
 
-8. Sans AI reads fine to AI. It doesn't read at all to me
+8. Proofs for free
 
-🦞 Lobsters · ⬆️ 70 points · 💬 31 comments · 👤 ettolrach
+🦞 Lobsters · ⬆️ 80 points · 💬 34 comments · 👤 giacomo_cavalieri
 
-A link to xogium.me titled "Sans AI reads fine to AI. It doesn't read at all to me".
+A link to elm-lang.org titled "Proofs for free".
 
-[Discuss on Lobsters](https://lobste.rs/s/zvdlk0) · [Source](https://xogium.me/sans-ai-reads-fine-to-ai)
+[Discuss on Lobsters](https://lobste.rs/s/rdrc21) · [Source](https://elm-lang.org/news/proofs-for-free)
 
-9. The Tech Stack for My First Book
+9. Neovim 0.13: Multicursor, Remote-SSH, vim.async
 
-🦞 Lobsters · ⬆️ 57 points · 💬 33 comments · 👤 mtlynch
+🦞 Lobsters · ⬆️ 67 points · 💬 31 comments · 👤 lukasmwerner
 
-A link to refactoringenglish.com titled "The Tech Stack for My First Book".
+A link to neovim.io titled "Neovim 0.13: Multicursor, Remote-SSH, vim.async".
 
-[Discuss on Lobsters](https://lobste.rs/s/kffzv8) · [Source](https://refactoringenglish.com/blog/tech-stack-first-book/)
+[Discuss on Lobsters](https://lobste.rs/s/caqnj4) · [Source](https://neovim.io/news/release-0.13/)
 
-10. Document Everything
+10. Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
 
-🦞 Lobsters · ⬆️ 48 points · 💬 18 comments · 👤 liberty
+🦞 Lobsters · ⬆️ 28 points · 💬 10 comments · 👤 robalex
 
-A link to gracefulliberty.com titled "Document Everything".
+A link to blog.cloudflare.com titled "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium".
 
-[Discuss on Lobsters](https://lobste.rs/s/y9vqdq) · [Source](https://gracefulliberty.com/articles/document-everything/)
+[Discuss on Lobsters](https://lobste.rs/s/ezlwzo) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 
-*daily-tech-digest · MileFisher · 2026-12-09T14:24:15.700Z*
+*daily-tech-digest · MileFisher · 2026-12-10T16:30:08.728Z*
