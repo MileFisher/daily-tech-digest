@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-10
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-12
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 23:30 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 00:45 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. GitHub ပံ့ပိုးသူများသည် $1k လှူဒါန်းမှုမှ $1k ကျသင့်ငွေကောက်ခံခဲ့သည်
+1. Dario Amodei wants to destroy open LLMs through the TRACE Act?
 
-🔶 Hacker News · ⬆️ 1852 points · 💬 395 comments · 👤 hyperknot
+🔶 Hacker News · ⬆️ 1396 points · 💬 641 comments · 👤 theorchid
 
-"GitHub Sponsors သည် $1k လှူဒါန်းမှုတစ်ခုမှ $1k အခကြေးငွေကောက်ယူခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ hyperknot.com သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
+A link to impidev.substack.com titled "Dario Amodei wants to destroy open LLMs through the TRACE Act?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50837118) · [Source](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50852005) · [Source](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 
-2. အင်တာနက်သည် လုံခြုံရေးစနစ်အသစ်များ လိုအပ်ပါသည်။ NSA ကို ၎င်းတို့ကို ရွေးချယ်ခွင့်မပေးပါနှင့်။
+2. Evangelion UI
 
-🔶 Hacker News · ⬆️ 1241 points · 💬 501 comments · 👤 charlieok
+🔶 Hacker News · ⬆️ 991 points · 💬 175 comments · 👤 frownyface
 
-"အင်တာနက်သည် လော့ခ်အသစ်များ လိုအပ်သည်။ NSA ကို ၎င်းတို့ကို ရွေးချယ်ခွင့်မပေးပါနှင့်" ဟူသော ခေါင်းစဉ်ပါသည့် လင့်ခ်တစ်ခုသည် ပင်မစာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းတစ်ခု ပါဝင်ပါသည်။
+A link to ff.bio titled "Evangelion UI", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50826306) · [Source](https://soghoian.net/blog/internet-needs-new-locks/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50842081) · [Source](https://www.ff.bio/ui/evangelion)
 
-3. Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း
+3. Is your son an open source AI hacker?
 
-🔶 Hacker News · ⬆️ 711 points · 💬 438 comments · 👤 janee
+🔶 Hacker News · ⬆️ 944 points · 💬 163 comments · 👤 lxe
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု ပါဝင်သည့် "Cloudflare ၏ ဘယ်လ်ဂျီယံမှ 1.1.1.1 ကို မဖြစ်မနေရုပ်သိမ်းမှု" ခေါင်းစဉ်ပါ blog.cloudflare.com သို့ လင့်ခ်တစ်ခု။
+A link to trustmebrocertificateauthority.com titled "Is your son an open source AI hacker?", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50836021) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50848787) · [Source](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 
-4. Theta – တိုက်ရိုက်နျူးရွန်ကွန်ရက်အလေးချိန်များဖြင့် လေ့ကျင့်ထားသော အခြေခံမော်ဒယ်တစ်ခု
+4. Attention really is all you need
 
-🔶 Hacker News · ⬆️ 586 points · 💬 189 comments · 👤 goatley
+🔶 Hacker News · ⬆️ 759 points · 💬 254 comments · 👤 nick007
 
-"Theta – တိုက်ရိုက်နျူးရွန်ကွန်ရက်အလေးချိန်များဖြင့် လေ့ကျင့်ထားသော အခြေခံပုံစံ" ဟူသော ခေါင်းစဉ်ပါ weightspacelabs.ai သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+A link to nickalexander.org titled "Attention really is all you need", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50823377) · [Source](https://weightspacelabs.ai/theta/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50843521) · [Source](https://nickalexander.org/attention-really-is-all-you-need.html)
 
-5. ဒိန်းမတ်နိုင်ငံမှ အကျိုးအမြတ်မယူသော ဖေ့စ်ဘွတ်ခ် အစားထိုးကွန်ရက်သည် ၎င်း၏ နှစ်နှစ်တာ အသုံးပြုသူပန်းတိုင်ကို နှစ်ရက်အတွင်းပင် ဖြတ်ကျော်ခဲ့သည်
+5. GitLab pushes a prompt injection to every instance
 
-🔶 Hacker News · ⬆️ 541 points · 💬 237 comments · 👤 qznc
+🔶 Hacker News · ⬆️ 748 points · 💬 392 comments · 👤 gwehrli
 
-"ဒိန်းမတ်နိုင်ငံမှ အကျိုးအမြတ်မယူသော Facebook အစားထိုးကွန်ရက်သည် ၎င်း၏ နှစ်နှစ်တာ အသုံးပြုသူပစ်မှတ်ကို နှစ်ရက်အတွင်း ကျော်လွန်ခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ maccus.fr သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+A link to blog.dera.page titled "GitLab pushes a prompt injection to every instance", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50836606) · [Source](https://maccus.fr/en/theta-danish-social-network/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50843712) · [Source](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 
-6. Olo – BeOS စိတ်ဓာတ်ဖြင့် Linux အတွက် ဒက်စ်တော့တစ်ခုလုံး
+6. Gemini Transcribe 1
 
-🔶 Hacker News · ⬆️ 529 points · 💬 258 comments · 👤 akka47
+🔶 Hacker News · ⬆️ 570 points · 💬 290 comments · 👤 acossta
 
-"Olo – BeOS စိတ်ဓာတ်ဖြင့် Linux အတွက် ဒက်စ်တော့တစ်ခုလုံး" ဟူသော ခေါင်းစဉ်ဖြင့် olo-desktop.com သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ အမှတ်အများဆုံးရရှိသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+A link to blog.google titled "Gemini Transcribe 1", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50829167) · [Source](https://olo-desktop.com/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50841026) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 
-7. iOS 27 ကို Android ရှိ အက်ပ်တစ်ခုအဖြစ်ဖွင့်ပါ
+7. Bring back netbooks please
 
-🔶 Hacker News · ⬆️ 424 points · 💬 140 comments · 👤 jeswin
+🔶 Hacker News · ⬆️ 549 points · 💬 522 comments · 👤 speckx
 
-ရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းဖြစ်သည့် "iOS 27 ကို Android ရှိ အက်ပ်တစ်ခုအဖြစ် လုပ်ဆောင်ပါ" ဟူသော ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခု။ ၎င်းသည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+A link to jetgirl.art titled "Bring back netbooks please", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50833569) · [Source](https://github.com/tiann/iDroid)
+[Discuss on HN](https://news.ycombinator.com/item?id=50844197) · [Source](https://jetgirl.art/bring-back-netbooks-please/)
 
-8. အခမဲ့ပုံစံပြပုံများ
+8. Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
 
-🦞 Lobsters · ⬆️ 80 points · 💬 34 comments · 👤 giacomo_cavalieri
+🦞 Lobsters · ⬆️ 78 points · 💬 21 comments · 👤 robalex
 
-"အခမဲ့ အထောက်အထားများ" ခေါင်းစဉ်ပါ elm-lang.org သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on Lobsters](https://lobste.rs/s/rdrc21) · [Source](https://elm-lang.org/news/proofs-for-free)
-
-9. Neovim 0.13- မာလ်တီကာဆာ၊ ရီမုတ်-SSH၊ vim.async
-
-🦞 Lobsters · ⬆️ 67 points · 💬 31 comments · 👤 lukasmwerner
-
-"Neovim 0.13- မာလ်တီကာဆာ၊ ရီမုတ်-SSH၊ vim.async" ဟူသော ခေါင်းစဉ်ပါ neovim.io သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on Lobsters](https://lobste.rs/s/caqnj4) · [Source](https://neovim.io/news/release-0.13/)
-
-10. Cloudflare ၏ ဘယ်လ်ဂျီယံနိုင်ငံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းခြင်း
-
-🦞 Lobsters · ⬆️ 28 points · 💬 10 comments · 👤 robalex
-
-"Cloudflare ၏ ဘယ်လ်ဂျီယံမှ 1.1.1.1 ကို မဖြစ်မနေ ရုပ်သိမ်းမှု" ခေါင်းစဉ်ပါ blog.cloudflare.com သို့ လင့်ခ်တစ်ခု။
+A link to blog.cloudflare.com titled "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium".
 
 [Discuss on Lobsters](https://lobste.rs/s/ezlwzo) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 
-*daily-tech-digest · MileFisher · 2026-12-10T16:30:08.728Z*
+9. libexpat and Sorona.xyz are not on the same team
+
+🦞 Lobsters · ⬆️ 70 points · 💬 14 comments · 👤 hanno
+
+A link to blog.hartwork.org titled "libexpat and Sorona.xyz are not on the same team".
+
+[Discuss on Lobsters](https://lobste.rs/s/dybvkn) · [Source](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
+
+10. God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems
+
+🦞 Lobsters · ⬆️ 60 points · 💬 2 comments · 👤 unlobito
+
+A link to eaton-works.com titled "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems".
+
+[Discuss on Lobsters](https://lobste.rs/s/bxl8wi) · [Source](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
+
+*daily-tech-digest · MileFisher · 2026-12-11T17:45:13.035Z*

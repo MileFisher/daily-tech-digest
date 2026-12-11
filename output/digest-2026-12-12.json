@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "item?id=50852005",
+      "title": {
+        "en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "my": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1396,
+      "comments": 641,
+      "author": "theorchid",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "discussUrl": "https://news.ycombinator.com/item?id=50852005"
+    },
+    {
+      "id": "item?id=50842081",
+      "title": {
+        "en": "Evangelion UI",
+        "my": "Evangelion UI"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 991,
+      "comments": 175,
+      "author": "frownyface",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "discussUrl": "https://news.ycombinator.com/item?id=50842081"
+    },
+    {
+      "id": "item?id=50848787",
+      "title": {
+        "en": "Is your son an open source AI hacker?",
+        "my": "Is your son an open source AI hacker?"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 944,
+      "comments": 163,
+      "author": "lxe",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50848787"
+    },
+    {
+      "id": "item?id=50843521",
+      "title": {
+        "en": "Attention really is all you need",
+        "my": "Attention really is all you need"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 759,
+      "comments": 254,
+      "author": "nick007",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50843521"
+    },
+    {
+      "id": "item?id=50843712",
+      "title": {
+        "en": "GitLab pushes a prompt injection to every instance",
+        "my": "GitLab pushes a prompt injection to every instance"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 748,
+      "comments": 392,
+      "author": "gwehrli",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50843712"
+    },
+    {
+      "id": "item?id=50841026",
+      "title": {
+        "en": "Gemini Transcribe 1",
+        "my": "Gemini Transcribe 1"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 570,
+      "comments": 290,
+      "author": "acossta",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50841026"
+    },
+    {
+      "id": "item?id=50844197",
+      "title": {
+        "en": "Bring back netbooks please",
+        "my": "Bring back netbooks please"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 549,
+      "comments": 522,
+      "author": "speckx",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50844197"
+    },
+    {
+      "id": "ezlwzo",
+      "title": {
+        "en": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+        "my": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 78,
+      "comments": 21,
+      "author": "robalex",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "discussUrl": "https://lobste.rs/s/ezlwzo"
+    },
+    {
+      "id": "dybvkn",
+      "title": {
+        "en": "libexpat and Sorona.xyz are not on the same team",
+        "my": "libexpat and Sorona.xyz are not on the same team"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 70,
+      "comments": 14,
+      "author": "hanno",
+      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+      "discussUrl": "https://lobste.rs/s/dybvkn"
+    },
+    {
+      "id": "bxl8wi",
+      "title": {
+        "en": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
+        "my": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 60,
+      "comments": 2,
+      "author": "unlobito",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "discussUrl": "https://lobste.rs/s/bxl8wi"
+    }
+  ]
+}
