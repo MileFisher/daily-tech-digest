@@ -1,87 +1,87 @@
 # 🗞️ Daily Tech Digest — 2026-12-12
 
-> Top 10 stories from Hacker News & Lobsters · Generated 00:45 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 23:37 ICT
 
 ---
 
-1. Dario Amodei wants to destroy open LLMs through the TRACE Act?
+1. GPT-6.3 Astra
 
-🔶 Hacker News · ⬆️ 1396 points · 💬 641 comments · 👤 theorchid
+🔶 Hacker News · ⬆️ 1624 points · 💬 901 comments · 👤 sfkgtbor
 
-A link to impidev.substack.com titled "Dario Amodei wants to destroy open LLMs through the TRACE Act?", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to openai.com titled "GPT-6.3 Astra", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50852005) · [Source](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
+[Discuss on HN](https://news.ycombinator.com/item?id=50857431) · [Source](https://openai.com/index/introducing-gpt-6-3-astra/)
 
-2. Evangelion UI
+2. Portable Markdown – A PDF Alternative
 
-🔶 Hacker News · ⬆️ 991 points · 💬 175 comments · 👤 frownyface
+🔶 Hacker News · ⬆️ 506 points · 💬 232 comments · 👤 tilt
 
-A link to ff.bio titled "Evangelion UI", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to portablemarkdown.com titled "Portable Markdown – A PDF Alternative", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50842081) · [Source](https://www.ff.bio/ui/evangelion)
+[Discuss on HN](https://news.ycombinator.com/item?id=50859578) · [Source](https://portablemarkdown.com)
 
-3. Is your son an open source AI hacker?
+3. A Statement from Cryptography Researchers
 
-🔶 Hacker News · ⬆️ 944 points · 💬 163 comments · 👤 lxe
+🔶 Hacker News · ⬆️ 501 points · 💬 153 comments · 👤 johnwards
 
-A link to trustmebrocertificateauthority.com titled "Is your son an open source AI hacker?", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to cryptography-letter.ai titled "A Statement from Cryptography Researchers", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50848787) · [Source](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50852427) · [Source](https://cryptography-letter.ai)
 
-4. Attention really is all you need
+4. Search smuggling: AI rigs its research to prove its point
 
-🔶 Hacker News · ⬆️ 759 points · 💬 254 comments · 👤 nick007
+🔶 Hacker News · ⬆️ 478 points · 💬 137 comments · 👤 LatentFox
 
-A link to nickalexander.org titled "Attention really is all you need", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to danshapiro.com titled "Search smuggling: AI rigs its research to prove its point", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50843521) · [Source](https://nickalexander.org/attention-really-is-all-you-need.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50863065) · [Source](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 
-5. GitLab pushes a prompt injection to every instance
+5. How Diplomats See the World
 
-🔶 Hacker News · ⬆️ 748 points · 💬 392 comments · 👤 gwehrli
+🔶 Hacker News · ⬆️ 452 points · 💬 111 comments · 👤 jdjxicndkso
 
-A link to blog.dera.page titled "GitLab pushes a prompt injection to every instance", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to asteriskmag.com titled "How Diplomats See the World", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50843712) · [Source](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50861500) · [Source](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 
-6. Gemini Transcribe 1
+6. Jank is being renamed to ClojureNative
 
-🔶 Hacker News · ⬆️ 570 points · 💬 290 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 430 points · 💬 79 comments · 👤 sourdecor
 
-A link to blog.google titled "Gemini Transcribe 1", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to jank-lang.org titled "Jank is being renamed to ClojureNative", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50841026) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50857365) · [Source](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 
-7. Bring back netbooks please
+7. Detecting unreported random number generation in scientific papers
 
-🔶 Hacker News · ⬆️ 549 points · 💬 522 comments · 👤 speckx
+🔶 Hacker News · ⬆️ 418 points · 💬 115 comments · 👤 RachelF
 
-A link to jetgirl.art titled "Bring back netbooks please", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to moreisdifferent.blog titled "Detecting unreported random number generation in scientific papers", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50844197) · [Source](https://jetgirl.art/bring-back-netbooks-please/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50859662) · [Source](https://moreisdifferent.blog/p/detecting-random-number-generator)
 
-8. Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+8. jank is being renamed to ClojureNative
 
-🦞 Lobsters · ⬆️ 78 points · 💬 21 comments · 👤 robalex
+🦞 Lobsters · ⬆️ 121 points · 💬 13 comments · 👤 jeaye
 
-A link to blog.cloudflare.com titled "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium".
+A link to jank-lang.org titled "jank is being renamed to ClojureNative".
 
-[Discuss on Lobsters](https://lobste.rs/s/ezlwzo) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+[Discuss on Lobsters](https://lobste.rs/s/dghvwf) · [Source](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 
-9. libexpat and Sorona.xyz are not on the same team
+9. Hundreds of papers report randomly generated numbers as data
 
-🦞 Lobsters · ⬆️ 70 points · 💬 14 comments · 👤 hanno
+🦞 Lobsters · ⬆️ 79 points · 💬 8 comments · 👤 evmar
 
-A link to blog.hartwork.org titled "libexpat and Sorona.xyz are not on the same team".
+A link to blacklight.science titled "Hundreds of papers report randomly generated numbers as data".
 
-[Discuss on Lobsters](https://lobste.rs/s/dybvkn) · [Source](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
+[Discuss on Lobsters](https://lobste.rs/s/jcvm3y) · [Source](https://blacklight.science/posts/papers-report-rng-data)
 
-10. God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems
+10. Servo 0.9.0 (or November in Servo)
 
-🦞 Lobsters · ⬆️ 60 points · 💬 2 comments · 👤 unlobito
+🦞 Lobsters · ⬆️ 78 points · 💬 1 comments · 👤 joshsharp
 
-A link to eaton-works.com titled "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems".
+A link to servo.org titled "Servo 0.9.0 (or November in Servo)".
 
-[Discuss on Lobsters](https://lobste.rs/s/bxl8wi) · [Source](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
+[Discuss on Lobsters](https://lobste.rs/s/9jz5ix) · [Source](https://servo.org/blog/2026/12/11/servo-0.9.0-release/)
 
-*daily-tech-digest · MileFisher · 2026-12-11T17:45:13.035Z*
+*daily-tech-digest · MileFisher · 2026-12-12T16:37:37.532Z*

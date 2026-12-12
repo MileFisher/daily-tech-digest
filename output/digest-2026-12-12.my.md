@@ -1,87 +1,87 @@
 # 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-12
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 00:45 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 23:37 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Dario Amodei wants to destroy open LLMs through the TRACE Act?
+1. GPT-6.3 Astra
 
-🔶 Hacker News · ⬆️ 1396 points · 💬 641 comments · 👤 theorchid
+🔶 Hacker News · ⬆️ 1624 points · 💬 901 comments · 👤 sfkgtbor
 
-A link to impidev.substack.com titled "Dario Amodei wants to destroy open LLMs through the TRACE Act?", one of the highest-scoring stories on the front page, with an active discussion thread.
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "GPT-6.3 Astra" ခေါင်းစဉ်ပါ openai.com သို့ လင့်ခ်တစ်ခု၊ တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းတစ်ခုနှင့်အတူ။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50852005) · [Source](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
+[Discuss on HN](https://news.ycombinator.com/item?id=50857431) · [Source](https://openai.com/index/introducing-gpt-6-3-astra/)
 
-2. Evangelion UI
+2. Portable Markdown – PDF အစားသုံးနိုင်သည့် အခြားနည်းလမ်းတစ်ခု
 
-🔶 Hacker News · ⬆️ 991 points · 💬 175 comments · 👤 frownyface
+🔶 Hacker News · ⬆️ 506 points · 💬 232 comments · 👤 tilt
 
-A link to ff.bio titled "Evangelion UI", one of the highest-scoring stories on the front page, drawing significant discussion.
+"Portable Markdown – A PDF Alternative" ဟူသော ခေါင်းစဉ်ဖြင့် portablemarkdown.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50842081) · [Source](https://www.ff.bio/ui/evangelion)
+[Discuss on HN](https://news.ycombinator.com/item?id=50859578) · [Source](https://portablemarkdown.com)
 
-3. Is your son an open source AI hacker?
+3. ကုဒ်ဝှက်နည်း သုတေသီများ၏ ထုတ်ပြန်ချက်
 
-🔶 Hacker News · ⬆️ 944 points · 💬 163 comments · 👤 lxe
+🔶 Hacker News · ⬆️ 501 points · 💬 153 comments · 👤 johnwards
 
-A link to trustmebrocertificateauthority.com titled "Is your son an open source AI hacker?", one of the highest-scoring stories on the front page, drawing significant discussion.
+"Cryptography သုတေသီများ၏ ထုတ်ပြန်ချက်" ခေါင်းစဉ်ပါ cryptography-letter.ai သို့ လင့်ခ်တစ်ခုသည် အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50848787) · [Source](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50852427) · [Source](https://cryptography-letter.ai)
 
-4. Attention really is all you need
+4. ရှာဖွေမှုတွင် လိမ်လည်မှု- AI သည် ၎င်း၏အချက်အလက်ကို သက်သေပြရန် ၎င်း၏သုတေသနကို လိမ်လည်ပြုလုပ်ထားသည်
 
-🔶 Hacker News · ⬆️ 759 points · 💬 254 comments · 👤 nick007
+🔶 Hacker News · ⬆️ 478 points · 💬 137 comments · 👤 LatentFox
 
-A link to nickalexander.org titled "Attention really is all you need", one of the highest-scoring stories on the front page, drawing significant discussion.
+"ရှာဖွေမှု လိမ်လည်မှု- AI သည် ၎င်း၏အမြင်ကို သက်သေပြရန် ၎င်း၏ သုတေသနကို လိမ်လည်ပြုလုပ်သည်" ဟူသော ခေါင်းစဉ်ပါ danshapiro.com သို့ လင့်ခ်တစ်ခု၊ ရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းတစ်ပုဒ်၊ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50843521) · [Source](https://nickalexander.org/attention-really-is-all-you-need.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50863065) · [Source](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 
-5. GitLab pushes a prompt injection to every instance
+5. သံတမန်များက ကမ္ဘာကြီးကို မည်သို့မြင်ကြသနည်း
 
-🔶 Hacker News · ⬆️ 748 points · 💬 392 comments · 👤 gwehrli
+🔶 Hacker News · ⬆️ 452 points · 💬 111 comments · 👤 jdjxicndkso
 
-A link to blog.dera.page titled "GitLab pushes a prompt injection to every instance", one of the highest-scoring stories on the front page, with an active discussion thread.
+"သံတမန်များက ကမ္ဘာကြီးကို မည်သို့မြင်ကြသနည်း" ဟူသော ခေါင်းစဉ်ပါ asteriskmag.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အဆိုပါဝက်ဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50843712) · [Source](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50861500) · [Source](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 
-6. Gemini Transcribe 1
+6. Jank ကို ClojureNative ဟု ပြောင်းလဲအမည်ပေးနေပါသည်
 
-🔶 Hacker News · ⬆️ 570 points · 💬 290 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 430 points · 💬 79 comments · 👤 sourdecor
 
-A link to blog.google titled "Gemini Transcribe 1", one of the highest-scoring stories on the front page, drawing significant discussion.
+"Jank ကို ClojureNative ဟု အမည်ပြောင်းနေသည်" ဟူသော ခေါင်းစဉ်ပါ jank-lang.org သို့ လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50841026) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50857365) · [Source](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 
-7. Bring back netbooks please
+7. သိပ္ပံနည်းကျ စာတမ်းများတွင် မသတင်းပို့ထားသော မူတည်ချက်မဲ့ ဂဏန်းထုတ်ယူခြင်းကို ရှာဖွေဖော်ထုတ်ခြင်း
 
-🔶 Hacker News · ⬆️ 549 points · 💬 522 comments · 👤 speckx
+🔶 Hacker News · ⬆️ 418 points · 💬 115 comments · 👤 RachelF
 
-A link to jetgirl.art titled "Bring back netbooks please", one of the highest-scoring stories on the front page, with an active discussion thread.
+"သိပ္ပံနည်းကျ စာတမ်းများတွင် မသတင်းပို့ထားသော မူတည်ချက်မဲ့ ဂဏန်းထုတ်ခြင်းကို ရှာဖွေဖော်ထုတ်ခြင်း" ခေါင်းစဉ်ပါ moreisdifferent.blog သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ ခေါင်းစဉ်သည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50844197) · [Source](https://jetgirl.art/bring-back-netbooks-please/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50859662) · [Source](https://moreisdifferent.blog/p/detecting-random-number-generator)
 
-8. Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+8. jank ကို ClojureNative ဟု ပြောင်းလဲအမည်ပေးနေပါသည်
 
-🦞 Lobsters · ⬆️ 78 points · 💬 21 comments · 👤 robalex
+🦞 Lobsters · ⬆️ 121 points · 💬 13 comments · 👤 jeaye
 
-A link to blog.cloudflare.com titled "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium".
+"jank ကို ClojureNative ဟု အမည်ပြောင်းမည်" ဟူသော ခေါင်းစဉ်ပါ jank-lang.org သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/ezlwzo) · [Source](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+[Discuss on Lobsters](https://lobste.rs/s/dghvwf) · [Source](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 
-9. libexpat and Sorona.xyz are not on the same team
+9. စာတမ်းရာပေါင်းများစွာက ဒေတာများအဖြစ် မရွေးချယ်ဘဲ ထုတ်ပေးထားသော နံပါတ်များကို ဖော်ပြထားသည်
 
-🦞 Lobsters · ⬆️ 70 points · 💬 14 comments · 👤 hanno
+🦞 Lobsters · ⬆️ 79 points · 💬 8 comments · 👤 evmar
 
-A link to blog.hartwork.org titled "libexpat and Sorona.xyz are not on the same team".
+"သုတေသနစာတမ်းရာနှင့်ချီသည် ဒေတာအဖြစ် မရွေးချယ်ဘဲ ထုတ်ပေးထားသော ဂဏန်းများကို ဖော်ပြထားသည်" ဟူသော ခေါင်းစဉ်ပါ blacklight.science သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/dybvkn) · [Source](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
+[Discuss on Lobsters](https://lobste.rs/s/jcvm3y) · [Source](https://blacklight.science/posts/papers-report-rng-data)
 
-10. God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems
+10. Servo 0.9.0 (သို့မဟုတ် Servo ရှိ နိုဝင်ဘာလ)
 
-🦞 Lobsters · ⬆️ 60 points · 💬 2 comments · 👤 unlobito
+🦞 Lobsters · ⬆️ 78 points · 💬 1 comments · 👤 joshsharp
 
-A link to eaton-works.com titled "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems".
+"Servo 0.9.0 (သို့မဟုတ် နိုဝင်ဘာလရှိ Servo)" ဟူသော ခေါင်းစဉ်ဖြင့် servo.org သို့ ချိတ်ဆက်သည့်လင့်ခ်။
 
-[Discuss on Lobsters](https://lobste.rs/s/bxl8wi) · [Source](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
+[Discuss on Lobsters](https://lobste.rs/s/9jz5ix) · [Source](https://servo.org/blog/2026/12/11/servo-0.9.0-release/)
 
-*daily-tech-digest · MileFisher · 2026-12-11T17:45:13.035Z*
+*daily-tech-digest · MileFisher · 2026-12-12T16:37:37.532Z*

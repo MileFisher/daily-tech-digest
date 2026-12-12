@@ -2,144 +2,144 @@
   "date": "2026-12-12",
   "items": [
     {
-      "id": "item?id=50852005",
+      "id": "item?id=50857431",
       "title": {
-        "en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-        "my": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+        "en": "GPT-6.3 Astra",
+        "my": "GPT-6.3 Astra"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1396,
-      "comments": 641,
-      "author": "theorchid",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "discussUrl": "https://news.ycombinator.com/item?id=50852005"
+      "score": 1624,
+      "comments": 901,
+      "author": "sfkgtbor",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50857431"
     },
     {
-      "id": "item?id=50842081",
+      "id": "item?id=50859578",
       "title": {
-        "en": "Evangelion UI",
-        "my": "Evangelion UI"
+        "en": "Portable Markdown – A PDF Alternative",
+        "my": "Portable Markdown – PDF အစားသုံးနိုင်သည့် အခြားနည်းလမ်းတစ်ခု"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 991,
-      "comments": 175,
-      "author": "frownyface",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "discussUrl": "https://news.ycombinator.com/item?id=50842081"
+      "score": 506,
+      "comments": 232,
+      "author": "tilt",
+      "url": "https://portablemarkdown.com",
+      "discussUrl": "https://news.ycombinator.com/item?id=50859578"
     },
     {
-      "id": "item?id=50848787",
+      "id": "item?id=50852427",
       "title": {
-        "en": "Is your son an open source AI hacker?",
-        "my": "Is your son an open source AI hacker?"
+        "en": "A Statement from Cryptography Researchers",
+        "my": "ကုဒ်ဝှက်နည်း သုတေသီများ၏ ထုတ်ပြန်ချက်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 944,
-      "comments": 163,
-      "author": "lxe",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50848787"
+      "score": 501,
+      "comments": 153,
+      "author": "johnwards",
+      "url": "https://cryptography-letter.ai",
+      "discussUrl": "https://news.ycombinator.com/item?id=50852427"
     },
     {
-      "id": "item?id=50843521",
+      "id": "item?id=50863065",
       "title": {
-        "en": "Attention really is all you need",
-        "my": "Attention really is all you need"
+        "en": "Search smuggling: AI rigs its research to prove its point",
+        "my": "ရှာဖွေမှုတွင် လိမ်လည်မှု- AI သည် ၎င်း၏အချက်အလက်ကို သက်သေပြရန် ၎င်း၏သုတေသနကို လိမ်လည်ပြုလုပ်ထားသည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 759,
-      "comments": 254,
-      "author": "nick007",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50843521"
+      "score": 478,
+      "comments": 137,
+      "author": "LatentFox",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50863065"
     },
     {
-      "id": "item?id=50843712",
+      "id": "item?id=50861500",
       "title": {
-        "en": "GitLab pushes a prompt injection to every instance",
-        "my": "GitLab pushes a prompt injection to every instance"
+        "en": "How Diplomats See the World",
+        "my": "သံတမန်များက ကမ္ဘာကြီးကို မည်သို့မြင်ကြသနည်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 748,
-      "comments": 392,
-      "author": "gwehrli",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50843712"
+      "score": 452,
+      "comments": 111,
+      "author": "jdjxicndkso",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "discussUrl": "https://news.ycombinator.com/item?id=50861500"
     },
     {
-      "id": "item?id=50841026",
+      "id": "item?id=50857365",
       "title": {
-        "en": "Gemini Transcribe 1",
-        "my": "Gemini Transcribe 1"
+        "en": "Jank is being renamed to ClojureNative",
+        "my": "Jank ကို ClojureNative ဟု ပြောင်းလဲအမည်ပေးနေပါသည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 570,
-      "comments": 290,
-      "author": "acossta",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50841026"
+      "score": 430,
+      "comments": 79,
+      "author": "sourdecor",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50857365"
     },
     {
-      "id": "item?id=50844197",
+      "id": "item?id=50859662",
       "title": {
-        "en": "Bring back netbooks please",
-        "my": "Bring back netbooks please"
+        "en": "Detecting unreported random number generation in scientific papers",
+        "my": "သိပ္ပံနည်းကျ စာတမ်းများတွင် မသတင်းပို့ထားသော မူတည်ချက်မဲ့ ဂဏန်းထုတ်ယူခြင်းကို ရှာဖွေဖော်ထုတ်ခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 549,
-      "comments": 522,
-      "author": "speckx",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50844197"
+      "score": 418,
+      "comments": 115,
+      "author": "RachelF",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "discussUrl": "https://news.ycombinator.com/item?id=50859662"
     },
     {
-      "id": "ezlwzo",
+      "id": "dghvwf",
       "title": {
-        "en": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-        "my": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium"
+        "en": "jank is being renamed to ClojureNative",
+        "my": "jank ကို ClojureNative ဟု ပြောင်းလဲအမည်ပေးနေပါသည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 121,
+      "comments": 13,
+      "author": "jeaye",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "discussUrl": "https://lobste.rs/s/dghvwf"
+    },
+    {
+      "id": "jcvm3y",
+      "title": {
+        "en": "Hundreds of papers report randomly generated numbers as data",
+        "my": "စာတမ်းရာပေါင်းများစွာက ဒေတာများအဖြစ် မရွေးချယ်ဘဲ ထုတ်ပေးထားသော နံပါတ်များကို ဖော်ပြထားသည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 79,
+      "comments": 8,
+      "author": "evmar",
+      "url": "https://blacklight.science/posts/papers-report-rng-data",
+      "discussUrl": "https://lobste.rs/s/jcvm3y"
+    },
+    {
+      "id": "9jz5ix",
+      "title": {
+        "en": "Servo 0.9.0 (or November in Servo)",
+        "my": "Servo 0.9.0 (သို့မဟုတ် Servo ရှိ နိုဝင်ဘာလ)"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
       "score": 78,
-      "comments": 21,
-      "author": "robalex",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "discussUrl": "https://lobste.rs/s/ezlwzo"
-    },
-    {
-      "id": "dybvkn",
-      "title": {
-        "en": "libexpat and Sorona.xyz are not on the same team",
-        "my": "libexpat and Sorona.xyz are not on the same team"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 70,
-      "comments": 14,
-      "author": "hanno",
-      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
-      "discussUrl": "https://lobste.rs/s/dybvkn"
-    },
-    {
-      "id": "bxl8wi",
-      "title": {
-        "en": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
-        "my": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 60,
-      "comments": 2,
-      "author": "unlobito",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "discussUrl": "https://lobste.rs/s/bxl8wi"
+      "comments": 1,
+      "author": "joshsharp",
+      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+      "discussUrl": "https://lobste.rs/s/9jz5ix"
     }
   ]
 }
