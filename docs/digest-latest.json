@@ -1,62 +1,6 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
-    {
-      "id": "item?id=50857431",
-      "title": {
-        "en": "GPT-6.3 Astra",
-        "my": "GPT-6.3 Astra"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 1624,
-      "comments": 901,
-      "author": "sfkgtbor",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50857431"
-    },
-    {
-      "id": "item?id=50859578",
-      "title": {
-        "en": "Portable Markdown – A PDF Alternative",
-        "my": "Portable Markdown – PDF အစားသုံးနိုင်သည့် အခြားနည်းလမ်းတစ်ခု"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 506,
-      "comments": 232,
-      "author": "tilt",
-      "url": "https://portablemarkdown.com",
-      "discussUrl": "https://news.ycombinator.com/item?id=50859578"
-    },
-    {
-      "id": "item?id=50852427",
-      "title": {
-        "en": "A Statement from Cryptography Researchers",
-        "my": "ကုဒ်ဝှက်နည်း သုတေသီများ၏ ထုတ်ပြန်ချက်"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 501,
-      "comments": 153,
-      "author": "johnwards",
-      "url": "https://cryptography-letter.ai",
-      "discussUrl": "https://news.ycombinator.com/item?id=50852427"
-    },
-    {
-      "id": "item?id=50863065",
-      "title": {
-        "en": "Search smuggling: AI rigs its research to prove its point",
-        "my": "ရှာဖွေမှုတွင် လိမ်လည်မှု- AI သည် ၎င်း၏အချက်အလက်ကို သက်သေပြရန် ၎င်း၏သုတေသနကို လိမ်လည်ပြုလုပ်ထားသည်"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 478,
-      "comments": 137,
-      "author": "LatentFox",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50863065"
-    },
     {
       "id": "item?id=50861500",
       "title": {
@@ -65,50 +9,106 @@
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 452,
-      "comments": 111,
+      "score": 814,
+      "comments": 195,
       "author": "jdjxicndkso",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
       "discussUrl": "https://news.ycombinator.com/item?id=50861500"
     },
     {
-      "id": "item?id=50857365",
+      "id": "item?id=50870018",
       "title": {
-        "en": "Jank is being renamed to ClojureNative",
-        "my": "Jank ကို ClojureNative ဟု ပြောင်းလဲအမည်ပေးနေပါသည်"
+        "en": "I found re-used images in Alzheimer's papers",
+        "my": "အယ်လ်ဇိုင်းမားရောဂါဆိုင်ရာ စာတမ်းများတွင် ပြန်လည်အသုံးပြုထားသော ပုံရိပ်များကို ကျွန်ုပ်တွေ့ရှိခဲ့သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 430,
-      "comments": 79,
-      "author": "sourdecor",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50857365"
+      "score": 615,
+      "comments": 276,
+      "author": "momentmaker",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50870018"
     },
     {
-      "id": "item?id=50859662",
+      "id": "item?id=50867875",
       "title": {
-        "en": "Detecting unreported random number generation in scientific papers",
-        "my": "သိပ္ပံနည်းကျ စာတမ်းများတွင် မသတင်းပို့ထားသော မူတည်ချက်မဲ့ ဂဏန်းထုတ်ယူခြင်းကို ရှာဖွေဖော်ထုတ်ခြင်း"
+        "en": "The abc conjecture [pdf]",
+        "my": "abc ခန့်မှန်းချက် [pdf]"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 418,
-      "comments": 115,
-      "author": "RachelF",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "discussUrl": "https://news.ycombinator.com/item?id=50859662"
+      "score": 588,
+      "comments": 547,
+      "author": "asdfologist",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "discussUrl": "https://news.ycombinator.com/item?id=50867875"
+    },
+    {
+      "id": "item?id=50870672",
+      "title": {
+        "en": "The extended Riemann hypothesis",
+        "my": "တိုးချဲ့ထားသော ရီမန်းအယူအဆ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 428,
+      "comments": 233,
+      "author": "pelican0",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50870672"
+    },
+    {
+      "id": "item?id=50869171",
+      "title": {
+        "en": "Cat Petting Simulator",
+        "my": "ကြောင်လေးကို ချော့မ宵ပေးသည့် ဆော့ကစားနည်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 390,
+      "comments": 127,
+      "author": "cainxinth",
+      "url": "https://pet-the-cat.pages.dev/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50869171"
+    },
+    {
+      "id": "item?id=50867581",
+      "title": {
+        "en": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "my": "MediaTek AP ဒရိုက်ဗာ- WPA2/WPA3 အထောက်အထားစစ်ဆေးမှု ကျော်လွှားခြင်း၊ SAE သော့ပြန်လည်ရယူခြင်း၊ ကြိုတင်အထောက်အထားစစ်ဆေးမှု DoS၊ အခြားအရာများ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 376,
+      "comments": 113,
+      "author": "throwaway887228",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "discussUrl": "https://news.ycombinator.com/item?id=50867581"
+    },
+    {
+      "id": "item?id=50867196",
+      "title": {
+        "en": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "my": "စားပွဲတင်-ပရိုဂျက်တာ- စားပွဲတင်ဘုတ်ပြားဂိမ်းများအတွက် စိတ်ဝင်စားဖွယ် ပရိုဂျက်ရှင် မက်ပင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 366,
+      "comments": 75,
+      "author": "coconutrandom",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "discussUrl": "https://news.ycombinator.com/item?id=50867196"
     },
     {
       "id": "dghvwf",
       "title": {
         "en": "jank is being renamed to ClojureNative",
-        "my": "jank ကို ClojureNative ဟု ပြောင်းလဲအမည်ပေးနေပါသည်"
+        "my": "jank ကို ClojureNative ဟု ပြန်လည်အမည်ပြောင်းထားသည်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 121,
-      "comments": 13,
+      "score": 143,
+      "comments": 20,
       "author": "jeaye",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "discussUrl": "https://lobste.rs/s/dghvwf"
@@ -117,29 +117,29 @@
       "id": "jcvm3y",
       "title": {
         "en": "Hundreds of papers report randomly generated numbers as data",
-        "my": "စာတမ်းရာပေါင်းများစွာက ဒေတာများအဖြစ် မရွေးချယ်ဘဲ ထုတ်ပေးထားသော နံပါတ်များကို ဖော်ပြထားသည်"
+        "my": "စာတမ်းရာပေါင်းများစွာက အစီအစဉ်မဲ့ထုတ်ပေးထားသော နံပါတ်များကို ဒေတာအဖြစ် ဖော်ပြထားသည်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 79,
-      "comments": 8,
+      "score": 135,
+      "comments": 20,
       "author": "evmar",
       "url": "https://blacklight.science/posts/papers-report-rng-data",
       "discussUrl": "https://lobste.rs/s/jcvm3y"
     },
     {
-      "id": "9jz5ix",
+      "id": "bmza6p",
       "title": {
-        "en": "Servo 0.9.0 (or November in Servo)",
-        "my": "Servo 0.9.0 (သို့မဟုတ် Servo ရှိ နိုဝင်ဘာလ)"
+        "en": "Zellij: Our position on Rex and Superlogical",
+        "my": "Zellij- Rex နှင့် Superlogical နှင့်ပတ်သက်၍ ကျွန်ုပ်တို့၏ရပ်တည်ချက်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 78,
-      "comments": 1,
-      "author": "joshsharp",
-      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
-      "discussUrl": "https://lobste.rs/s/9jz5ix"
+      "score": 123,
+      "comments": 53,
+      "author": "patrik",
+      "url": "https://zellij.dev/news/rex-closed-source",
+      "discussUrl": "https://lobste.rs/s/bmza6p"
     }
   ]
 }
