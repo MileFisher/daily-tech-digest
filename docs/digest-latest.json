@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
-      "id": "item?id=50861500",
+      "id": "item?id=50888574",
       "title": {
-        "en": "How Diplomats See the World",
-        "my": "သံတမန်များက ကမ္ဘာကြီးကို မည်သို့မြင်ကြသနည်း"
+        "en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "my": "GitHub Sponsors သည် အခမဲ့ရင်းမြစ်အသုံးပြုသူများအား ဒေါ်လာထောင်ချီ၍ မပေးဆောင်ရသေးပါ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 814,
-      "comments": 195,
-      "author": "jdjxicndkso",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "discussUrl": "https://news.ycombinator.com/item?id=50861500"
+      "score": 1230,
+      "comments": 181,
+      "author": "tadhglewis",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50888574"
     },
     {
-      "id": "item?id=50870018",
+      "id": "item?id=50889013",
       "title": {
-        "en": "I found re-used images in Alzheimer's papers",
-        "my": "အယ်လ်ဇိုင်းမားရောဂါဆိုင်ရာ စာတမ်းများတွင် ပြန်လည်အသုံးပြုထားသော ပုံရိပ်များကို ကျွန်ုပ်တွေ့ရှိခဲ့သည်"
+        "en": "DeepSeek-v4.1-Flash-1214",
+        "my": "DeepSeek-v4.1-Flash-1214"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 615,
-      "comments": 276,
-      "author": "momentmaker",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50870018"
+      "score": 1089,
+      "comments": 520,
+      "author": "dares2573",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50889013"
     },
     {
-      "id": "item?id=50867875",
+      "id": "item?id=50888073",
       "title": {
-        "en": "The abc conjecture [pdf]",
-        "my": "abc ခန့်မှန်းချက် [pdf]"
+        "en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+        "my": "Google Antigravity CLI- 25 MB နောက်ခံလုပ်ဆောင်ချက် မှတ်တမ်းအတွက် ~3.5 နာရီအတွင်း ရေးသားထားသော 287 GB"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 588,
-      "comments": 547,
-      "author": "asdfologist",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "discussUrl": "https://news.ycombinator.com/item?id=50867875"
+      "score": 308,
+      "comments": 141,
+      "author": "paulgdp",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "discussUrl": "https://news.ycombinator.com/item?id=50888073"
     },
     {
-      "id": "item?id=50870672",
+      "id": "item?id=50889233",
       "title": {
-        "en": "The extended Riemann hypothesis",
-        "my": "တိုးချဲ့ထားသော ရီမန်းအယူအဆ"
+        "en": "HashiCorp HCP Terraform is still down after the weekend",
+        "my": "HashiCorp HCP Terraform သည် သီတင်းပတ်ကုန်အပြီးတွင်ပင် ဆက်လက်၍ အလုပ်မလုပ်သေးပါ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 428,
-      "comments": 233,
-      "author": "pelican0",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50870672"
+      "score": 238,
+      "comments": 144,
+      "author": "Atreiden",
+      "url": "https://status.hashicorp.com",
+      "discussUrl": "https://news.ycombinator.com/item?id=50889233"
     },
     {
-      "id": "item?id=50869171",
+      "id": "sc7ltz",
       "title": {
-        "en": "Cat Petting Simulator",
-        "my": "ကြောင်လေးကို ချော့မ宵ပေးသည့် ဆော့ကစားနည်း"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 390,
-      "comments": 127,
-      "author": "cainxinth",
-      "url": "https://pet-the-cat.pages.dev/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50869171"
-    },
-    {
-      "id": "item?id=50867581",
-      "title": {
-        "en": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-        "my": "MediaTek AP ဒရိုက်ဗာ- WPA2/WPA3 အထောက်အထားစစ်ဆေးမှု ကျော်လွှားခြင်း၊ SAE သော့ပြန်လည်ရယူခြင်း၊ ကြိုတင်အထောက်အထားစစ်ဆေးမှု DoS၊ အခြားအရာများ"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 376,
-      "comments": 113,
-      "author": "throwaway887228",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "discussUrl": "https://news.ycombinator.com/item?id=50867581"
-    },
-    {
-      "id": "item?id=50867196",
-      "title": {
-        "en": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-        "my": "စားပွဲတင်-ပရိုဂျက်တာ- စားပွဲတင်ဘုတ်ပြားဂိမ်းများအတွက် စိတ်ဝင်စားဖွယ် ပရိုဂျက်ရှင် မက်ပင်း"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 366,
-      "comments": 75,
-      "author": "coconutrandom",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "discussUrl": "https://news.ycombinator.com/item?id=50867196"
-    },
-    {
-      "id": "dghvwf",
-      "title": {
-        "en": "jank is being renamed to ClojureNative",
-        "my": "jank ကို ClojureNative ဟု ပြန်လည်အမည်ပြောင်းထားသည်"
+        "en": "JXL Art Gallery – JPEG XL",
+        "my": "JXL အနုပညာပြခန်း – JPEG XL"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 143,
+      "score": 97,
+      "comments": 6,
+      "author": "jrwren",
+      "url": "https://jpegxl.info/art/",
+      "discussUrl": "https://lobste.rs/s/sc7ltz"
+    },
+    {
+      "id": "uw6jqr",
+      "title": {
+        "en": "Stop the STOP CSAM Act",
+        "my": "STOP CSAM ဥပဒေကို ရပ်တန့်ပါ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 89,
+      "comments": 18,
+      "author": "hijinks",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "discussUrl": "https://lobste.rs/s/uw6jqr"
+    },
+    {
+      "id": "item?id=50891230",
+      "title": {
+        "en": "Algorithmic Wage Experiments Destabilize Nursing",
+        "my": "အယ်ဂိုရီသမ်အခြေပြု လုပ်ခလစာ စမ်းသပ်မှုများသည် သူနာပြုလုပ်ငန်းကို မတည်ငြိမ်စေပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 88,
+      "comments": 68,
+      "author": "50kIters",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "discussUrl": "https://news.ycombinator.com/item?id=50891230"
+    },
+    {
+      "id": "item?id=50891222",
+      "title": {
+        "en": "Service Degradation on Microsoft 365",
+        "my": "Microsoft 365 ရှိ ဝန်ဆောင်မှု ကျဆင်းမှု"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 82,
       "comments": 20,
-      "author": "jeaye",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "discussUrl": "https://lobste.rs/s/dghvwf"
+      "author": "rmedaer",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "discussUrl": "https://news.ycombinator.com/item?id=50891222"
     },
     {
-      "id": "jcvm3y",
+      "id": "item?id=50888384",
       "title": {
-        "en": "Hundreds of papers report randomly generated numbers as data",
-        "my": "စာတမ်းရာပေါင်းများစွာက အစီအစဉ်မဲ့ထုတ်ပေးထားသော နံပါတ်များကို ဒေတာအဖြစ် ဖော်ပြထားသည်"
+        "en": "Advent of NT4",
+        "my": "NT4 ပေါ်ပေါက်လာခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 81,
+      "comments": 25,
+      "author": "PortableCode",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50888384"
+    },
+    {
+      "id": "fo3c2p",
+      "title": {
+        "en": "And now we are Rust",
+        "my": "အခုတော့ ကျွန်တော်တို့က Rust ဖြစ်သွားပါပြီ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 135,
-      "comments": 20,
-      "author": "evmar",
-      "url": "https://blacklight.science/posts/papers-report-rng-data",
-      "discussUrl": "https://lobste.rs/s/jcvm3y"
-    },
-    {
-      "id": "bmza6p",
-      "title": {
-        "en": "Zellij: Our position on Rex and Superlogical",
-        "my": "Zellij- Rex နှင့် Superlogical နှင့်ပတ်သက်၍ ကျွန်ုပ်တို့၏ရပ်တည်ချက်"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 123,
-      "comments": 53,
-      "author": "patrik",
-      "url": "https://zellij.dev/news/rex-closed-source",
-      "discussUrl": "https://lobste.rs/s/bmza6p"
+      "score": 70,
+      "comments": 23,
+      "author": "diktomat",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "discussUrl": "https://lobste.rs/s/fo3c2p"
     }
   ]
 }

@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-13
+# 🗞️ Daily Tech Digest — 2026-12-14
 
-> Top 10 stories from Hacker News & Lobsters · Generated 22:39 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 23:58 ICT
 
 ---
 
-1. How Diplomats See the World
+1. GitHub Sponsors is still not paying thousands of dollars to open source devs
 
-🔶 Hacker News · ⬆️ 814 points · 💬 195 comments · 👤 jdjxicndkso
+🔶 Hacker News · ⬆️ 1230 points · 💬 181 comments · 👤 tadhglewis
 
-A link to asteriskmag.com titled "How Diplomats See the World", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to tadhglewis.dev titled "GitHub Sponsors is still not paying thousands of dollars to open source devs", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50861500) · [Source](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
+[Discuss on HN](https://news.ycombinator.com/item?id=50888574) · [Source](https://tadhglewis.dev/github-sponsors-not-paid/)
 
-2. I found re-used images in Alzheimer's papers
+2. DeepSeek-v4.1-Flash-1214
 
-🔶 Hacker News · ⬆️ 615 points · 💬 276 comments · 👤 momentmaker
+🔶 Hacker News · ⬆️ 1089 points · 💬 520 comments · 👤 dares2573
 
-A link to science.caseyhandmer.com titled "I found re-used images in Alzheimer's papers", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to api-docs.deepseek.com titled "DeepSeek-v4.1-Flash-1214", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50870018) · [Source](https://science.caseyhandmer.com/alzheimers/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50889013) · [Source](https://api-docs.deepseek.com/zh-cn/updates/)
 
-3. The abc conjecture [pdf]
+3. Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log
 
-🔶 Hacker News · ⬆️ 588 points · 💬 547 comments · 👤 asdfologist
+🔶 Hacker News · ⬆️ 308 points · 💬 141 comments · 👤 paulgdp
 
-A link to github.com titled "The abc conjecture [pdf]", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to github.com titled "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50867875) · [Source](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+[Discuss on HN](https://news.ycombinator.com/item?id=50888073) · [Source](https://github.com/google-antigravity/antigravity-cli/issues/1641)
 
-4. The extended Riemann hypothesis
+4. HashiCorp HCP Terraform is still down after the weekend
 
-🔶 Hacker News · ⬆️ 428 points · 💬 233 comments · 👤 pelican0
+🔶 Hacker News · ⬆️ 238 points · 💬 144 comments · 👤 Atreiden
 
-A link to math.mit.edu titled "The extended Riemann hypothesis", a popular story on the front page, drawing significant discussion.
+A link to status.hashicorp.com titled "HashiCorp HCP Terraform is still down after the weekend", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50870672) · [Source](https://math.mit.edu/~drew/erh/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50889233) · [Source](https://status.hashicorp.com)
 
-5. Cat Petting Simulator
+5. JXL Art Gallery – JPEG XL
 
-🔶 Hacker News · ⬆️ 390 points · 💬 127 comments · 👤 cainxinth
+🦞 Lobsters · ⬆️ 97 points · 💬 6 comments · 👤 jrwren
 
-A link to pet-the-cat.pages.dev titled "Cat Petting Simulator", a popular story on the front page, drawing significant discussion.
+A link to jpegxl.info titled "JXL Art Gallery – JPEG XL".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50869171) · [Source](https://pet-the-cat.pages.dev/)
+[Discuss on Lobsters](https://lobste.rs/s/sc7ltz) · [Source](https://jpegxl.info/art/)
 
-6. MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
+6. Stop the STOP CSAM Act
 
-🔶 Hacker News · ⬆️ 376 points · 💬 113 comments · 👤 throwaway887228
+🦞 Lobsters · ⬆️ 89 points · 💬 18 comments · 👤 hijinks
 
-A link to openwall.com titled "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more", a popular story on the front page, drawing significant discussion.
+A link to blog.cryptographyengineering.com titled "Stop the STOP CSAM Act".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50867581) · [Source](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+[Discuss on Lobsters](https://lobste.rs/s/uw6jqr) · [Source](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 
-7. TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+7. Algorithmic Wage Experiments Destabilize Nursing
 
-🔶 Hacker News · ⬆️ 366 points · 💬 75 comments · 👤 coconutrandom
+🔶 Hacker News · ⬆️ 88 points · 💬 68 comments · 👤 50kIters
 
-A link to github.com titled "TableTop-Beamer: Atmospheric projection mapping for tabletop board games", a popular story on the front page.
+A link to ainowinstitute.org titled "Algorithmic Wage Experiments Destabilize Nursing".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50867196) · [Source](https://github.com/McFredward/TableTop-Beamer)
+[Discuss on HN](https://news.ycombinator.com/item?id=50891230) · [Source](https://ainowinstitute.org/publications/research/same-gig-different-pay)
 
-8. jank is being renamed to ClojureNative
+8. Service Degradation on Microsoft 365
 
-🦞 Lobsters · ⬆️ 143 points · 💬 20 comments · 👤 jeaye
+🔶 Hacker News · ⬆️ 82 points · 💬 20 comments · 👤 rmedaer
 
-A link to jank-lang.org titled "jank is being renamed to ClojureNative".
+A link to status.cloud.microsoft titled "Service Degradation on Microsoft 365".
 
-[Discuss on Lobsters](https://lobste.rs/s/dghvwf) · [Source](https://jank-lang.org/blog/2026-12-11-clojurenative/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50891222) · [Source](https://status.cloud.microsoft/#2026-12-14)
 
-9. Hundreds of papers report randomly generated numbers as data
+9. Advent of NT4
 
-🦞 Lobsters · ⬆️ 135 points · 💬 20 comments · 👤 evmar
+🔶 Hacker News · ⬆️ 81 points · 💬 25 comments · 👤 PortableCode
 
-A link to blacklight.science titled "Hundreds of papers report randomly generated numbers as data".
+A link to movq.de titled "Advent of NT4".
 
-[Discuss on Lobsters](https://lobste.rs/s/jcvm3y) · [Source](https://blacklight.science/posts/papers-report-rng-data)
+[Discuss on HN](https://news.ycombinator.com/item?id=50888384) · [Source](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 
-10. Zellij: Our position on Rex and Superlogical
+10. And now we are Rust
 
-🦞 Lobsters · ⬆️ 123 points · 💬 53 comments · 👤 patrik
+🦞 Lobsters · ⬆️ 70 points · 💬 23 comments · 👤 diktomat
 
-A link to zellij.dev titled "Zellij: Our position on Rex and Superlogical".
+A link to patreon.com titled "And now we are Rust".
 
-[Discuss on Lobsters](https://lobste.rs/s/bmza6p) · [Source](https://zellij.dev/news/rex-closed-source)
+[Discuss on Lobsters](https://lobste.rs/s/fo3c2p) · [Source](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
 
-*daily-tech-digest · MileFisher · 2026-12-13T15:39:57.585Z*
+*daily-tech-digest · MileFisher · 2026-12-14T16:58:22.309Z*

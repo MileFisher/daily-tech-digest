@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "item?id=50888574",
+      "title": {
+        "en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "my": "GitHub Sponsors သည် အခမဲ့ရင်းမြစ်အသုံးပြုသူများအား ဒေါ်လာထောင်ချီ၍ မပေးဆောင်ရသေးပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1230,
+      "comments": 181,
+      "author": "tadhglewis",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50888574"
+    },
+    {
+      "id": "item?id=50889013",
+      "title": {
+        "en": "DeepSeek-v4.1-Flash-1214",
+        "my": "DeepSeek-v4.1-Flash-1214"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1089,
+      "comments": 520,
+      "author": "dares2573",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "id": "item?id=50888073",
+      "title": {
+        "en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+        "my": "Google Antigravity CLI- 25 MB နောက်ခံလုပ်ဆောင်ချက် မှတ်တမ်းအတွက် ~3.5 နာရီအတွင်း ရေးသားထားသော 287 GB"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 308,
+      "comments": 141,
+      "author": "paulgdp",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "discussUrl": "https://news.ycombinator.com/item?id=50888073"
+    },
+    {
+      "id": "item?id=50889233",
+      "title": {
+        "en": "HashiCorp HCP Terraform is still down after the weekend",
+        "my": "HashiCorp HCP Terraform သည် သီတင်းပတ်ကုန်အပြီးတွင်ပင် ဆက်လက်၍ အလုပ်မလုပ်သေးပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 238,
+      "comments": 144,
+      "author": "Atreiden",
+      "url": "https://status.hashicorp.com",
+      "discussUrl": "https://news.ycombinator.com/item?id=50889233"
+    },
+    {
+      "id": "sc7ltz",
+      "title": {
+        "en": "JXL Art Gallery – JPEG XL",
+        "my": "JXL အနုပညာပြခန်း – JPEG XL"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 97,
+      "comments": 6,
+      "author": "jrwren",
+      "url": "https://jpegxl.info/art/",
+      "discussUrl": "https://lobste.rs/s/sc7ltz"
+    },
+    {
+      "id": "uw6jqr",
+      "title": {
+        "en": "Stop the STOP CSAM Act",
+        "my": "STOP CSAM ဥပဒေကို ရပ်တန့်ပါ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 89,
+      "comments": 18,
+      "author": "hijinks",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "discussUrl": "https://lobste.rs/s/uw6jqr"
+    },
+    {
+      "id": "item?id=50891230",
+      "title": {
+        "en": "Algorithmic Wage Experiments Destabilize Nursing",
+        "my": "အယ်ဂိုရီသမ်အခြေပြု လုပ်ခလစာ စမ်းသပ်မှုများသည် သူနာပြုလုပ်ငန်းကို မတည်ငြိမ်စေပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 88,
+      "comments": 68,
+      "author": "50kIters",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "discussUrl": "https://news.ycombinator.com/item?id=50891230"
+    },
+    {
+      "id": "item?id=50891222",
+      "title": {
+        "en": "Service Degradation on Microsoft 365",
+        "my": "Microsoft 365 ရှိ ဝန်ဆောင်မှု ကျဆင်းမှု"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 82,
+      "comments": 20,
+      "author": "rmedaer",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "discussUrl": "https://news.ycombinator.com/item?id=50891222"
+    },
+    {
+      "id": "item?id=50888384",
+      "title": {
+        "en": "Advent of NT4",
+        "my": "NT4 ပေါ်ပေါက်လာခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 81,
+      "comments": 25,
+      "author": "PortableCode",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50888384"
+    },
+    {
+      "id": "fo3c2p",
+      "title": {
+        "en": "And now we are Rust",
+        "my": "အခုတော့ ကျွန်တော်တို့က Rust ဖြစ်သွားပါပြီ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 70,
+      "comments": 23,
+      "author": "diktomat",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "discussUrl": "https://lobste.rs/s/fo3c2p"
+    }
+  ]
+}
