@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "items": [
     {
-      "id": "item?id=50888574",
+      "id": "item?id=50906571",
       "title": {
-        "en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-        "my": "GitHub Sponsors သည် အခမဲ့ရင်းမြစ်အသုံးပြုသူများအား ဒေါ်လာထောင်ချီ၍ မပေးဆောင်ရသေးပါ"
+        "en": "Researcher releases iOS zero-day after no response from Apple",
+        "my": "Researcher releases iOS zero-day after no response from Apple"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1230,
-      "comments": 181,
-      "author": "tadhglewis",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50888574"
+      "score": 1325,
+      "comments": 633,
+      "author": "edent",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "discussUrl": "https://news.ycombinator.com/item?id=50906571"
     },
     {
-      "id": "item?id=50889013",
+      "id": "item?id=50903585",
       "title": {
-        "en": "DeepSeek-v4.1-Flash-1214",
-        "my": "DeepSeek-v4.1-Flash-1214"
+        "en": "Principles of Loop Engineering",
+        "my": "Principles of Loop Engineering"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1089,
-      "comments": 520,
-      "author": "dares2573",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50889013"
+      "score": 467,
+      "comments": 313,
+      "author": "goatley",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50903585"
     },
     {
-      "id": "item?id=50888073",
+      "id": "item?id=50909348",
       "title": {
-        "en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-        "my": "Google Antigravity CLI- 25 MB နောက်ခံလုပ်ဆောင်ချက် မှတ်တမ်းအတွက် ~3.5 နာရီအတွင်း ရေးသားထားသော 287 GB"
+        "en": "OpenPilot 1.0",
+        "my": "OpenPilot 1.0"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 308,
-      "comments": 141,
-      "author": "paulgdp",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "discussUrl": "https://news.ycombinator.com/item?id=50888073"
+      "score": 272,
+      "comments": 88,
+      "author": "aghuang",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50909348"
     },
     {
-      "id": "item?id=50889233",
+      "id": "item?id=50905666",
       "title": {
-        "en": "HashiCorp HCP Terraform is still down after the weekend",
-        "my": "HashiCorp HCP Terraform သည် သီတင်းပတ်ကုန်အပြီးတွင်ပင် ဆက်လက်၍ အလုပ်မလုပ်သေးပါ"
+        "en": "Go Contributions in the LLM Era",
+        "my": "Go Contributions in the LLM Era"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 238,
-      "comments": 144,
-      "author": "Atreiden",
-      "url": "https://status.hashicorp.com",
-      "discussUrl": "https://news.ycombinator.com/item?id=50889233"
+      "score": 228,
+      "comments": 54,
+      "author": "technics256",
+      "url": "https://go.dev/blog/llm-era",
+      "discussUrl": "https://news.ycombinator.com/item?id=50905666"
     },
     {
-      "id": "sc7ltz",
+      "id": "item?id=50870037",
       "title": {
-        "en": "JXL Art Gallery – JPEG XL",
-        "my": "JXL အနုပညာပြခန်း – JPEG XL"
+        "en": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+        "my": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 158,
+      "comments": 56,
+      "author": "1659447091",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "discussUrl": "https://news.ycombinator.com/item?id=50870037"
+    },
+    {
+      "id": "item?id=50906148",
+      "title": {
+        "en": "ZRuby: A Ruby Implementation in Zig",
+        "my": "ZRuby: A Ruby Implementation in Zig"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 149,
+      "comments": 28,
+      "author": "ksec",
+      "url": "https://github.com/tenderlove/zruby",
+      "discussUrl": "https://news.ycombinator.com/item?id=50906148"
+    },
+    {
+      "id": "ov9kqg",
+      "title": {
+        "en": "No home",
+        "my": "No home"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 97,
-      "comments": 6,
-      "author": "jrwren",
-      "url": "https://jpegxl.info/art/",
-      "discussUrl": "https://lobste.rs/s/sc7ltz"
+      "score": 131,
+      "comments": 32,
+      "author": "FedericoSchonborn",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "discussUrl": "https://lobste.rs/s/ov9kqg"
     },
     {
-      "id": "uw6jqr",
+      "id": "item?id=50906767",
       "title": {
-        "en": "Stop the STOP CSAM Act",
-        "my": "STOP CSAM ဥပဒေကို ရပ်တန့်ပါ"
+        "en": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "my": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 121,
+      "comments": 54,
+      "author": "jo3_l",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50906767"
+    },
+    {
+      "id": "3dxee8",
+      "title": {
+        "en": "Go Contributions in the LLM Era",
+        "my": "Go Contributions in the LLM Era"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 89,
-      "comments": 18,
-      "author": "hijinks",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "discussUrl": "https://lobste.rs/s/uw6jqr"
+      "score": 105,
+      "comments": 30,
+      "author": "op",
+      "url": "https://go.dev/blog/llm-era",
+      "discussUrl": "https://lobste.rs/s/3dxee8"
     },
     {
-      "id": "item?id=50891230",
+      "id": "emrmni",
       "title": {
-        "en": "Algorithmic Wage Experiments Destabilize Nursing",
-        "my": "အယ်ဂိုရီသမ်အခြေပြု လုပ်ခလစာ စမ်းသပ်မှုများသည် သူနာပြုလုပ်ငန်းကို မတည်ငြိမ်စေပါ"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 88,
-      "comments": 68,
-      "author": "50kIters",
-      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-      "discussUrl": "https://news.ycombinator.com/item?id=50891230"
-    },
-    {
-      "id": "item?id=50891222",
-      "title": {
-        "en": "Service Degradation on Microsoft 365",
-        "my": "Microsoft 365 ရှိ ဝန်ဆောင်မှု ကျဆင်းမှု"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 82,
-      "comments": 20,
-      "author": "rmedaer",
-      "url": "https://status.cloud.microsoft/#2026-12-14",
-      "discussUrl": "https://news.ycombinator.com/item?id=50891222"
-    },
-    {
-      "id": "item?id=50888384",
-      "title": {
-        "en": "Advent of NT4",
-        "my": "NT4 ပေါ်ပေါက်လာခြင်း"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 81,
-      "comments": 25,
-      "author": "PortableCode",
-      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50888384"
-    },
-    {
-      "id": "fo3c2p",
-      "title": {
-        "en": "And now we are Rust",
-        "my": "အခုတော့ ကျွန်တော်တို့က Rust ဖြစ်သွားပါပြီ"
+        "en": "Let's Code Like It's 1995",
+        "my": "Let's Code Like It's 1995"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 70,
-      "comments": 23,
-      "author": "diktomat",
-      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
-      "discussUrl": "https://lobste.rs/s/fo3c2p"
+      "score": 87,
+      "comments": 29,
+      "author": "FedericoSchonborn",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+      "discussUrl": "https://lobste.rs/s/emrmni"
     }
   ]
 }

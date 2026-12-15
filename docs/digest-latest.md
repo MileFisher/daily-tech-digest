@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-14
+# 🗞️ Daily Tech Digest — 2026-12-16
 
-> Top 10 stories from Hacker News & Lobsters · Generated 23:58 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 04:18 ICT
 
 ---
 
-1. GitHub Sponsors is still not paying thousands of dollars to open source devs
+1. Researcher releases iOS zero-day after no response from Apple
 
-🔶 Hacker News · ⬆️ 1230 points · 💬 181 comments · 👤 tadhglewis
+🔶 Hacker News · ⬆️ 1325 points · 💬 633 comments · 👤 edent
 
-A link to tadhglewis.dev titled "GitHub Sponsors is still not paying thousands of dollars to open source devs", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to github.com titled "Researcher releases iOS zero-day after no response from Apple", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50888574) · [Source](https://tadhglewis.dev/github-sponsors-not-paid/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50906571) · [Source](https://github.com/lostfnm/hotd0g)
 
-2. DeepSeek-v4.1-Flash-1214
+2. Principles of Loop Engineering
 
-🔶 Hacker News · ⬆️ 1089 points · 💬 520 comments · 👤 dares2573
+🔶 Hacker News · ⬆️ 467 points · 💬 313 comments · 👤 goatley
 
-A link to api-docs.deepseek.com titled "DeepSeek-v4.1-Flash-1214", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to jonathannen.com titled "Principles of Loop Engineering", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50889013) · [Source](https://api-docs.deepseek.com/zh-cn/updates/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50903585) · [Source](https://jonathannen.com/principles-of-loop-engineering/)
 
-3. Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log
+3. OpenPilot 1.0
 
-🔶 Hacker News · ⬆️ 308 points · 💬 141 comments · 👤 paulgdp
+🔶 Hacker News · ⬆️ 272 points · 💬 88 comments · 👤 aghuang
 
-A link to github.com titled "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log", a popular story on the front page, drawing significant discussion.
+A link to blog.comma.ai titled "OpenPilot 1.0", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50888073) · [Source](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+[Discuss on HN](https://news.ycombinator.com/item?id=50909348) · [Source](https://blog.comma.ai/openpilot1.0/)
 
-4. HashiCorp HCP Terraform is still down after the weekend
+4. Go Contributions in the LLM Era
 
-🔶 Hacker News · ⬆️ 238 points · 💬 144 comments · 👤 Atreiden
+🔶 Hacker News · ⬆️ 228 points · 💬 54 comments · 👤 technics256
 
-A link to status.hashicorp.com titled "HashiCorp HCP Terraform is still down after the weekend", a popular story on the front page, drawing significant discussion.
+A link to go.dev titled "Go Contributions in the LLM Era", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50889233) · [Source](https://status.hashicorp.com)
+[Discuss on HN](https://news.ycombinator.com/item?id=50905666) · [Source](https://go.dev/blog/llm-era)
 
-5. JXL Art Gallery – JPEG XL
+5. Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island
 
-🦞 Lobsters · ⬆️ 97 points · 💬 6 comments · 👤 jrwren
+🔶 Hacker News · ⬆️ 158 points · 💬 56 comments · 👤 1659447091
 
-A link to jpegxl.info titled "JXL Art Gallery – JPEG XL".
+A link to apnews.com titled "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island".
 
-[Discuss on Lobsters](https://lobste.rs/s/sc7ltz) · [Source](https://jpegxl.info/art/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50870037) · [Source](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 
-6. Stop the STOP CSAM Act
+6. ZRuby: A Ruby Implementation in Zig
 
-🦞 Lobsters · ⬆️ 89 points · 💬 18 comments · 👤 hijinks
+🔶 Hacker News · ⬆️ 149 points · 💬 28 comments · 👤 ksec
 
-A link to blog.cryptographyengineering.com titled "Stop the STOP CSAM Act".
+A link to github.com titled "ZRuby: A Ruby Implementation in Zig".
 
-[Discuss on Lobsters](https://lobste.rs/s/uw6jqr) · [Source](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50906148) · [Source](https://github.com/tenderlove/zruby)
 
-7. Algorithmic Wage Experiments Destabilize Nursing
+7. No home
 
-🔶 Hacker News · ⬆️ 88 points · 💬 68 comments · 👤 50kIters
+🦞 Lobsters · ⬆️ 131 points · 💬 32 comments · 👤 FedericoSchonborn
 
-A link to ainowinstitute.org titled "Algorithmic Wage Experiments Destabilize Nursing".
+A link to ethanmarcotte.com titled "No home".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50891230) · [Source](https://ainowinstitute.org/publications/research/same-gig-different-pay)
+[Discuss on Lobsters](https://lobste.rs/s/ov9kqg) · [Source](https://ethanmarcotte.com/wrote/no-home/)
 
-8. Service Degradation on Microsoft 365
+8. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
 
-🔶 Hacker News · ⬆️ 82 points · 💬 20 comments · 👤 rmedaer
+🔶 Hacker News · ⬆️ 121 points · 💬 54 comments · 👤 jo3_l
 
-A link to status.cloud.microsoft titled "Service Degradation on Microsoft 365".
+A link to jo3-l.dev titled "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50891222) · [Source](https://status.cloud.microsoft/#2026-12-14)
+[Discuss on HN](https://news.ycombinator.com/item?id=50906767) · [Source](https://jo3-l.dev/posts/chonky-sdk/)
 
-9. Advent of NT4
+9. Go Contributions in the LLM Era
 
-🔶 Hacker News · ⬆️ 81 points · 💬 25 comments · 👤 PortableCode
+🦞 Lobsters · ⬆️ 105 points · 💬 30 comments · 👤 op
 
-A link to movq.de titled "Advent of NT4".
+A link to go.dev titled "Go Contributions in the LLM Era".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50888384) · [Source](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
+[Discuss on Lobsters](https://lobste.rs/s/3dxee8) · [Source](https://go.dev/blog/llm-era)
 
-10. And now we are Rust
+10. Let's Code Like It's 1995
 
-🦞 Lobsters · ⬆️ 70 points · 💬 23 comments · 👤 diktomat
+🦞 Lobsters · ⬆️ 87 points · 💬 29 comments · 👤 FedericoSchonborn
 
-A link to patreon.com titled "And now we are Rust".
+A link to htmhell.dev titled "Let's Code Like It's 1995".
 
-[Discuss on Lobsters](https://lobste.rs/s/fo3c2p) · [Source](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
+[Discuss on Lobsters](https://lobste.rs/s/emrmni) · [Source](https://www.htmhell.dev/adventcalendar/2026/11/)
 
-*daily-tech-digest · MileFisher · 2026-12-14T16:58:22.309Z*
+*daily-tech-digest · MileFisher · 2026-12-15T21:18:55.359Z*
