@@ -5,29 +5,15 @@
       "id": "item?id=50906571",
       "title": {
         "en": "Researcher releases iOS zero-day after no response from Apple",
-        "my": "Researcher releases iOS zero-day after no response from Apple"
+        "my": "Apple မှ တုံ့ပြန်မှုမရှိသောကြောင့် သုတေသီတစ်ဦးက iOS zero-day ကို ထုတ်ပြန်လိုက်သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1325,
-      "comments": 633,
+      "score": 2310,
+      "comments": 1158,
       "author": "edent",
       "url": "https://github.com/lostfnm/hotd0g",
       "discussUrl": "https://news.ycombinator.com/item?id=50906571"
-    },
-    {
-      "id": "item?id=50903585",
-      "title": {
-        "en": "Principles of Loop Engineering",
-        "my": "Principles of Loop Engineering"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 467,
-      "comments": 313,
-      "author": "goatley",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50903585"
     },
     {
       "id": "item?id=50909348",
@@ -37,109 +23,123 @@
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 272,
-      "comments": 88,
+      "score": 948,
+      "comments": 328,
       "author": "aghuang",
       "url": "https://blog.comma.ai/openpilot1.0/",
       "discussUrl": "https://news.ycombinator.com/item?id=50909348"
     },
     {
-      "id": "item?id=50905666",
+      "id": "item?id=50913048",
       "title": {
-        "en": "Go Contributions in the LLM Era",
-        "my": "Go Contributions in the LLM Era"
+        "en": "We call upon Congress to protect open source and open-weight A.I.",
+        "my": "ကျွန်ုပ်တို့သည် အခမဲ့ အရင်းအမြစ်နှင့် အခမဲ့ အလေးချိန်ရှိသော AI ကို ကာကွယ်ရန် ကွန်ဂရက်အား တောင်းဆိုပါသည်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 228,
-      "comments": 54,
+      "score": 922,
+      "comments": 312,
+      "author": "blueSky1989",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50913048"
+    },
+    {
+      "id": "item?id=50912948",
+      "title": {
+        "en": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "my": "Rtings က ၎င်းတို့၏အမည်ကို ဖော်ပြထားသည့် TV ဖာမ်ဝဲကို ရှာတွေ့ခဲ့ပြီး ၎င်းကို စမ်းသပ်မှုအတွင်း လိမ်လည်မှုများအတွက် အသုံးပြုခဲ့သည် [ဗီဒီယို]"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 791,
+      "comments": 225,
+      "author": "zdw",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "discussUrl": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "id": "item?id=50911482",
+      "title": {
+        "en": "Gemini Decision 2",
+        "my": "Gemini ဆုံးဖြတ်ချက် 2"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 483,
+      "comments": 141,
+      "author": "ravenical",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50911482"
+    },
+    {
+      "id": "item?id=50905666",
+      "title": {
+        "en": "Go Contributions in the LLM Era",
+        "my": "LLM ခေတ်ရှိ Go ပံ့ပိုးမှုများ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 461,
+      "comments": 167,
       "author": "technics256",
       "url": "https://go.dev/blog/llm-era",
       "discussUrl": "https://news.ycombinator.com/item?id=50905666"
     },
     {
-      "id": "item?id=50870037",
+      "id": "item?id=50915069",
       "title": {
-        "en": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-        "my": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island"
+        "en": "I figured out how to handle cell phones in my classroom",
+        "my": "ကျွန်ုပ်၏ စာသင်ခန်းအတွင်း လက်ကိုင်ဖုန်းများကို မည်သို့ကိုင်တွယ်ရမည်ကို ကျွန်ုပ်သိရှိခဲ့သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 158,
-      "comments": 56,
-      "author": "1659447091",
-      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "discussUrl": "https://news.ycombinator.com/item?id=50870037"
+      "score": 439,
+      "comments": 340,
+      "author": "SLHamlet",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "discussUrl": "https://news.ycombinator.com/item?id=50915069"
     },
     {
-      "id": "item?id=50906148",
+      "id": "jtfdpl",
       "title": {
-        "en": "ZRuby: A Ruby Implementation in Zig",
-        "my": "ZRuby: A Ruby Implementation in Zig"
+        "en": "MNT Research: AI Policy",
+        "my": "MNT သုတေသန- AI မူဝါဒ"
       },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 149,
-      "comments": 28,
-      "author": "ksec",
-      "url": "https://github.com/tenderlove/zruby",
-      "discussUrl": "https://news.ycombinator.com/item?id=50906148"
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 142,
+      "comments": 61,
+      "author": "dgv",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "discussUrl": "https://lobste.rs/s/jtfdpl"
     },
     {
       "id": "ov9kqg",
       "title": {
         "en": "No home",
-        "my": "No home"
+        "my": "အိမ်မရှိပါ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 131,
-      "comments": 32,
+      "score": 141,
+      "comments": 37,
       "author": "FedericoSchonborn",
       "url": "https://ethanmarcotte.com/wrote/no-home/",
       "discussUrl": "https://lobste.rs/s/ov9kqg"
     },
     {
-      "id": "item?id=50906767",
-      "title": {
-        "en": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-        "my": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 121,
-      "comments": 54,
-      "author": "jo3_l",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50906767"
-    },
-    {
       "id": "3dxee8",
       "title": {
         "en": "Go Contributions in the LLM Era",
-        "my": "Go Contributions in the LLM Era"
+        "my": "LLM ခေတ်ရှိ Go ပံ့ပိုးမှုများ"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 105,
-      "comments": 30,
+      "score": 130,
+      "comments": 34,
       "author": "op",
       "url": "https://go.dev/blog/llm-era",
       "discussUrl": "https://lobste.rs/s/3dxee8"
-    },
-    {
-      "id": "emrmni",
-      "title": {
-        "en": "Let's Code Like It's 1995",
-        "my": "Let's Code Like It's 1995"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 87,
-      "comments": 29,
-      "author": "FedericoSchonborn",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
-      "discussUrl": "https://lobste.rs/s/emrmni"
     }
   ]
 }

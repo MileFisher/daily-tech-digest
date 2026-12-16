@@ -1,87 +1,87 @@
 # 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-16
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 04:18 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 20:14 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Researcher releases iOS zero-day after no response from Apple
+1. Apple မှ တုံ့ပြန်မှုမရှိသောကြောင့် သုတေသီတစ်ဦးက iOS zero-day ကို ထုတ်ပြန်လိုက်သည်
 
-🔶 Hacker News · ⬆️ 1325 points · 💬 633 comments · 👤 edent
+🔶 Hacker News · ⬆️ 2310 points · 💬 1158 comments · 👤 edent
 
-A link to github.com titled "Researcher releases iOS zero-day after no response from Apple", one of the highest-scoring stories on the front page, with an active discussion thread.
+"Apple မှ တုံ့ပြန်မှု မရှိသောကြောင့် သုတေသီတစ်ဦးက iOS zero-day ကို ထုတ်ပြန်လိုက်သည်" ဟူသော ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခုသည် တက်ကြွသော ဆွေးနွေးမှု စာကြောင်းပါဝင်သည့် ပထမစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံး အမှတ်ရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်သည်။
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50906571) · [Source](https://github.com/lostfnm/hotd0g)
 
-2. Principles of Loop Engineering
+2. OpenPilot 1.0
 
-🔶 Hacker News · ⬆️ 467 points · 💬 313 comments · 👤 goatley
+🔶 Hacker News · ⬆️ 948 points · 💬 328 comments · 👤 aghuang
 
-A link to jonathannen.com titled "Principles of Loop Engineering", a popular story on the front page, with an active discussion thread.
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50903585) · [Source](https://jonathannen.com/principles-of-loop-engineering/)
-
-3. OpenPilot 1.0
-
-🔶 Hacker News · ⬆️ 272 points · 💬 88 comments · 👤 aghuang
-
-A link to blog.comma.ai titled "OpenPilot 1.0", a popular story on the front page.
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှု စာကြောင်းပါဝင်သည့် "OpenPilot 1.0" ခေါင်းစဉ်ပါ blog.comma.ai သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50909348) · [Source](https://blog.comma.ai/openpilot1.0/)
 
-4. Go Contributions in the LLM Era
+3. ကျွန်ုပ်တို့သည် အခမဲ့ အရင်းအမြစ်နှင့် အခမဲ့ အလေးချိန်ရှိသော AI ကို ကာကွယ်ရန် ကွန်ဂရက်အား တောင်းဆိုပါသည်။
 
-🔶 Hacker News · ⬆️ 228 points · 💬 54 comments · 👤 technics256
+🔶 Hacker News · ⬆️ 922 points · 💬 312 comments · 👤 blueSky1989
 
-A link to go.dev titled "Go Contributions in the LLM Era", a popular story on the front page.
+"ကျွန်ုပ်တို့သည် အဖွင့်အရင်းအမြစ်နှင့် အလေးချိန်ဖွင့်ထားသော AI ကို ကာကွယ်ရန် ကွန်ဂရက်အား တောင်းဆိုပါသည်" ဟူသော ခေါင်းစဉ်ပါ openintelligence.foundation သို့ လင့်ခ်တစ်ခု၊ ၎င်းသည် ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းတစ်ပုဒ်ဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
+
+[Discuss on HN](https://news.ycombinator.com/item?id=50913048) · [Source](https://openintelligence.foundation/protect-open-models/)
+
+4. Rtings က ၎င်းတို့၏အမည်ကို ဖော်ပြထားသည့် TV ဖာမ်ဝဲကို ရှာတွေ့ခဲ့ပြီး ၎င်းကို စမ်းသပ်မှုအတွင်း လိမ်လည်မှုများအတွက် အသုံးပြုခဲ့သည် [ဗီဒီယို]
+
+🔶 Hacker News · ⬆️ 791 points · 💬 225 comments · 👤 zdw
+
+"Rtings သည် စမ်းသပ်မှုအတွင်း လိမ်လည်မှုပြုလုပ်ရန် အသုံးပြုသည့် ၎င်းတို့၏ အမည်ကို ဖော်ပြထားသော တီဗီ ဖာဝဲဝဲကို ရှာတွေ့သည် [ဗီဒီယို]" ဟူသော ခေါင်းစဉ်ပါ youtube.com သို့ ချိတ်ဆက်မှုတစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+
+[Discuss on HN](https://news.ycombinator.com/item?id=50912948) · [Source](https://www.youtube.com/watch?v=1Lka-hNXP74)
+
+5. Gemini ဆုံးဖြတ်ချက် 2
+
+🔶 Hacker News · ⬆️ 483 points · 💬 141 comments · 👤 ravenical
+
+"Gemini ဆုံးဖြတ်ချက် 2" ဟု ခေါင်းစဉ်တပ်ထားသည့် blog.google သို့ လင့်ခ်တစ်ခု၊ ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်၊ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+
+[Discuss on HN](https://news.ycombinator.com/item?id=50911482) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
+6. LLM ခေတ်ရှိ Go ပံ့ပိုးမှုများ
+
+🔶 Hacker News · ⬆️ 461 points · 💬 167 comments · 👤 technics256
+
+"LLM ခေတ်တွင် Go ပံ့ပိုးမှုများ" ဟု ခေါင်းစဉ်တပ်ထားသော go.dev သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50905666) · [Source](https://go.dev/blog/llm-era)
 
-5. Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island
+7. ကျွန်ုပ်၏ စာသင်ခန်းအတွင်း လက်ကိုင်ဖုန်းများကို မည်သို့ကိုင်တွယ်ရမည်ကို ကျွန်ုပ်သိရှိခဲ့သည်
 
-🔶 Hacker News · ⬆️ 158 points · 💬 56 comments · 👤 1659447091
+🔶 Hacker News · ⬆️ 439 points · 💬 340 comments · 👤 SLHamlet
 
-A link to apnews.com titled "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island".
+ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုများ ပြုလုပ်နေသည့် "ကျွန်ုပ်၏ စာသင်ခန်းအတွင်း လက်ကိုင်ဖုန်းများကို မည်သို့ကိုင်တွယ်ရမည်ကို ကျွန်ုပ်သိရှိခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ jaywamsted.substack.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50870037) · [Source](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
+[Discuss on HN](https://news.ycombinator.com/item?id=50915069) · [Source](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 
-6. ZRuby: A Ruby Implementation in Zig
+8. MNT သုတေသန- AI မူဝါဒ
 
-🔶 Hacker News · ⬆️ 149 points · 💬 28 comments · 👤 ksec
+🦞 Lobsters · ⬆️ 142 points · 💬 61 comments · 👤 dgv
 
-A link to github.com titled "ZRuby: A Ruby Implementation in Zig".
+"MNT သုတေသန- AI မူဝါဒ" ခေါင်းစဉ်ပါ mntre.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50906148) · [Source](https://github.com/tenderlove/zruby)
+[Discuss on Lobsters](https://lobste.rs/s/jtfdpl) · [Source](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 
-7. No home
+9. အိမ်မရှိပါ
 
-🦞 Lobsters · ⬆️ 131 points · 💬 32 comments · 👤 FedericoSchonborn
+🦞 Lobsters · ⬆️ 141 points · 💬 37 comments · 👤 FedericoSchonborn
 
-A link to ethanmarcotte.com titled "No home".
+"အိမ်မရှိပါ" ခေါင်းစဉ်ပါ ethanmarcotte.com သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on Lobsters](https://lobste.rs/s/ov9kqg) · [Source](https://ethanmarcotte.com/wrote/no-home/)
 
-8. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+10. LLM ခေတ်ရှိ Go ပံ့ပိုးမှုများ
 
-🔶 Hacker News · ⬆️ 121 points · 💬 54 comments · 👤 jo3_l
+🦞 Lobsters · ⬆️ 130 points · 💬 34 comments · 👤 op
 
-A link to jo3-l.dev titled "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB".
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50906767) · [Source](https://jo3-l.dev/posts/chonky-sdk/)
-
-9. Go Contributions in the LLM Era
-
-🦞 Lobsters · ⬆️ 105 points · 💬 30 comments · 👤 op
-
-A link to go.dev titled "Go Contributions in the LLM Era".
+"LLM ခေတ်တွင် Go ပံ့ပိုးမှုများ" ခေါင်းစဉ်ပါ go.dev သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on Lobsters](https://lobste.rs/s/3dxee8) · [Source](https://go.dev/blog/llm-era)
 
-10. Let's Code Like It's 1995
-
-🦞 Lobsters · ⬆️ 87 points · 💬 29 comments · 👤 FedericoSchonborn
-
-A link to htmhell.dev titled "Let's Code Like It's 1995".
-
-[Discuss on Lobsters](https://lobste.rs/s/emrmni) · [Source](https://www.htmhell.dev/adventcalendar/2026/11/)
-
-*daily-tech-digest · MileFisher · 2026-12-15T21:18:55.359Z*
+*daily-tech-digest · MileFisher · 2026-12-16T13:14:48.136Z*

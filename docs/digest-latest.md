@@ -1,87 +1,87 @@
 # 🗞️ Daily Tech Digest — 2026-12-16
 
-> Top 10 stories from Hacker News & Lobsters · Generated 04:18 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 20:14 ICT
 
 ---
 
 1. Researcher releases iOS zero-day after no response from Apple
 
-🔶 Hacker News · ⬆️ 1325 points · 💬 633 comments · 👤 edent
+🔶 Hacker News · ⬆️ 2310 points · 💬 1158 comments · 👤 edent
 
 A link to github.com titled "Researcher releases iOS zero-day after no response from Apple", one of the highest-scoring stories on the front page, with an active discussion thread.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50906571) · [Source](https://github.com/lostfnm/hotd0g)
 
-2. Principles of Loop Engineering
+2. OpenPilot 1.0
 
-🔶 Hacker News · ⬆️ 467 points · 💬 313 comments · 👤 goatley
+🔶 Hacker News · ⬆️ 948 points · 💬 328 comments · 👤 aghuang
 
-A link to jonathannen.com titled "Principles of Loop Engineering", a popular story on the front page, with an active discussion thread.
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50903585) · [Source](https://jonathannen.com/principles-of-loop-engineering/)
-
-3. OpenPilot 1.0
-
-🔶 Hacker News · ⬆️ 272 points · 💬 88 comments · 👤 aghuang
-
-A link to blog.comma.ai titled "OpenPilot 1.0", a popular story on the front page.
+A link to blog.comma.ai titled "OpenPilot 1.0", one of the highest-scoring stories on the front page, with an active discussion thread.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50909348) · [Source](https://blog.comma.ai/openpilot1.0/)
 
-4. Go Contributions in the LLM Era
+3. We call upon Congress to protect open source and open-weight A.I.
 
-🔶 Hacker News · ⬆️ 228 points · 💬 54 comments · 👤 technics256
+🔶 Hacker News · ⬆️ 922 points · 💬 312 comments · 👤 blueSky1989
 
-A link to go.dev titled "Go Contributions in the LLM Era", a popular story on the front page.
+A link to openintelligence.foundation titled "We call upon Congress to protect open source and open-weight A.I.", one of the highest-scoring stories on the front page, with an active discussion thread.
+
+[Discuss on HN](https://news.ycombinator.com/item?id=50913048) · [Source](https://openintelligence.foundation/protect-open-models/)
+
+4. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+
+🔶 Hacker News · ⬆️ 791 points · 💬 225 comments · 👤 zdw
+
+A link to youtube.com titled "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]", one of the highest-scoring stories on the front page, drawing significant discussion.
+
+[Discuss on HN](https://news.ycombinator.com/item?id=50912948) · [Source](https://www.youtube.com/watch?v=1Lka-hNXP74)
+
+5. Gemini Decision 2
+
+🔶 Hacker News · ⬆️ 483 points · 💬 141 comments · 👤 ravenical
+
+A link to blog.google titled "Gemini Decision 2", a popular story on the front page, drawing significant discussion.
+
+[Discuss on HN](https://news.ycombinator.com/item?id=50911482) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
+6. Go Contributions in the LLM Era
+
+🔶 Hacker News · ⬆️ 461 points · 💬 167 comments · 👤 technics256
+
+A link to go.dev titled "Go Contributions in the LLM Era", a popular story on the front page, drawing significant discussion.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50905666) · [Source](https://go.dev/blog/llm-era)
 
-5. Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island
+7. I figured out how to handle cell phones in my classroom
 
-🔶 Hacker News · ⬆️ 158 points · 💬 56 comments · 👤 1659447091
+🔶 Hacker News · ⬆️ 439 points · 💬 340 comments · 👤 SLHamlet
 
-A link to apnews.com titled "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island".
+A link to jaywamsted.substack.com titled "I figured out how to handle cell phones in my classroom", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50870037) · [Source](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
+[Discuss on HN](https://news.ycombinator.com/item?id=50915069) · [Source](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
 
-6. ZRuby: A Ruby Implementation in Zig
+8. MNT Research: AI Policy
 
-🔶 Hacker News · ⬆️ 149 points · 💬 28 comments · 👤 ksec
+🦞 Lobsters · ⬆️ 142 points · 💬 61 comments · 👤 dgv
 
-A link to github.com titled "ZRuby: A Ruby Implementation in Zig".
+A link to mntre.com titled "MNT Research: AI Policy".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50906148) · [Source](https://github.com/tenderlove/zruby)
+[Discuss on Lobsters](https://lobste.rs/s/jtfdpl) · [Source](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 
-7. No home
+9. No home
 
-🦞 Lobsters · ⬆️ 131 points · 💬 32 comments · 👤 FedericoSchonborn
+🦞 Lobsters · ⬆️ 141 points · 💬 37 comments · 👤 FedericoSchonborn
 
 A link to ethanmarcotte.com titled "No home".
 
 [Discuss on Lobsters](https://lobste.rs/s/ov9kqg) · [Source](https://ethanmarcotte.com/wrote/no-home/)
 
-8. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+10. Go Contributions in the LLM Era
 
-🔶 Hacker News · ⬆️ 121 points · 💬 54 comments · 👤 jo3_l
-
-A link to jo3-l.dev titled "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB".
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50906767) · [Source](https://jo3-l.dev/posts/chonky-sdk/)
-
-9. Go Contributions in the LLM Era
-
-🦞 Lobsters · ⬆️ 105 points · 💬 30 comments · 👤 op
+🦞 Lobsters · ⬆️ 130 points · 💬 34 comments · 👤 op
 
 A link to go.dev titled "Go Contributions in the LLM Era".
 
 [Discuss on Lobsters](https://lobste.rs/s/3dxee8) · [Source](https://go.dev/blog/llm-era)
 
-10. Let's Code Like It's 1995
-
-🦞 Lobsters · ⬆️ 87 points · 💬 29 comments · 👤 FedericoSchonborn
-
-A link to htmhell.dev titled "Let's Code Like It's 1995".
-
-[Discuss on Lobsters](https://lobste.rs/s/emrmni) · [Source](https://www.htmhell.dev/adventcalendar/2026/11/)
-
-*daily-tech-digest · MileFisher · 2026-12-15T21:18:55.359Z*
+*daily-tech-digest · MileFisher · 2026-12-16T13:14:48.136Z*
