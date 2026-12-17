@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-16
+# 🗞️ Daily Tech Digest — 2026-12-17
 
-> Top 10 stories from Hacker News & Lobsters · Generated 20:14 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 15:08 ICT
 
 ---
 
-1. Researcher releases iOS zero-day after no response from Apple
+1. The end of Anna's Archive
 
-🔶 Hacker News · ⬆️ 2310 points · 💬 1158 comments · 👤 edent
+🔶 Hacker News · ⬆️ 2985 points · 💬 725 comments · 👤 jarboot
 
-A link to github.com titled "Researcher releases iOS zero-day after no response from Apple", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to annas-archive.gl titled "The end of Anna's Archive", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50906571) · [Source](https://github.com/lostfnm/hotd0g)
+[Discuss on HN](https://news.ycombinator.com/item?id=50924202) · [Source](https://annas-archive.gl/)
 
-2. OpenPilot 1.0
+2. Own Your Phone
 
-🔶 Hacker News · ⬆️ 948 points · 💬 328 comments · 👤 aghuang
+🔶 Hacker News · ⬆️ 1088 points · 💬 288 comments · 👤 todsacerdoti
 
-A link to blog.comma.ai titled "OpenPilot 1.0", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to ownyourphone.org titled "Own Your Phone", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50909348) · [Source](https://blog.comma.ai/openpilot1.0/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50925154) · [Source](https://www.ownyourphone.org/)
 
-3. We call upon Congress to protect open source and open-weight A.I.
+3. Gemini Titanium
 
-🔶 Hacker News · ⬆️ 922 points · 💬 312 comments · 👤 blueSky1989
+🔶 Hacker News · ⬆️ 696 points · 💬 314 comments · 👤 acossta
 
-A link to openintelligence.foundation titled "We call upon Congress to protect open source and open-weight A.I.", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to blog.google titled "Gemini Titanium", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50913048) · [Source](https://openintelligence.foundation/protect-open-models/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50921547) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 
-4. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+4. Opensky – Open-source alternative to OpenAI Skydive
 
-🔶 Hacker News · ⬆️ 791 points · 💬 225 comments · 👤 zdw
+🔶 Hacker News · ⬆️ 501 points · 💬 122 comments · 👤 alfanick
 
-A link to youtube.com titled "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to github.com titled "Opensky – Open-source alternative to OpenAI Skydive", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50912948) · [Source](https://www.youtube.com/watch?v=1Lka-hNXP74)
+[Discuss on HN](https://news.ycombinator.com/item?id=50920909) · [Source](https://github.com/saadkamal/opensky)
 
-5. Gemini Decision 2
+5. Allstate has been attacked almost continuously by AI tools
 
-🔶 Hacker News · ⬆️ 483 points · 💬 141 comments · 👤 ravenical
+🔶 Hacker News · ⬆️ 491 points · 💬 359 comments · 👤 deroe
 
-A link to blog.google titled "Gemini Decision 2", a popular story on the front page, drawing significant discussion.
+A link to allstate.com titled "Allstate has been attacked almost continuously by AI tools", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50911482) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50921788) · [Source](https://www.allstate.com/serviceupdate)
 
-6. Go Contributions in the LLM Era
+6. AI undermines decades of research on effective problem solving
 
-🔶 Hacker News · ⬆️ 461 points · 💬 167 comments · 👤 technics256
+🔶 Hacker News · ⬆️ 474 points · 💬 203 comments · 👤 eigenBasis
 
-A link to go.dev titled "Go Contributions in the LLM Era", a popular story on the front page, drawing significant discussion.
+A link to fast.ai titled "AI undermines decades of research on effective problem solving", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50905666) · [Source](https://go.dev/blog/llm-era)
+[Discuss on HN](https://news.ycombinator.com/item?id=50921804) · [Source](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 
-7. I figured out how to handle cell phones in my classroom
+7. Micron and Apple expand partnership with American-made memory
 
-🔶 Hacker News · ⬆️ 439 points · 💬 340 comments · 👤 SLHamlet
+🔶 Hacker News · ⬆️ 467 points · 💬 223 comments · 👤 frizlab
 
-A link to jaywamsted.substack.com titled "I figured out how to handle cell phones in my classroom", a popular story on the front page, with an active discussion thread.
+A link to apple.com titled "Micron and Apple expand partnership with American-made memory", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50915069) · [Source](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
+[Discuss on HN](https://news.ycombinator.com/item?id=50920167) · [Source](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 
-8. MNT Research: AI Policy
+8. Internet Friends
 
-🦞 Lobsters · ⬆️ 142 points · 💬 61 comments · 👤 dgv
+🦞 Lobsters · ⬆️ 318 points · 💬 56 comments · 👤 gmem
+
+A link to xkcd.com titled "Internet Friends", a popular story on the front page.
+
+[Discuss on Lobsters](https://lobste.rs/s/zxir67) · [Source](https://xkcd.com/3338/)
+
+9. MNT Research: AI Policy
+
+🦞 Lobsters · ⬆️ 163 points · 💬 72 comments · 👤 dgv
 
 A link to mntre.com titled "MNT Research: AI Policy".
 
 [Discuss on Lobsters](https://lobste.rs/s/jtfdpl) · [Source](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 
-9. No home
+10. Some final thoughts for the students in my grad PL class
 
-🦞 Lobsters · ⬆️ 141 points · 💬 37 comments · 👤 FedericoSchonborn
+🦞 Lobsters · ⬆️ 74 points · 💬 6 comments · 👤 eatonphil
 
-A link to ethanmarcotte.com titled "No home".
+A link to decomposition.al titled "Some final thoughts for the students in my grad PL class".
 
-[Discuss on Lobsters](https://lobste.rs/s/ov9kqg) · [Source](https://ethanmarcotte.com/wrote/no-home/)
+[Discuss on Lobsters](https://lobste.rs/s/hsidpk) · [Source](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 
-10. Go Contributions in the LLM Era
-
-🦞 Lobsters · ⬆️ 130 points · 💬 34 comments · 👤 op
-
-A link to go.dev titled "Go Contributions in the LLM Era".
-
-[Discuss on Lobsters](https://lobste.rs/s/3dxee8) · [Source](https://go.dev/blog/llm-era)
-
-*daily-tech-digest · MileFisher · 2026-12-16T13:14:48.136Z*
+*daily-tech-digest · MileFisher · 2026-12-17T08:08:48.786Z*

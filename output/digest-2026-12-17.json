@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "item?id=50924202",
+      "title": {
+        "en": "The end of Anna's Archive",
+        "my": "Anna's Archive ၏ အဆုံးသတ်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 2985,
+      "comments": 725,
+      "author": "jarboot",
+      "url": "https://annas-archive.gl/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50924202"
+    },
+    {
+      "id": "item?id=50925154",
+      "title": {
+        "en": "Own Your Phone",
+        "my": "သင့်ဖုန်းကို ပိုင်ဆိုင်ပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1088,
+      "comments": 288,
+      "author": "todsacerdoti",
+      "url": "https://www.ownyourphone.org/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50925154"
+    },
+    {
+      "id": "item?id=50921547",
+      "title": {
+        "en": "Gemini Titanium",
+        "my": "Gemini Titanium"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 696,
+      "comments": 314,
+      "author": "acossta",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50921547"
+    },
+    {
+      "id": "item?id=50920909",
+      "title": {
+        "en": "Opensky – Open-source alternative to OpenAI Skydive",
+        "my": "Opensky – OpenAI Skydive အတွက် အဖွင့်ရင်းမြစ်အသုံးချနည်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 501,
+      "comments": 122,
+      "author": "alfanick",
+      "url": "https://github.com/saadkamal/opensky",
+      "discussUrl": "https://news.ycombinator.com/item?id=50920909"
+    },
+    {
+      "id": "item?id=50921788",
+      "title": {
+        "en": "Allstate has been attacked almost continuously by AI tools",
+        "my": "Allstate သည် AI ကိရိယာများဖြင့် မပြတ်နီးပါး တိုက်ခိုက်ခံနေရသည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 491,
+      "comments": 359,
+      "author": "deroe",
+      "url": "https://www.allstate.com/serviceupdate",
+      "discussUrl": "https://news.ycombinator.com/item?id=50921788"
+    },
+    {
+      "id": "item?id=50921804",
+      "title": {
+        "en": "AI undermines decades of research on effective problem solving",
+        "my": "AI သည် ထိရောက်သော ပြဿနာဖြေရှင်းမှုဆိုင်ရာ ဆယ်စုနှစ်ပေါင်းများစွာကြာ ရှာဖွေလေ့လာမှုများကို ထိခိုက်စေသည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 474,
+      "comments": 203,
+      "author": "eigenBasis",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50921804"
+    },
+    {
+      "id": "item?id=50920167",
+      "title": {
+        "en": "Micron and Apple expand partnership with American-made memory",
+        "my": "Micron နှင့် Apple တို့သည် အမေရိကန်ထုတ် မမ်မိုရီဖြင့် မိတ်ဖက်ပူးပေါင်းမှုကို တိုးချဲ့ကြသည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 467,
+      "comments": 223,
+      "author": "frizlab",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50920167"
+    },
+    {
+      "id": "zxir67",
+      "title": {
+        "en": "Internet Friends",
+        "my": "အင်တာနက်မှ မိတ်ဆွေများ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 318,
+      "comments": 56,
+      "author": "gmem",
+      "url": "https://xkcd.com/3338/",
+      "discussUrl": "https://lobste.rs/s/zxir67"
+    },
+    {
+      "id": "jtfdpl",
+      "title": {
+        "en": "MNT Research: AI Policy",
+        "my": "MNT သုတေသန- AI မူဝါဒ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 163,
+      "comments": 72,
+      "author": "dgv",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "discussUrl": "https://lobste.rs/s/jtfdpl"
+    },
+    {
+      "id": "hsidpk",
+      "title": {
+        "en": "Some final thoughts for the students in my grad PL class",
+        "my": "ကျွန်ုပ်၏ ဘွဲ့ရ PL အတန်းရှိ ကျောင်းသားများအတွက် နောက်ဆုံးအတွေးအချို့"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 74,
+      "comments": 6,
+      "author": "eatonphil",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "discussUrl": "https://lobste.rs/s/hsidpk"
+    }
+  ]
+}

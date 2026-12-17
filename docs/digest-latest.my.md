@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-16
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-17
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 20:14 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 15:08 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Apple မှ တုံ့ပြန်မှုမရှိသောကြောင့် သုတေသီတစ်ဦးက iOS zero-day ကို ထုတ်ပြန်လိုက်သည်
+1. Anna's Archive ၏ အဆုံးသတ်
 
-🔶 Hacker News · ⬆️ 2310 points · 💬 1158 comments · 👤 edent
+🔶 Hacker News · ⬆️ 2985 points · 💬 725 comments · 👤 jarboot
 
-"Apple မှ တုံ့ပြန်မှု မရှိသောကြောင့် သုတေသီတစ်ဦးက iOS zero-day ကို ထုတ်ပြန်လိုက်သည်" ဟူသော ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခုသည် တက်ကြွသော ဆွေးနွေးမှု စာကြောင်းပါဝင်သည့် ပထမစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံး အမှတ်ရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်သည်။
+"Anna's Archive ၏ အဆုံးသတ်" ခေါင်းစဉ်ပါသော annas-archive.gl သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု ပါဝင်ပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50906571) · [Source](https://github.com/lostfnm/hotd0g)
+[Discuss on HN](https://news.ycombinator.com/item?id=50924202) · [Source](https://annas-archive.gl/)
 
-2. OpenPilot 1.0
+2. သင့်ဖုန်းကို ပိုင်ဆိုင်ပါ
 
-🔶 Hacker News · ⬆️ 948 points · 💬 328 comments · 👤 aghuang
+🔶 Hacker News · ⬆️ 1088 points · 💬 288 comments · 👤 todsacerdoti
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှု စာကြောင်းပါဝင်သည့် "OpenPilot 1.0" ခေါင်းစဉ်ပါ blog.comma.ai သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "သင့်ဖုန်းကို သင်ပိုင်ဆိုင်ပါ" ဟု ခေါင်းစဉ်တပ်ထားသော ownyourphone.org သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50909348) · [Source](https://blog.comma.ai/openpilot1.0/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50925154) · [Source](https://www.ownyourphone.org/)
 
-3. ကျွန်ုပ်တို့သည် အခမဲ့ အရင်းအမြစ်နှင့် အခမဲ့ အလေးချိန်ရှိသော AI ကို ကာကွယ်ရန် ကွန်ဂရက်အား တောင်းဆိုပါသည်။
+3. Gemini Titanium
 
-🔶 Hacker News · ⬆️ 922 points · 💬 312 comments · 👤 blueSky1989
+🔶 Hacker News · ⬆️ 696 points · 💬 314 comments · 👤 acossta
 
-"ကျွန်ုပ်တို့သည် အဖွင့်အရင်းအမြစ်နှင့် အလေးချိန်ဖွင့်ထားသော AI ကို ကာကွယ်ရန် ကွန်ဂရက်အား တောင်းဆိုပါသည်" ဟူသော ခေါင်းစဉ်ပါ openintelligence.foundation သို့ လင့်ခ်တစ်ခု၊ ၎င်းသည် ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းတစ်ပုဒ်ဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းပါဝင်သည့် "Gemini Titanium" ခေါင်းစဉ်ပါ blog.google သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50913048) · [Source](https://openintelligence.foundation/protect-open-models/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50921547) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 
-4. Rtings က ၎င်းတို့၏အမည်ကို ဖော်ပြထားသည့် TV ဖာမ်ဝဲကို ရှာတွေ့ခဲ့ပြီး ၎င်းကို စမ်းသပ်မှုအတွင်း လိမ်လည်မှုများအတွက် အသုံးပြုခဲ့သည် [ဗီဒီယို]
+4. Opensky – OpenAI Skydive အတွက် အဖွင့်ရင်းမြစ်အသုံးချနည်း
 
-🔶 Hacker News · ⬆️ 791 points · 💬 225 comments · 👤 zdw
+🔶 Hacker News · ⬆️ 501 points · 💬 122 comments · 👤 alfanick
 
-"Rtings သည် စမ်းသပ်မှုအတွင်း လိမ်လည်မှုပြုလုပ်ရန် အသုံးပြုသည့် ၎င်းတို့၏ အမည်ကို ဖော်ပြထားသော တီဗီ ဖာဝဲဝဲကို ရှာတွေ့သည် [ဗီဒီယို]" ဟူသော ခေါင်းစဉ်ပါ youtube.com သို့ ချိတ်ဆက်မှုတစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+"Opensky – OpenAI Skydive အတွက် အဖွင့်ရင်းမြစ် အစားထိုးနည်းလမ်း" ဟူသော ခေါင်းစဉ်ဖြင့် github.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ပင်မစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50912948) · [Source](https://www.youtube.com/watch?v=1Lka-hNXP74)
+[Discuss on HN](https://news.ycombinator.com/item?id=50920909) · [Source](https://github.com/saadkamal/opensky)
 
-5. Gemini ဆုံးဖြတ်ချက် 2
+5. Allstate သည် AI ကိရိယာများဖြင့် မပြတ်နီးပါး တိုက်ခိုက်ခံနေရသည်
 
-🔶 Hacker News · ⬆️ 483 points · 💬 141 comments · 👤 ravenical
+🔶 Hacker News · ⬆️ 491 points · 💬 359 comments · 👤 deroe
 
-"Gemini ဆုံးဖြတ်ချက် 2" ဟု ခေါင်းစဉ်တပ်ထားသည့် blog.google သို့ လင့်ခ်တစ်ခု၊ ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်၊ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းဖြစ်သည့် "Allstate သည် AI ကိရိယာများဖြင့် မပြတ်လပ်ဘဲ တိုက်ခိုက်ခံနေရသည်" ဟူသော ခေါင်းစဉ်ပါ allstate.com သို့ လင့်ခ်တစ်ခု၊ ဆွေးနွေးမှု စာကြောင်းများ တက်ကြွစွာ ပါဝင်နေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50911482) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50921788) · [Source](https://www.allstate.com/serviceupdate)
 
-6. LLM ခေတ်ရှိ Go ပံ့ပိုးမှုများ
+6. AI သည် ထိရောက်သော ပြဿနာဖြေရှင်းမှုဆိုင်ရာ ဆယ်စုနှစ်ပေါင်းများစွာကြာ ရှာဖွေလေ့လာမှုများကို ထိခိုက်စေသည်
 
-🔶 Hacker News · ⬆️ 461 points · 💬 167 comments · 👤 technics256
+🔶 Hacker News · ⬆️ 474 points · 💬 203 comments · 👤 eigenBasis
 
-"LLM ခေတ်တွင် Go ပံ့ပိုးမှုများ" ဟု ခေါင်းစဉ်တပ်ထားသော go.dev သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+"AI သည် ထိရောက်သော ပြဿနာဖြေရှင်းမှုဆိုင်ရာ ဆယ်စုနှစ်များစွာကြာ ရှာဖွေလေ့လာမှုများကို ထိခိုက်စေသည်" ဟူသော ခေါင်းစဉ်ဖြင့် fast.ai သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် အရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50905666) · [Source](https://go.dev/blog/llm-era)
+[Discuss on HN](https://news.ycombinator.com/item?id=50921804) · [Source](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 
-7. ကျွန်ုပ်၏ စာသင်ခန်းအတွင်း လက်ကိုင်ဖုန်းများကို မည်သို့ကိုင်တွယ်ရမည်ကို ကျွန်ုပ်သိရှိခဲ့သည်
+7. Micron နှင့် Apple တို့သည် အမေရိကန်ထုတ် မမ်မိုရီဖြင့် မိတ်ဖက်ပူးပေါင်းမှုကို တိုးချဲ့ကြသည်
 
-🔶 Hacker News · ⬆️ 439 points · 💬 340 comments · 👤 SLHamlet
+🔶 Hacker News · ⬆️ 467 points · 💬 223 comments · 👤 frizlab
 
-ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုများ ပြုလုပ်နေသည့် "ကျွန်ုပ်၏ စာသင်ခန်းအတွင်း လက်ကိုင်ဖုန်းများကို မည်သို့ကိုင်တွယ်ရမည်ကို ကျွန်ုပ်သိရှိခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ jaywamsted.substack.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခု။
+"Micron နှင့် Apple တို့သည် အမေရိကန်ထုတ် မမ်မိုရီဖြင့် မိတ်ဖက်ပူးပေါင်းမှုကို တိုးချဲ့ကြသည်" ဟူသော ခေါင်းစဉ်ဖြင့် apple.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50915069) · [Source](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
+[Discuss on HN](https://news.ycombinator.com/item?id=50920167) · [Source](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 
-8. MNT သုတေသန- AI မူဝါဒ
+8. အင်တာနက်မှ မိတ်ဆွေများ
 
-🦞 Lobsters · ⬆️ 142 points · 💬 61 comments · 👤 dgv
+🦞 Lobsters · ⬆️ 318 points · 💬 56 comments · 👤 gmem
+
+ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော ပုံပြင်တစ်ခုဖြစ်သည့် "အင်တာနက်မိတ်ဆွေများ" ခေါင်းစဉ်ပါ xkcd.com သို့ လင့်ခ်တစ်ခု။
+
+[Discuss on Lobsters](https://lobste.rs/s/zxir67) · [Source](https://xkcd.com/3338/)
+
+9. MNT သုတေသန- AI မူဝါဒ
+
+🦞 Lobsters · ⬆️ 163 points · 💬 72 comments · 👤 dgv
 
 "MNT သုတေသန- AI မူဝါဒ" ခေါင်းစဉ်ပါ mntre.com သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on Lobsters](https://lobste.rs/s/jtfdpl) · [Source](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 
-9. အိမ်မရှိပါ
+10. ကျွန်ုပ်၏ ဘွဲ့ရ PL အတန်းရှိ ကျောင်းသားများအတွက် နောက်ဆုံးအတွေးအချို့
 
-🦞 Lobsters · ⬆️ 141 points · 💬 37 comments · 👤 FedericoSchonborn
+🦞 Lobsters · ⬆️ 74 points · 💬 6 comments · 👤 eatonphil
 
-"အိမ်မရှိပါ" ခေါင်းစဉ်ပါ ethanmarcotte.com သို့ လင့်ခ်တစ်ခု။
+"ကျွန်ုပ်၏ ဘွဲ့ရ PL အတန်းရှိ ကျောင်းသားများအတွက် နောက်ဆုံးအတွေးအချို့" ဟူသော ခေါင်းစဉ်ဖြင့် decomposition.al သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/ov9kqg) · [Source](https://ethanmarcotte.com/wrote/no-home/)
+[Discuss on Lobsters](https://lobste.rs/s/hsidpk) · [Source](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 
-10. LLM ခေတ်ရှိ Go ပံ့ပိုးမှုများ
-
-🦞 Lobsters · ⬆️ 130 points · 💬 34 comments · 👤 op
-
-"LLM ခေတ်တွင် Go ပံ့ပိုးမှုများ" ခေါင်းစဉ်ပါ go.dev သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on Lobsters](https://lobste.rs/s/3dxee8) · [Source](https://go.dev/blog/llm-era)
-
-*daily-tech-digest · MileFisher · 2026-12-16T13:14:48.136Z*
+*daily-tech-digest · MileFisher · 2026-12-17T08:08:48.786Z*
