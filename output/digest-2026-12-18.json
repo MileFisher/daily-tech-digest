@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "item?id=50924121",
+      "title": {
+        "en": "Internet Friends",
+        "my": "အင်တာနက်မှ မိတ်ဆွေများ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 2581,
+      "comments": 539,
+      "author": "bergie",
+      "url": "https://xkcd.com/3338/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50924121"
+    },
+    {
+      "id": "item?id=50925154",
+      "title": {
+        "en": "Own Your Phone",
+        "my": "သင့်ဖုန်းကို ပိုင်ဆိုင်ပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1799,
+      "comments": 514,
+      "author": "todsacerdoti",
+      "url": "https://www.ownyourphone.org/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50925154"
+    },
+    {
+      "id": "item?id=50936183",
+      "title": {
+        "en": "Bill C-22's passage is a generational mistake",
+        "my": "ဥပဒေကြမ်း C-22 အတည်ပြုခြင်းသည် မျိုးဆက်တစ်ခုလုံး၏ အမှားတစ်ခုဖြစ်သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1451,
+      "comments": 397,
+      "author": "laurex",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "discussUrl": "https://news.ycombinator.com/item?id=50936183"
+    },
+    {
+      "id": "item?id=50940325",
+      "title": {
+        "en": "Mistral 5 Nano and Flash",
+        "my": "Mistral 5 Nano နှင့် Flash"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1259,
+      "comments": 332,
+      "author": "terramex",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50940325"
+    },
+    {
+      "id": "item?id=50936753",
+      "title": {
+        "en": "Goodbye Electron: Native desktop and web on Rune",
+        "my": "နှုတ်ဆက်ပါ Electron- Rune ရှိ ဒေသရင်း ဒက်စ်တော့ပ်နှင့် ဝဘ်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 905,
+      "comments": 524,
+      "author": "wondersky",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "discussUrl": "https://news.ycombinator.com/item?id=50936753"
+    },
+    {
+      "id": "zxir67",
+      "title": {
+        "en": "Internet Friends",
+        "my": "အင်တာနက်မှ မိတ်ဆွေများ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 632,
+      "comments": 113,
+      "author": "gmem",
+      "url": "https://xkcd.com/3338/",
+      "discussUrl": "https://lobste.rs/s/zxir67"
+    },
+    {
+      "id": "item?id=50930817",
+      "title": {
+        "en": "Unshredding the Epstein Files",
+        "my": "အက်ပ်စတိန်းဖိုင်များကို ပြန်လည်စုစည်းခြင်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 608,
+      "comments": 226,
+      "author": "dvrp",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "discussUrl": "https://news.ycombinator.com/item?id=50930817"
+    },
+    {
+      "id": "item?id=50938868",
+      "title": {
+        "en": "Claude Conjectures",
+        "my": "Claude ၏ ခန့်မှန်းချက်များ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 565,
+      "comments": 333,
+      "author": "acossta",
+      "url": "https://www.anthropic.com/conjectures",
+      "discussUrl": "https://news.ycombinator.com/item?id=50938868"
+    },
+    {
+      "id": "mpr6jg",
+      "title": {
+        "en": "The end of Anna's Archive",
+        "my": "Anna's Archive ၏ အဆုံးသတ်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 199,
+      "comments": 24,
+      "author": "abrambleninja",
+      "url": "https://annas-archive.gl/",
+      "discussUrl": "https://lobste.rs/s/mpr6jg"
+    },
+    {
+      "id": "bkiyn5",
+      "title": {
+        "en": "Magnolia, a free post-quantum CA operated in Europe",
+        "my": "Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန်အခမဲ့ CA ဖြစ်သည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 121,
+      "comments": 11,
+      "author": "DMorsing",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "discussUrl": "https://lobste.rs/s/bkiyn5"
+    }
+  ]
+}

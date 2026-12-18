@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-17
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-18
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 15:08 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 14:51 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Anna's Archive ၏ အဆုံးသတ်
+1. အင်တာနက်မှ မိတ်ဆွေများ
 
-🔶 Hacker News · ⬆️ 2985 points · 💬 725 comments · 👤 jarboot
+🔶 Hacker News · ⬆️ 2581 points · 💬 539 comments · 👤 bergie
 
-"Anna's Archive ၏ အဆုံးသတ်" ခေါင်းစဉ်ပါသော annas-archive.gl သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု ပါဝင်ပါသည်။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးပါဝင်သည့် "အင်တာနက်မိတ်ဆွေများ" ခေါင်းစဉ်ပါ xkcd.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50924202) · [Source](https://annas-archive.gl/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50924121) · [Source](https://xkcd.com/3338/)
 
 2. သင့်ဖုန်းကို ပိုင်ဆိုင်ပါ
 
-🔶 Hacker News · ⬆️ 1088 points · 💬 288 comments · 👤 todsacerdoti
+🔶 Hacker News · ⬆️ 1799 points · 💬 514 comments · 👤 todsacerdoti
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "သင့်ဖုန်းကို သင်ပိုင်ဆိုင်ပါ" ဟု ခေါင်းစဉ်တပ်ထားသော ownyourphone.org သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုခလုတ်ပါရှိသည့် "Own Your Phone" ခေါင်းစဉ်ပါ ownyourphone.org သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50925154) · [Source](https://www.ownyourphone.org/)
 
-3. Gemini Titanium
+3. ဥပဒေကြမ်း C-22 အတည်ပြုခြင်းသည် မျိုးဆက်တစ်ခုလုံး၏ အမှားတစ်ခုဖြစ်သည်
 
-🔶 Hacker News · ⬆️ 696 points · 💬 314 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 1451 points · 💬 397 comments · 👤 laurex
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းပါဝင်သည့် "Gemini Titanium" ခေါင်းစဉ်ပါ blog.google သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းပါဝင်သည့် "Bill C-22 ၏ အတည်ပြု通过သည် မျိုးဆက်တစ်ခုလုံး၏ အမှားတစ်ခုဖြစ်သည်" ခေါင်းစဉ်ပါ openmedia.org သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50921547) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50936183) · [Source](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 
-4. Opensky – OpenAI Skydive အတွက် အဖွင့်ရင်းမြစ်အသုံးချနည်း
+4. Mistral 5 Nano နှင့် Flash
 
-🔶 Hacker News · ⬆️ 501 points · 💬 122 comments · 👤 alfanick
+🔶 Hacker News · ⬆️ 1259 points · 💬 332 comments · 👤 terramex
 
-"Opensky – OpenAI Skydive အတွက် အဖွင့်ရင်းမြစ် အစားထိုးနည်းလမ်း" ဟူသော ခေါင်းစဉ်ဖြင့် github.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ပင်မစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "Mistral 5 Nano နှင့် Flash" ခေါင်းစဉ်ပါ mistral.ai သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု၊ ၎င်းတွင် တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု ပါဝင်သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50920909) · [Source](https://github.com/saadkamal/opensky)
+[Discuss on HN](https://news.ycombinator.com/item?id=50940325) · [Source](https://mistral.ai/news/mistral-5/)
 
-5. Allstate သည် AI ကိရိယာများဖြင့် မပြတ်နီးပါး တိုက်ခိုက်ခံနေရသည်
+5. နှုတ်ဆက်ပါ Electron- Rune ရှိ ဒေသရင်း ဒက်စ်တော့ပ်နှင့် ဝဘ်
 
-🔶 Hacker News · ⬆️ 491 points · 💬 359 comments · 👤 deroe
+🔶 Hacker News · ⬆️ 905 points · 💬 524 comments · 👤 wondersky
 
-ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းဖြစ်သည့် "Allstate သည် AI ကိရိယာများဖြင့် မပြတ်လပ်ဘဲ တိုက်ခိုက်ခံနေရသည်" ဟူသော ခေါင်းစဉ်ပါ allstate.com သို့ လင့်ခ်တစ်ခု၊ ဆွေးနွေးမှု စာကြောင်းများ တက်ကြွစွာ ပါဝင်နေပါသည်။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှတစ်ခုဖြစ်သည့် တက်ကြွသော ဆွေးနွေးချက်အဆက်အစပ်ပါရှိသည့် "Goodbye Electron: Native desktop and web on Rune" ခေါင်းစဉ်ပါ opencode.ai သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50921788) · [Source](https://www.allstate.com/serviceupdate)
+[Discuss on HN](https://news.ycombinator.com/item?id=50936753) · [Source](https://opencode.ai/changelog/v2.6.0)
 
-6. AI သည် ထိရောက်သော ပြဿနာဖြေရှင်းမှုဆိုင်ရာ ဆယ်စုနှစ်ပေါင်းများစွာကြာ ရှာဖွေလေ့လာမှုများကို ထိခိုက်စေသည်
+6. အင်တာနက်မှ မိတ်ဆွေများ
 
-🔶 Hacker News · ⬆️ 474 points · 💬 203 comments · 👤 eigenBasis
+🦞 Lobsters · ⬆️ 632 points · 💬 113 comments · 👤 gmem
 
-"AI သည် ထိရောက်သော ပြဿနာဖြေရှင်းမှုဆိုင်ရာ ဆယ်စုနှစ်များစွာကြာ ရှာဖွေလေ့လာမှုများကို ထိခိုက်စေသည်" ဟူသော ခေါင်းစဉ်ဖြင့် fast.ai သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် အရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်သည်။
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50921804) · [Source](https://www.fast.ai/posts/2026-12-09-problem-finding/)
-
-7. Micron နှင့် Apple တို့သည် အမေရိကန်ထုတ် မမ်မိုရီဖြင့် မိတ်ဖက်ပူးပေါင်းမှုကို တိုးချဲ့ကြသည်
-
-🔶 Hacker News · ⬆️ 467 points · 💬 223 comments · 👤 frizlab
-
-"Micron နှင့် Apple တို့သည် အမေရိကန်ထုတ် မမ်မိုရီဖြင့် မိတ်ဖက်ပူးပေါင်းမှုကို တိုးချဲ့ကြသည်" ဟူသော ခေါင်းစဉ်ဖြင့် apple.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50920167) · [Source](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-
-8. အင်တာနက်မှ မိတ်ဆွေများ
-
-🦞 Lobsters · ⬆️ 318 points · 💬 56 comments · 👤 gmem
-
-ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော ပုံပြင်တစ်ခုဖြစ်သည့် "အင်တာနက်မိတ်ဆွေများ" ခေါင်းစဉ်ပါ xkcd.com သို့ လင့်ခ်တစ်ခု။
+အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် အရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "အင်တာနက်မိတ်ဆွေများ" ခေါင်းစဉ်ပါ xkcd.com သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on Lobsters](https://lobste.rs/s/zxir67) · [Source](https://xkcd.com/3338/)
 
-9. MNT သုတေသန- AI မူဝါဒ
+7. အက်ပ်စတိန်းဖိုင်များကို ပြန်လည်စုစည်းခြင်း
 
-🦞 Lobsters · ⬆️ 163 points · 💬 72 comments · 👤 dgv
+🔶 Hacker News · ⬆️ 608 points · 💬 226 comments · 👤 dvrp
 
-"MNT သုတေသန- AI မူဝါဒ" ခေါင်းစဉ်ပါ mntre.com သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "အက်ပ်စတိန်းဖိုင်များကို ပြန်လည်စုစည်းခြင်း" ခေါင်းစဉ်ပါ thijs.net သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/jtfdpl) · [Source](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50930817) · [Source](https://thijs.net/posts/epstein-files-unshredded)
 
-10. ကျွန်ုပ်၏ ဘွဲ့ရ PL အတန်းရှိ ကျောင်းသားများအတွက် နောက်ဆုံးအတွေးအချို့
+8. Claude ၏ ခန့်မှန်းချက်များ
 
-🦞 Lobsters · ⬆️ 74 points · 💬 6 comments · 👤 eatonphil
+🔶 Hacker News · ⬆️ 565 points · 💬 333 comments · 👤 acossta
 
-"ကျွန်ုပ်၏ ဘွဲ့ရ PL အတန်းရှိ ကျောင်းသားများအတွက် နောက်ဆုံးအတွေးအချို့" ဟူသော ခေါင်းစဉ်ဖြင့် decomposition.al သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှတစ်ခုဖြစ်သည့် "Claude Conjectures" ဟု ခေါင်းစဉ်တပ်ထားသော anthropic.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/hsidpk) · [Source](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50938868) · [Source](https://www.anthropic.com/conjectures)
 
-*daily-tech-digest · MileFisher · 2026-12-17T08:08:48.786Z*
+9. Anna's Archive ၏ အဆုံးသတ်
+
+🦞 Lobsters · ⬆️ 199 points · 💬 24 comments · 👤 abrambleninja
+
+"Anna's Archive ၏ အဆုံးသတ်" ခေါင်းစဉ်ပါရှိသော annas-archive.gl သို့ လင့်ခ်တစ်ခု။
+
+[Discuss on Lobsters](https://lobste.rs/s/mpr6jg) · [Source](https://annas-archive.gl/)
+
+10. Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန်အခမဲ့ CA ဖြစ်သည်
+
+🦞 Lobsters · ⬆️ 121 points · 💬 11 comments · 👤 DMorsing
+
+"Magnolia၊ ဥရောပတွင်လည်ပတ်သော ကွမ်တမ်လွန်ခေတ်အခမဲ့ CA" ဟူသော ခေါင်းစဉ်ပါ blog.magnolia-ca.eu သို့ ချိတ်ဆက်သည့်လင့်ခ်။
+
+[Discuss on Lobsters](https://lobste.rs/s/bkiyn5) · [Source](https://blog.magnolia-ca.eu/hello/)
+
+*daily-tech-digest · MileFisher · 2026-12-18T07:51:23.392Z*

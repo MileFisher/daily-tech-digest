@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-17
+# 🗞️ Daily Tech Digest — 2026-12-18
 
-> Top 10 stories from Hacker News & Lobsters · Generated 15:08 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 14:51 ICT
 
 ---
 
-1. The end of Anna's Archive
+1. Internet Friends
 
-🔶 Hacker News · ⬆️ 2985 points · 💬 725 comments · 👤 jarboot
+🔶 Hacker News · ⬆️ 2581 points · 💬 539 comments · 👤 bergie
 
-A link to annas-archive.gl titled "The end of Anna's Archive", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to xkcd.com titled "Internet Friends", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50924202) · [Source](https://annas-archive.gl/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50924121) · [Source](https://xkcd.com/3338/)
 
 2. Own Your Phone
 
-🔶 Hacker News · ⬆️ 1088 points · 💬 288 comments · 👤 todsacerdoti
+🔶 Hacker News · ⬆️ 1799 points · 💬 514 comments · 👤 todsacerdoti
 
-A link to ownyourphone.org titled "Own Your Phone", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to ownyourphone.org titled "Own Your Phone", one of the highest-scoring stories on the front page, with an active discussion thread.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=50925154) · [Source](https://www.ownyourphone.org/)
 
-3. Gemini Titanium
+3. Bill C-22's passage is a generational mistake
 
-🔶 Hacker News · ⬆️ 696 points · 💬 314 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 1451 points · 💬 397 comments · 👤 laurex
 
-A link to blog.google titled "Gemini Titanium", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to openmedia.org titled "Bill C-22's passage is a generational mistake", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50921547) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50936183) · [Source](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 
-4. Opensky – Open-source alternative to OpenAI Skydive
+4. Mistral 5 Nano and Flash
 
-🔶 Hacker News · ⬆️ 501 points · 💬 122 comments · 👤 alfanick
+🔶 Hacker News · ⬆️ 1259 points · 💬 332 comments · 👤 terramex
 
-A link to github.com titled "Opensky – Open-source alternative to OpenAI Skydive", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to mistral.ai titled "Mistral 5 Nano and Flash", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50920909) · [Source](https://github.com/saadkamal/opensky)
+[Discuss on HN](https://news.ycombinator.com/item?id=50940325) · [Source](https://mistral.ai/news/mistral-5/)
 
-5. Allstate has been attacked almost continuously by AI tools
+5. Goodbye Electron: Native desktop and web on Rune
 
-🔶 Hacker News · ⬆️ 491 points · 💬 359 comments · 👤 deroe
+🔶 Hacker News · ⬆️ 905 points · 💬 524 comments · 👤 wondersky
 
-A link to allstate.com titled "Allstate has been attacked almost continuously by AI tools", a popular story on the front page, with an active discussion thread.
+A link to opencode.ai titled "Goodbye Electron: Native desktop and web on Rune", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50921788) · [Source](https://www.allstate.com/serviceupdate)
+[Discuss on HN](https://news.ycombinator.com/item?id=50936753) · [Source](https://opencode.ai/changelog/v2.6.0)
 
-6. AI undermines decades of research on effective problem solving
+6. Internet Friends
 
-🔶 Hacker News · ⬆️ 474 points · 💬 203 comments · 👤 eigenBasis
+🦞 Lobsters · ⬆️ 632 points · 💬 113 comments · 👤 gmem
 
-A link to fast.ai titled "AI undermines decades of research on effective problem solving", a popular story on the front page, drawing significant discussion.
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50921804) · [Source](https://www.fast.ai/posts/2026-12-09-problem-finding/)
-
-7. Micron and Apple expand partnership with American-made memory
-
-🔶 Hacker News · ⬆️ 467 points · 💬 223 comments · 👤 frizlab
-
-A link to apple.com titled "Micron and Apple expand partnership with American-made memory", a popular story on the front page, drawing significant discussion.
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50920167) · [Source](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-
-8. Internet Friends
-
-🦞 Lobsters · ⬆️ 318 points · 💬 56 comments · 👤 gmem
-
-A link to xkcd.com titled "Internet Friends", a popular story on the front page.
+A link to xkcd.com titled "Internet Friends", one of the highest-scoring stories on the front page, drawing significant discussion.
 
 [Discuss on Lobsters](https://lobste.rs/s/zxir67) · [Source](https://xkcd.com/3338/)
 
-9. MNT Research: AI Policy
+7. Unshredding the Epstein Files
 
-🦞 Lobsters · ⬆️ 163 points · 💬 72 comments · 👤 dgv
+🔶 Hacker News · ⬆️ 608 points · 💬 226 comments · 👤 dvrp
 
-A link to mntre.com titled "MNT Research: AI Policy".
+A link to thijs.net titled "Unshredding the Epstein Files", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on Lobsters](https://lobste.rs/s/jtfdpl) · [Source](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50930817) · [Source](https://thijs.net/posts/epstein-files-unshredded)
 
-10. Some final thoughts for the students in my grad PL class
+8. Claude Conjectures
 
-🦞 Lobsters · ⬆️ 74 points · 💬 6 comments · 👤 eatonphil
+🔶 Hacker News · ⬆️ 565 points · 💬 333 comments · 👤 acossta
 
-A link to decomposition.al titled "Some final thoughts for the students in my grad PL class".
+A link to anthropic.com titled "Claude Conjectures", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on Lobsters](https://lobste.rs/s/hsidpk) · [Source](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50938868) · [Source](https://www.anthropic.com/conjectures)
 
-*daily-tech-digest · MileFisher · 2026-12-17T08:08:48.786Z*
+9. The end of Anna's Archive
+
+🦞 Lobsters · ⬆️ 199 points · 💬 24 comments · 👤 abrambleninja
+
+A link to annas-archive.gl titled "The end of Anna's Archive".
+
+[Discuss on Lobsters](https://lobste.rs/s/mpr6jg) · [Source](https://annas-archive.gl/)
+
+10. Magnolia, a free post-quantum CA operated in Europe
+
+🦞 Lobsters · ⬆️ 121 points · 💬 11 comments · 👤 DMorsing
+
+A link to blog.magnolia-ca.eu titled "Magnolia, a free post-quantum CA operated in Europe".
+
+[Discuss on Lobsters](https://lobste.rs/s/bkiyn5) · [Source](https://blog.magnolia-ca.eu/hello/)
+
+*daily-tech-digest · MileFisher · 2026-12-18T07:51:23.392Z*
