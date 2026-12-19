@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-18
+# 🗞️ Daily Tech Digest — 2026-12-19
 
-> Top 10 stories from Hacker News & Lobsters · Generated 14:51 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 14:32 ICT
 
 ---
 
-1. Internet Friends
+1. Anna's Archive Torrent Swarm Triage
 
-🔶 Hacker News · ⬆️ 2581 points · 💬 539 comments · 👤 bergie
+🔶 Hacker News · ⬆️ 1049 points · 💬 303 comments · 👤 rendx
 
-A link to xkcd.com titled "Internet Friends", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to project-elyx.github.io titled "Anna's Archive Torrent Swarm Triage", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50924121) · [Source](https://xkcd.com/3338/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50955002) · [Source](https://project-elyx.github.io/ATor/)
 
-2. Own Your Phone
+2. Gemini Helium
 
-🔶 Hacker News · ⬆️ 1799 points · 💬 514 comments · 👤 todsacerdoti
+🔶 Hacker News · ⬆️ 664 points · 💬 551 comments · 👤 _hmj
 
-A link to ownyourphone.org titled "Own Your Phone", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to blog.google titled "Gemini Helium", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50925154) · [Source](https://www.ownyourphone.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50953587) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 
-3. Bill C-22's passage is a generational mistake
+3. Anthropic's Rattle Language
 
-🔶 Hacker News · ⬆️ 1451 points · 💬 397 comments · 👤 laurex
+🔶 Hacker News · ⬆️ 634 points · 💬 372 comments · 👤 guybedo
 
-A link to openmedia.org titled "Bill C-22's passage is a generational mistake", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to github.com titled "Anthropic's Rattle Language", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50936183) · [Source](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+[Discuss on HN](https://news.ycombinator.com/item?id=50953345) · [Source](https://github.com/anthropics/rattle)
 
-4. Mistral 5 Nano and Flash
+4. Muse Glimmer 1.5
 
-🔶 Hacker News · ⬆️ 1259 points · 💬 332 comments · 👤 terramex
+🔶 Hacker News · ⬆️ 478 points · 💬 148 comments · 👤 giancarlostoro
 
-A link to mistral.ai titled "Mistral 5 Nano and Flash", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to dev.meta.ai titled "Muse Glimmer 1.5", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50940325) · [Source](https://mistral.ai/news/mistral-5/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50957517) · [Source](https://dev.meta.ai/models/muse-glimmer)
 
-5. Goodbye Electron: Native desktop and web on Rune
+5. Expanding our safeguards on AI research
 
-🔶 Hacker News · ⬆️ 905 points · 💬 524 comments · 👤 wondersky
+🔶 Hacker News · ⬆️ 440 points · 💬 421 comments · 👤 surprisetalk
 
-A link to opencode.ai titled "Goodbye Electron: Native desktop and web on Rune", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to anthropic.com titled "Expanding our safeguards on AI research", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50936753) · [Source](https://opencode.ai/changelog/v2.6.0)
+[Discuss on HN](https://news.ycombinator.com/item?id=50960304) · [Source](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
-6. Internet Friends
+6. Three bugs in Anthropic's verified Rattle parser
 
-🦞 Lobsters · ⬆️ 632 points · 💬 113 comments · 👤 gmem
+🔶 Hacker News · ⬆️ 430 points · 💬 102 comments · 👤 modulovalue
 
-A link to xkcd.com titled "Internet Friends", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to modulovalue.com titled "Three bugs in Anthropic's verified Rattle parser", a popular story on the front page, drawing significant discussion.
 
-[Discuss on Lobsters](https://lobste.rs/s/zxir67) · [Source](https://xkcd.com/3338/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50958822) · [Source](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 
-7. Unshredding the Epstein Files
+7. GPT‑Live‑1.2 with full-duplex video
 
-🔶 Hacker News · ⬆️ 608 points · 💬 226 comments · 👤 dvrp
+🔶 Hacker News · ⬆️ 429 points · 💬 195 comments · 👤 ilkkao
 
-A link to thijs.net titled "Unshredding the Epstein Files", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to openai.com titled "GPT‑Live‑1.2 with full-duplex video", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50930817) · [Source](https://thijs.net/posts/epstein-files-unshredded)
+[Discuss on HN](https://news.ycombinator.com/item?id=50953208) · [Source](https://openai.com/index/introducing-gpt-live-1-2/)
 
-8. Claude Conjectures
+8. Magnolia, a free post-quantum CA operated in Europe
 
-🔶 Hacker News · ⬆️ 565 points · 💬 333 comments · 👤 acossta
+🦞 Lobsters · ⬆️ 203 points · 💬 25 comments · 👤 DMorsing
 
-A link to anthropic.com titled "Claude Conjectures", one of the highest-scoring stories on the front page, with an active discussion thread.
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50938868) · [Source](https://www.anthropic.com/conjectures)
-
-9. The end of Anna's Archive
-
-🦞 Lobsters · ⬆️ 199 points · 💬 24 comments · 👤 abrambleninja
-
-A link to annas-archive.gl titled "The end of Anna's Archive".
-
-[Discuss on Lobsters](https://lobste.rs/s/mpr6jg) · [Source](https://annas-archive.gl/)
-
-10. Magnolia, a free post-quantum CA operated in Europe
-
-🦞 Lobsters · ⬆️ 121 points · 💬 11 comments · 👤 DMorsing
-
-A link to blog.magnolia-ca.eu titled "Magnolia, a free post-quantum CA operated in Europe".
+A link to blog.magnolia-ca.eu titled "Magnolia, a free post-quantum CA operated in Europe", a popular story on the front page.
 
 [Discuss on Lobsters](https://lobste.rs/s/bkiyn5) · [Source](https://blog.magnolia-ca.eu/hello/)
 
-*daily-tech-digest · MileFisher · 2026-12-18T07:51:23.392Z*
+9. The irony behind Anna's Archive shutdown
+
+🦞 Lobsters · ⬆️ 154 points · 💬 17 comments · 👤 LucidLynx
+
+A link to carette.xyz titled "The irony behind Anna's Archive shutdown".
+
+[Discuss on Lobsters](https://lobste.rs/s/iqgmqg) · [Source](https://carette.xyz/posts/money_vs_justice/)
+
+10. Former VirtualBox Developers Looking At Creating A Fork
+
+🦞 Lobsters · ⬆️ 61 points · 💬 14 comments · 👤 alemi
+
+A link to phoronix.com titled "Former VirtualBox Developers Looking At Creating A Fork".
+
+[Discuss on Lobsters](https://lobste.rs/s/356p4z) · [Source](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
+
+*daily-tech-digest · MileFisher · 2026-12-19T07:32:35.333Z*

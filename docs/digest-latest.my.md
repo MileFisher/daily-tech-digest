@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-18
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-19
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 14:51 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 14:32 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. အင်တာနက်မှ မိတ်ဆွေများ
+1. Anna's Archive Torrent Swarm စိစစ်ခွဲခြားခြင်း
 
-🔶 Hacker News · ⬆️ 2581 points · 💬 539 comments · 👤 bergie
+🔶 Hacker News · ⬆️ 1049 points · 💬 303 comments · 👤 rendx
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးပါဝင်သည့် "အင်တာနက်မိတ်ဆွေများ" ခေါင်းစဉ်ပါ xkcd.com သို့ လင့်ခ်တစ်ခု။
+ပရိုဂျက်-elyx.github.io သို့ "Anna's Archive Torrent Swarm Triage" ဟူသော ခေါင်းစဉ်ဖြင့် ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်အကြွင်းအကျန်တစ်ခုလည်း ပါဝင်ပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50924121) · [Source](https://xkcd.com/3338/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50955002) · [Source](https://project-elyx.github.io/ATor/)
 
-2. သင့်ဖုန်းကို ပိုင်ဆိုင်ပါ
+2. Gemini Helium
 
-🔶 Hacker News · ⬆️ 1799 points · 💬 514 comments · 👤 todsacerdoti
+🔶 Hacker News · ⬆️ 664 points · 💬 551 comments · 👤 _hmj
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုခလုတ်ပါရှိသည့် "Own Your Phone" ခေါင်းစဉ်ပါ ownyourphone.org သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု ပါဝင်သည့် "Gemini Helium" ခေါင်းစဉ်ပါ blog.google သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50925154) · [Source](https://www.ownyourphone.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50953587) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 
-3. ဥပဒေကြမ်း C-22 အတည်ပြုခြင်းသည် မျိုးဆက်တစ်ခုလုံး၏ အမှားတစ်ခုဖြစ်သည်
+3. Anthropic ၏ Rattle ဘာသာစကား
 
-🔶 Hacker News · ⬆️ 1451 points · 💬 397 comments · 👤 laurex
+🔶 Hacker News · ⬆️ 634 points · 💬 372 comments · 👤 guybedo
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းပါဝင်သည့် "Bill C-22 ၏ အတည်ပြု通过သည် မျိုးဆက်တစ်ခုလုံး၏ အမှားတစ်ခုဖြစ်သည်" ခေါင်းစဉ်ပါ openmedia.org သို့ လင့်ခ်တစ်ခု။
+ပထမစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "Anthropic ၏ Rattle ဘာသာစကား" ခေါင်းစဉ်ပါရှိသော github.com သို့ လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50936183) · [Source](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+[Discuss on HN](https://news.ycombinator.com/item?id=50953345) · [Source](https://github.com/anthropics/rattle)
 
-4. Mistral 5 Nano နှင့် Flash
+4. Muse Glimmer 1.5
 
-🔶 Hacker News · ⬆️ 1259 points · 💬 332 comments · 👤 terramex
+🔶 Hacker News · ⬆️ 478 points · 💬 148 comments · 👤 giancarlostoro
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "Mistral 5 Nano နှင့် Flash" ခေါင်းစဉ်ပါ mistral.ai သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု၊ ၎င်းတွင် တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု ပါဝင်သည်။
+"Muse Glimmer 1.5" ဟု ခေါင်းစဉ်တပ်ထားသော dev.meta.ai သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုဖြစ်ပြီး၊ အဆိုပါလင့်ခ်သည် အိမ်စာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ကာ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50940325) · [Source](https://mistral.ai/news/mistral-5/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50957517) · [Source](https://dev.meta.ai/models/muse-glimmer)
 
-5. နှုတ်ဆက်ပါ Electron- Rune ရှိ ဒေသရင်း ဒက်စ်တော့ပ်နှင့် ဝဘ်
+5. AI သုတေသနဆိုင်ရာ ကျွန်ုပ်တို့၏ ကာကွယ်စောင့်ရှောက်မှုများကို တိုးချဲ့ခြင်း
 
-🔶 Hacker News · ⬆️ 905 points · 💬 524 comments · 👤 wondersky
+🔶 Hacker News · ⬆️ 440 points · 💬 421 comments · 👤 surprisetalk
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှတစ်ခုဖြစ်သည့် တက်ကြွသော ဆွေးနွေးချက်အဆက်အစပ်ပါရှိသည့် "Goodbye Electron: Native desktop and web on Rune" ခေါင်းစဉ်ပါ opencode.ai သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်သည့် "AI သုတေသနဆိုင်ရာ ကျွန်ုပ်တို့၏ ကာကွယ်စောင့်ရှောက်မှုများကို တိုးချဲ့ခြင်း" ခေါင်းစဉ်ပါ anthropic.com သို့ လင့်ခ်တစ်ခု၊ တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50936753) · [Source](https://opencode.ai/changelog/v2.6.0)
+[Discuss on HN](https://news.ycombinator.com/item?id=50960304) · [Source](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
-6. အင်တာနက်မှ မိတ်ဆွေများ
+6. Anthropic ၏ အတည်ပြုထားသော Rattle parser ရှိ ချို့ယွင်းချက်သုံးခု
 
-🦞 Lobsters · ⬆️ 632 points · 💬 113 comments · 👤 gmem
+🔶 Hacker News · ⬆️ 430 points · 💬 102 comments · 👤 modulovalue
 
-အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် အရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "အင်တာနက်မိတ်ဆွေများ" ခေါင်းစဉ်ပါ xkcd.com သို့ လင့်ခ်တစ်ခု။
+"Anthropic ၏ အတည်ပြုထားသော Rattle parser ရှိ ချို့ယွင်းချက်သုံးခု" ဟူသော ခေါင်းစဉ်ပါ modulovalue.com သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ သတင်းသည် ရှေ့စာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on Lobsters](https://lobste.rs/s/zxir67) · [Source](https://xkcd.com/3338/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50958822) · [Source](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 
-7. အက်ပ်စတိန်းဖိုင်များကို ပြန်လည်စုစည်းခြင်း
+7. GPT‑Live‑1.2 နှင့် အပြည့်အဝ နှစ်ဖက်လမ်းကြောင်း ဗီဒီယို
 
-🔶 Hacker News · ⬆️ 608 points · 💬 226 comments · 👤 dvrp
+🔶 Hacker News · ⬆️ 429 points · 💬 195 comments · 👤 ilkkao
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "အက်ပ်စတိန်းဖိုင်များကို ပြန်လည်စုစည်းခြင်း" ခေါင်းစဉ်ပါ thijs.net သို့ လင့်ခ်တစ်ခု။
+openai.com သို့ "GPT‑Live‑1.2 with full-duplex video" ဟူသော ခေါင်းစဉ်ဖြင့် ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50930817) · [Source](https://thijs.net/posts/epstein-files-unshredded)
+[Discuss on HN](https://news.ycombinator.com/item?id=50953208) · [Source](https://openai.com/index/introducing-gpt-live-1-2/)
 
-8. Claude ၏ ခန့်မှန်းချက်များ
+8. Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန်ခေတ်အခမဲ့ CA ဖြစ်သည်
 
-🔶 Hacker News · ⬆️ 565 points · 💬 333 comments · 👤 acossta
+🦞 Lobsters · ⬆️ 203 points · 💬 25 comments · 👤 DMorsing
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှတစ်ခုဖြစ်သည့် "Claude Conjectures" ဟု ခေါင်းစဉ်တပ်ထားသော anthropic.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု။
-
-[Discuss on HN](https://news.ycombinator.com/item?id=50938868) · [Source](https://www.anthropic.com/conjectures)
-
-9. Anna's Archive ၏ အဆုံးသတ်
-
-🦞 Lobsters · ⬆️ 199 points · 💬 24 comments · 👤 abrambleninja
-
-"Anna's Archive ၏ အဆုံးသတ်" ခေါင်းစဉ်ပါရှိသော annas-archive.gl သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on Lobsters](https://lobste.rs/s/mpr6jg) · [Source](https://annas-archive.gl/)
-
-10. Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန်အခမဲ့ CA ဖြစ်သည်
-
-🦞 Lobsters · ⬆️ 121 points · 💬 11 comments · 👤 DMorsing
-
-"Magnolia၊ ဥရောပတွင်လည်ပတ်သော ကွမ်တမ်လွန်ခေတ်အခမဲ့ CA" ဟူသော ခေါင်းစဉ်ပါ blog.magnolia-ca.eu သို့ ချိတ်ဆက်သည့်လင့်ခ်။
+"Magnolia၊ ဥရောပတွင် လုပ်ဆောင်သော အခမဲ့ ပို့စ်-ကွမ်တမ် CA" ခေါင်းစဉ်ဖြင့် blog.magnolia-ca.eu သို့ လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
 
 [Discuss on Lobsters](https://lobste.rs/s/bkiyn5) · [Source](https://blog.magnolia-ca.eu/hello/)
 
-*daily-tech-digest · MileFisher · 2026-12-18T07:51:23.392Z*
+9. Anna's Archive ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းသည့်အချက်
+
+🦞 Lobsters · ⬆️ 154 points · 💬 17 comments · 👤 LucidLynx
+
+"အန်နာ၏ စာတမ်းသိုကို ပိတ်လိုက်မှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းမှု" ဟူသော ခေါင်းစဉ်ပါ carette.xyz သို့ လင့်ခ်တစ်ခု။
+
+[Discuss on Lobsters](https://lobste.rs/s/iqgmqg) · [Source](https://carette.xyz/posts/money_vs_justice/)
+
+10. VirtualBox ဖန်တီးသူဟောင်းများက ဖော့ခ်တစ်ခု ဖန်တီးရန် စဉ်းစားနေကြသည်
+
+🦞 Lobsters · ⬆️ 61 points · 💬 14 comments · 👤 alemi
+
+"VirtualBox ၏ ယခင်တီထွင်သူများက ဖော့ခ်တစ်ခု ဖန်တီးရန် စဉ်းစားနေကြသည်" ခေါင်းစဉ်ပါ phoronix.com သို့ ချိတ်ဆက်မှု။
+
+[Discuss on Lobsters](https://lobste.rs/s/356p4z) · [Source](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
+
+*daily-tech-digest · MileFisher · 2026-12-19T07:32:35.333Z*

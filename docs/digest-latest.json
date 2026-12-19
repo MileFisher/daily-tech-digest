@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "id": "item?id=50924121",
+      "id": "item?id=50955002",
       "title": {
-        "en": "Internet Friends",
-        "my": "အင်တာနက်မှ မိတ်ဆွေများ"
+        "en": "Anna's Archive Torrent Swarm Triage",
+        "my": "Anna's Archive Torrent Swarm စိစစ်ခွဲခြားခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 2581,
-      "comments": 539,
-      "author": "bergie",
-      "url": "https://xkcd.com/3338/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50924121"
+      "score": 1049,
+      "comments": 303,
+      "author": "rendx",
+      "url": "https://project-elyx.github.io/ATor/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50955002"
     },
     {
-      "id": "item?id=50925154",
+      "id": "item?id=50953587",
       "title": {
-        "en": "Own Your Phone",
-        "my": "သင့်ဖုန်းကို ပိုင်ဆိုင်ပါ"
+        "en": "Gemini Helium",
+        "my": "Gemini Helium"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1799,
-      "comments": 514,
-      "author": "todsacerdoti",
-      "url": "https://www.ownyourphone.org/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50925154"
+      "score": 664,
+      "comments": 551,
+      "author": "_hmj",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50953587"
     },
     {
-      "id": "item?id=50936183",
+      "id": "item?id=50953345",
       "title": {
-        "en": "Bill C-22's passage is a generational mistake",
-        "my": "ဥပဒေကြမ်း C-22 အတည်ပြုခြင်းသည် မျိုးဆက်တစ်ခုလုံး၏ အမှားတစ်ခုဖြစ်သည်"
+        "en": "Anthropic's Rattle Language",
+        "my": "Anthropic ၏ Rattle ဘာသာစကား"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1451,
-      "comments": 397,
-      "author": "laurex",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "discussUrl": "https://news.ycombinator.com/item?id=50936183"
+      "score": 634,
+      "comments": 372,
+      "author": "guybedo",
+      "url": "https://github.com/anthropics/rattle",
+      "discussUrl": "https://news.ycombinator.com/item?id=50953345"
     },
     {
-      "id": "item?id=50940325",
+      "id": "item?id=50957517",
       "title": {
-        "en": "Mistral 5 Nano and Flash",
-        "my": "Mistral 5 Nano နှင့် Flash"
+        "en": "Muse Glimmer 1.5",
+        "my": "Muse Glimmer 1.5"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1259,
-      "comments": 332,
-      "author": "terramex",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50940325"
+      "score": 478,
+      "comments": 148,
+      "author": "giancarlostoro",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "discussUrl": "https://news.ycombinator.com/item?id=50957517"
     },
     {
-      "id": "item?id=50936753",
+      "id": "item?id=50960304",
       "title": {
-        "en": "Goodbye Electron: Native desktop and web on Rune",
-        "my": "နှုတ်ဆက်ပါ Electron- Rune ရှိ ဒေသရင်း ဒက်စ်တော့ပ်နှင့် ဝဘ်"
+        "en": "Expanding our safeguards on AI research",
+        "my": "AI သုတေသနဆိုင်ရာ ကျွန်ုပ်တို့၏ ကာကွယ်စောင့်ရှောက်မှုများကို တိုးချဲ့ခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 905,
-      "comments": 524,
-      "author": "wondersky",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "discussUrl": "https://news.ycombinator.com/item?id=50936753"
+      "score": 440,
+      "comments": 421,
+      "author": "surprisetalk",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "discussUrl": "https://news.ycombinator.com/item?id=50960304"
     },
     {
-      "id": "zxir67",
+      "id": "item?id=50958822",
       "title": {
-        "en": "Internet Friends",
-        "my": "အင်တာနက်မှ မိတ်ဆွေများ"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 632,
-      "comments": 113,
-      "author": "gmem",
-      "url": "https://xkcd.com/3338/",
-      "discussUrl": "https://lobste.rs/s/zxir67"
-    },
-    {
-      "id": "item?id=50930817",
-      "title": {
-        "en": "Unshredding the Epstein Files",
-        "my": "အက်ပ်စတိန်းဖိုင်များကို ပြန်လည်စုစည်းခြင်း"
+        "en": "Three bugs in Anthropic's verified Rattle parser",
+        "my": "Anthropic ၏ အတည်ပြုထားသော Rattle parser ရှိ ချို့ယွင်းချက်သုံးခု"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 608,
-      "comments": 226,
-      "author": "dvrp",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "discussUrl": "https://news.ycombinator.com/item?id=50930817"
+      "score": 430,
+      "comments": 102,
+      "author": "modulovalue",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50958822"
     },
     {
-      "id": "item?id=50938868",
+      "id": "item?id=50953208",
       "title": {
-        "en": "Claude Conjectures",
-        "my": "Claude ၏ ခန့်မှန်းချက်များ"
+        "en": "GPT‑Live‑1.2 with full-duplex video",
+        "my": "GPT‑Live‑1.2 နှင့် အပြည့်အဝ နှစ်ဖက်လမ်းကြောင်း ဗီဒီယို"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 565,
-      "comments": 333,
-      "author": "acossta",
-      "url": "https://www.anthropic.com/conjectures",
-      "discussUrl": "https://news.ycombinator.com/item?id=50938868"
-    },
-    {
-      "id": "mpr6jg",
-      "title": {
-        "en": "The end of Anna's Archive",
-        "my": "Anna's Archive ၏ အဆုံးသတ်"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 199,
-      "comments": 24,
-      "author": "abrambleninja",
-      "url": "https://annas-archive.gl/",
-      "discussUrl": "https://lobste.rs/s/mpr6jg"
+      "score": 429,
+      "comments": 195,
+      "author": "ilkkao",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50953208"
     },
     {
       "id": "bkiyn5",
       "title": {
         "en": "Magnolia, a free post-quantum CA operated in Europe",
-        "my": "Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန်အခမဲ့ CA ဖြစ်သည်"
+        "my": "Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန်ခေတ်အခမဲ့ CA ဖြစ်သည်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 121,
-      "comments": 11,
+      "score": 203,
+      "comments": 25,
       "author": "DMorsing",
       "url": "https://blog.magnolia-ca.eu/hello/",
       "discussUrl": "https://lobste.rs/s/bkiyn5"
+    },
+    {
+      "id": "iqgmqg",
+      "title": {
+        "en": "The irony behind Anna's Archive shutdown",
+        "my": "Anna's Archive ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းသည့်အချက်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 154,
+      "comments": 17,
+      "author": "LucidLynx",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "discussUrl": "https://lobste.rs/s/iqgmqg"
+    },
+    {
+      "id": "356p4z",
+      "title": {
+        "en": "Former VirtualBox Developers Looking At Creating A Fork",
+        "my": "VirtualBox ဖန်တီးသူဟောင်းများက ဖော့ခ်တစ်ခု ဖန်တီးရန် စဉ်းစားနေကြသည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 61,
+      "comments": 14,
+      "author": "alemi",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "discussUrl": "https://lobste.rs/s/356p4z"
     }
   ]
 }
