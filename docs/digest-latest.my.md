@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-19
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-20
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 14:32 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 14:42 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Anna's Archive Torrent Swarm စိစစ်ခွဲခြားခြင်း
+1. လူသားတို့ကြောင့်ဖြစ်ပေါ်လာသော အရာများသည် သိပ္ပံလွတ်လပ်ခွင့်အတွက် အကြီးမားဆုံးခြိမ်းခြောက်မှုများထဲမှ တစ်ခုဖြစ်လာနေပြီဖြစ်သည်။
 
-🔶 Hacker News · ⬆️ 1049 points · 💬 303 comments · 👤 rendx
+🔶 Hacker News · ⬆️ 2316 points · 💬 785 comments · 👤 fauigerzigerk
 
-ပရိုဂျက်-elyx.github.io သို့ "Anna's Archive Torrent Swarm Triage" ဟူသော ခေါင်းစဉ်ဖြင့် ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက်အကြွင်းအကျန်တစ်ခုလည်း ပါဝင်ပါသည်။
+"Anthropic သည် သိပ္ပံလွတ်လပ်ခွင့်အတွက် အကြီးမားဆုံးခြိမ်းခြောက်မှုများထဲမှ တစ်ခုဖြစ်လာနေသည်" ဟု ခေါင်းစဉ်တပ်ထားသော twitter.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံးရရှိသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50955002) · [Source](https://project-elyx.github.io/ATor/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50965083) · [Source](https://twitter.com/mark_k/status/2134189805395120497)
 
-2. Gemini Helium
+2. MIT + NO CLAUDE လိုင်စင် (MITNC-1.0)
 
-🔶 Hacker News · ⬆️ 664 points · 💬 551 comments · 👤 _hmj
+🔶 Hacker News · ⬆️ 1854 points · 💬 439 comments · 👤 grej
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု ပါဝင်သည့် "Gemini Helium" ခေါင်းစဉ်ပါ blog.google သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "MIT + NO CLAUDE လိုင်စင် (MITNC-1.0)" ခေါင်းစဉ်ပါ github.com သို့ လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းတစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50953587) · [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50966598) · [Source](https://github.com/the-shop/mitnc)
 
-3. Anthropic ၏ Rattle ဘာသာစကား
+3. Claude API နှုန်းထားများကို မပေးပါနှင့်
 
-🔶 Hacker News · ⬆️ 634 points · 💬 372 comments · 👤 guybedo
+🔶 Hacker News · ⬆️ 692 points · 💬 319 comments · 👤 lukasschwab
 
-ပထမစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "Anthropic ၏ Rattle ဘာသာစကား" ခေါင်းစဉ်ပါရှိသော github.com သို့ လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှတစ်ခုဖြစ်သည့် "Claude API နှုန်းထားများကို မပေးဆောင်ပါနှင့်" ဟူသော ခေါင်းစဉ်ပါ lukasschwab.me သို့ လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50953345) · [Source](https://github.com/anthropics/rattle)
+[Discuss on HN](https://news.ycombinator.com/item?id=50971112) · [Source](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 
-4. Muse Glimmer 1.5
+4. အတုအယောင် အလုပ်အင်တာဗျူးတစ်ခုကြောင့် ချိုးဖောက်မှုဖြစ်ပေါ်ခဲ့ပြီးနောက် Linux စက်ပစ္စည်းများကို အသုံးပြုခြင်းမှ ရပ်တန့်ရန် 1Password
 
-🔶 Hacker News · ⬆️ 478 points · 💬 148 comments · 👤 giancarlostoro
+🔶 Hacker News · ⬆️ 342 points · 💬 311 comments · 👤 taubek
 
-"Muse Glimmer 1.5" ဟု ခေါင်းစဉ်တပ်ထားသော dev.meta.ai သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုဖြစ်ပြီး၊ အဆိုပါလင့်ခ်သည် အိမ်စာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ကာ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+"အတုအယောင် အလုပ်အင်တာဗျူးတစ်ခုကြောင့် ချိုးဖောက်မှုဖြစ်ပေါ်ခဲ့ပြီးနောက် Linux စက်ပစ္စည်းများကို အသုံးပြုခြင်းကို ရပ်တန့်မည့် 1Password" ဟူသော ခေါင်းစဉ်ပါရှိသည့် theregister.com သို့ လင့်ခ်တစ်ခု၊ ရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းတစ်ပုဒ်၊ တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50957517) · [Source](https://dev.meta.ai/models/muse-glimmer)
+[Discuss on HN](https://news.ycombinator.com/item?id=50965782) · [Source](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
 
-5. AI သုတေသနဆိုင်ရာ ကျွန်ုပ်တို့၏ ကာကွယ်စောင့်ရှောက်မှုများကို တိုးချဲ့ခြင်း
+5. သင်မျက်စိမမြင်ပါက ကုဒ်သည် မည်သို့ပုံစံရှိမည်နည်း
 
-🔶 Hacker News · ⬆️ 440 points · 💬 421 comments · 👤 surprisetalk
+🔶 Hacker News · ⬆️ 327 points · 💬 40 comments · 👤 mwcampbell
 
-ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်သည့် "AI သုတေသနဆိုင်ရာ ကျွန်ုပ်တို့၏ ကာကွယ်စောင့်ရှောက်မှုများကို တိုးချဲ့ခြင်း" ခေါင်းစဉ်ပါ anthropic.com သို့ လင့်ခ်တစ်ခု၊ တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု။
+"သင်မျက်မမြင်ဖြစ်နေချိန်တွင် ကုဒ်ပုံစံ" ဟူသော ခေါင်းစဉ်ဖြင့် quin.fyi သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50960304) · [Source](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+[Discuss on HN](https://news.ycombinator.com/item?id=50965110) · [Source](https://quin.fyi/posts/what-code-looks-like.html)
 
-6. Anthropic ၏ အတည်ပြုထားသော Rattle parser ရှိ ချို့ယွင်းချက်သုံးခု
+6. အမျိုးသမီးတစ်ဦးသည် ဆောင်းရာသီတွင် ၃၀ နှစ်ကျော်ကြာ 'အိပ်စက်ခြင်းကဲ့သို့သော' အခြေအနေကို ကြုံတွေ့ခဲ့ရသည်
 
-🔶 Hacker News · ⬆️ 430 points · 💬 102 comments · 👤 modulovalue
+🔶 Hacker News · ⬆️ 302 points · 💬 149 comments · 👤 thunderbong
 
-"Anthropic ၏ အတည်ပြုထားသော Rattle parser ရှိ ချို့ယွင်းချက်သုံးခု" ဟူသော ခေါင်းစဉ်ပါ modulovalue.com သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ သတင်းသည် ရှေ့စာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+"အမျိုးသမီးတစ်ဦးသည် ဆောင်းရာသီတွင် 'အိပ်စက်ခြင်းကဲ့သို့သော' အခြေအနေကို နှစ် 30 ကျော် ကြုံတွေ့ခဲ့ရသည်" ဟူသော ခေါင်းစဉ်ပါ theguardian.com သို့ လင့်ခ်တစ်ခုဖြစ်ပြီး၊ ၎င်းသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ကာ သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50958822) · [Source](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50961166) · [Source](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
 
-7. GPT‑Live‑1.2 နှင့် အပြည့်အဝ နှစ်ဖက်လမ်းကြောင်း ဗီဒီယို
+7. စျေးအသက်သာဆုံး/အမြန်ဆုံး စိစစ်မှုမရှိသော DeepSeek v4.1 1214 Flash – 812 token/s
 
-🔶 Hacker News · ⬆️ 429 points · 💬 195 comments · 👤 ilkkao
+🔶 Hacker News · ⬆️ 290 points · 💬 121 comments · 👤 ethicsNotFound
 
-openai.com သို့ "GPT‑Live‑1.2 with full-duplex video" ဟူသော ခေါင်းစဉ်ဖြင့် ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+"စျေးအပေါ့ဆုံး/အမြန်ဆုံး စိစစ်မှုမရှိသော DeepSeek v4.1 1214 Flash – 812 token/s" ဟူသော ခေါင်းစဉ်ပါ compute.cheap သို့ ချိတ်ဆက်မှုတစ်ခုသည် ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50953208) · [Source](https://openai.com/index/introducing-gpt-live-1-2/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50972876) · [Source](https://compute.cheap/models/deepseek-v4-1-flash)
 
-8. Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန်ခေတ်အခမဲ့ CA ဖြစ်သည်
+8. Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန် အခမဲ့ CA ဖြစ်သည်
 
-🦞 Lobsters · ⬆️ 203 points · 💬 25 comments · 👤 DMorsing
+🦞 Lobsters · ⬆️ 215 points · 💬 27 comments · 👤 DMorsing
 
-"Magnolia၊ ဥရောပတွင် လုပ်ဆောင်သော အခမဲ့ ပို့စ်-ကွမ်တမ် CA" ခေါင်းစဉ်ဖြင့် blog.magnolia-ca.eu သို့ လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
+"ဥရောပတွင် လည်ပတ်သော အခမဲ့ ပို့စ်-ကွမ်တမ် CA ဖြစ်သည့် Magnolia" ဟူသော ခေါင်းစဉ်ပါ blog.magnolia-ca.eu သို့ ချိတ်ဆက်သည့် လင့်ခ်တစ်ခု၊ အဆိုပါ ခေါင်းစဉ်သည် ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်သည်။
 
 [Discuss on Lobsters](https://lobste.rs/s/bkiyn5) · [Source](https://blog.magnolia-ca.eu/hello/)
 
-9. Anna's Archive ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းသည့်အချက်
+9. Anna's Archive ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းသော အချက်
 
-🦞 Lobsters · ⬆️ 154 points · 💬 17 comments · 👤 LucidLynx
+🦞 Lobsters · ⬆️ 190 points · 💬 24 comments · 👤 LucidLynx
 
-"အန်နာ၏ စာတမ်းသိုကို ပိတ်လိုက်မှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းမှု" ဟူသော ခေါင်းစဉ်ပါ carette.xyz သို့ လင့်ခ်တစ်ခု။
+"အန်နာ၏ စာတိုက်ခန်း ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းမှု" ဟူသော ခေါင်းစဉ်ပါ carette.xyz သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on Lobsters](https://lobste.rs/s/iqgmqg) · [Source](https://carette.xyz/posts/money_vs_justice/)
 
-10. VirtualBox ဖန်တီးသူဟောင်းများက ဖော့ခ်တစ်ခု ဖန်တီးရန် စဉ်းစားနေကြသည်
+10. သင်မျက်စိမမြင်ပါက ကုဒ်သည် မည်သို့ပုံစံရှိမည်နည်း
 
-🦞 Lobsters · ⬆️ 61 points · 💬 14 comments · 👤 alemi
+🦞 Lobsters · ⬆️ 170 points · 💬 38 comments · 👤 Quin
 
-"VirtualBox ၏ ယခင်တီထွင်သူများက ဖော့ခ်တစ်ခု ဖန်တီးရန် စဉ်းစားနေကြသည်" ခေါင်းစဉ်ပါ phoronix.com သို့ ချိတ်ဆက်မှု။
+"သင် မျက်စိမမြင်ပါက ကုဒ်ပုံစံ" ဟူသော ခေါင်းစဉ်ပါ quin.fyi သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/356p4z) · [Source](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
+[Discuss on Lobsters](https://lobste.rs/s/tqjdmp) · [Source](https://quin.fyi/posts/what-code-looks-like.html)
 
-*daily-tech-digest · MileFisher · 2026-12-19T07:32:35.333Z*
+*daily-tech-digest · MileFisher · 2026-12-20T07:42:42.536Z*

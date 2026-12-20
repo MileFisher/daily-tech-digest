@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "item?id=50965083",
+      "title": {
+        "en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "my": "လူသားတို့ကြောင့်ဖြစ်ပေါ်လာသော အရာများသည် သိပ္ပံလွတ်လပ်ခွင့်အတွက် အကြီးမားဆုံးခြိမ်းခြောက်မှုများထဲမှ တစ်ခုဖြစ်လာနေပြီဖြစ်သည်။"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 2316,
+      "comments": 785,
+      "author": "fauigerzigerk",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "discussUrl": "https://news.ycombinator.com/item?id=50965083"
+    },
+    {
+      "id": "item?id=50966598",
+      "title": {
+        "en": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "my": "MIT + NO CLAUDE လိုင်စင် (MITNC-1.0)"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1854,
+      "comments": 439,
+      "author": "grej",
+      "url": "https://github.com/the-shop/mitnc",
+      "discussUrl": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
+      "id": "item?id=50971112",
+      "title": {
+        "en": "Don't pay Claude API rates",
+        "my": "Claude API နှုန်းထားများကို မပေးပါနှင့်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 692,
+      "comments": 319,
+      "author": "lukasschwab",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50971112"
+    },
+    {
+      "id": "item?id=50965782",
+      "title": {
+        "en": "1Password to stop using Linux devices after fake job interview led to breach",
+        "my": "အတုအယောင် အလုပ်အင်တာဗျူးတစ်ခုကြောင့် ချိုးဖောက်မှုဖြစ်ပေါ်ခဲ့ပြီးနောက် Linux စက်ပစ္စည်းများကို အသုံးပြုခြင်းမှ ရပ်တန့်ရန် 1Password"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 342,
+      "comments": 311,
+      "author": "taubek",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "discussUrl": "https://news.ycombinator.com/item?id=50965782"
+    },
+    {
+      "id": "item?id=50965110",
+      "title": {
+        "en": "What code looks like when you're blind",
+        "my": "သင်မျက်စိမမြင်ပါက ကုဒ်သည် မည်သို့ပုံစံရှိမည်နည်း"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 327,
+      "comments": 40,
+      "author": "mwcampbell",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50965110"
+    },
+    {
+      "id": "item?id=50961166",
+      "title": {
+        "en": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+        "my": "အမျိုးသမီးတစ်ဦးသည် ဆောင်းရာသီတွင် ၃၀ နှစ်ကျော်ကြာ 'အိပ်စက်ခြင်းကဲ့သို့သော' အခြေအနေကို ကြုံတွေ့ခဲ့ရသည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 302,
+      "comments": 149,
+      "author": "thunderbong",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "discussUrl": "https://news.ycombinator.com/item?id=50961166"
+    },
+    {
+      "id": "item?id=50972876",
+      "title": {
+        "en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "my": "စျေးအသက်သာဆုံး/အမြန်ဆုံး စိစစ်မှုမရှိသော DeepSeek v4.1 1214 Flash – 812 token/s"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 290,
+      "comments": 121,
+      "author": "ethicsNotFound",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "discussUrl": "https://news.ycombinator.com/item?id=50972876"
+    },
+    {
+      "id": "bkiyn5",
+      "title": {
+        "en": "Magnolia, a free post-quantum CA operated in Europe",
+        "my": "Magnolia သည် ဥရောပတွင် လည်ပတ်သော ကွမ်တမ်လွန် အခမဲ့ CA ဖြစ်သည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 215,
+      "comments": 27,
+      "author": "DMorsing",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "discussUrl": "https://lobste.rs/s/bkiyn5"
+    },
+    {
+      "id": "iqgmqg",
+      "title": {
+        "en": "The irony behind Anna's Archive shutdown",
+        "my": "Anna's Archive ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းသော အချက်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 190,
+      "comments": 24,
+      "author": "LucidLynx",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "discussUrl": "https://lobste.rs/s/iqgmqg"
+    },
+    {
+      "id": "tqjdmp",
+      "title": {
+        "en": "What code looks like when you're blind",
+        "my": "သင်မျက်စိမမြင်ပါက ကုဒ်သည် မည်သို့ပုံစံရှိမည်နည်း"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 170,
+      "comments": 38,
+      "author": "Quin",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "discussUrl": "https://lobste.rs/s/tqjdmp"
+    }
+  ]
+}
