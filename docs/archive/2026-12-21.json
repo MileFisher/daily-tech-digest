@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "item?id=50976255",
+      "title": {
+        "en": "Block Anthropic traffic from your websites",
+        "my": "သင့်ဝက်ဘ်ဆိုက်များမှ Anthropic တရားဝင်မဟုတ်သော အသွားအလာကို ပိတ်ပင်ပါ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1539,
+      "comments": 619,
+      "author": "ashbreaker",
+      "url": "https://github.com/LEXUGE/robotic",
+      "discussUrl": "https://news.ycombinator.com/item?id=50976255"
+    },
+    {
+      "id": "item?id=50983207",
+      "title": {
+        "en": "Goodbye, Anthropic",
+        "my": "နှုတ်ဆက်ပါတယ်၊ Anthropic"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1245,
+      "comments": 601,
+      "author": "v_e_r_n_e",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "id": "item?id=50978627",
+      "title": {
+        "en": "It's already too late",
+        "my": "အချိန်နောက်ကျလွန်းနေပါပြီ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 756,
+      "comments": 713,
+      "author": "aghuang",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50978627"
+    },
+    {
+      "id": "item?id=50980867",
+      "title": {
+        "en": "I got a live feed of everyone's Gemini chat titles",
+        "my": "ကျွန်ုပ်တွင် လူတိုင်း၏ Gemini စကားပြောဆိုမှု ခေါင်းစဉ်များ၏ တိုက်ရိုက်ထုတ်လွှင့်မှုတစ်ခု ရှိပါသည်။"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 729,
+      "comments": 183,
+      "author": "sdko",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "discussUrl": "https://news.ycombinator.com/item?id=50980867"
+    },
+    {
+      "id": "item?id=50984048",
+      "title": {
+        "en": "Anthropic to block Claude from being used to pretrain new AI models",
+        "my": "Claude ကို AI မော်ဒယ်အသစ်များအတွက် ကြိုတင်လေ့ကျင့်ရန် အသုံးပြုခြင်းမှ တားဆီးရန် Anthropic"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 511,
+      "comments": 101,
+      "author": "pcvarmint",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50984048"
+    },
+    {
+      "id": "item?id=50983734",
+      "title": {
+        "en": "Anthropic's developer backlash has officially broken a GitHub record",
+        "my": "Anthropic ၏ ဒက်ဗလပာများ၏ ပြင်းထန်သောတုံ့ပြန်မှုသည် GitHub မှ စံချိန်တင်ခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 479,
+      "comments": 209,
+      "author": "g42gregory",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "discussUrl": "https://news.ycombinator.com/item?id=50983734"
+    },
+    {
+      "id": "item?id=50952276",
+      "title": {
+        "en": "Mistral 5 Architecture Notes",
+        "my": "Mistral 5 ပုံစံဖွဲ့စည်းပုံဆိုင်ရာ မှတ်စုများ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 440,
+      "comments": 52,
+      "author": "ModelForge",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50952276"
+    },
+    {
+      "id": "iqgmqg",
+      "title": {
+        "en": "The irony behind Anna's Archive shutdown",
+        "my": "Anna's Archive ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းသော အကြောင်းအရာ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 210,
+      "comments": 28,
+      "author": "LucidLynx",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "discussUrl": "https://lobste.rs/s/iqgmqg"
+    },
+    {
+      "id": "tqjdmp",
+      "title": {
+        "en": "What code looks like when you're blind",
+        "my": "သင်မျက်မမြင်ဖြစ်နေချိန်တွင် ကုဒ်သည် မည်သို့ပုံစံရှိသည်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 208,
+      "comments": 43,
+      "author": "Quin",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "discussUrl": "https://lobste.rs/s/tqjdmp"
+    },
+    {
+      "id": "22yiyc",
+      "title": {
+        "en": "Three bugs in Anthropic's verified Rattle parser",
+        "my": "Anthropic ၏ အတည်ပြုထားသော Rattle parser ရှိ ချို့ယွင်းချက်သုံးခု"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 109,
+      "comments": 39,
+      "author": "modulovalue",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "discussUrl": "https://lobste.rs/s/22yiyc"
+    }
+  ]
+}

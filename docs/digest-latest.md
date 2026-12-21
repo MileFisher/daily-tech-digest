@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-20
+# 🗞️ Daily Tech Digest — 2026-12-21
 
-> Top 10 stories from Hacker News & Lobsters · Generated 14:42 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 15:31 ICT
 
 ---
 
-1. Anthropic is becoming one of the greatest threats to scientific freedom
+1. Block Anthropic traffic from your websites
 
-🔶 Hacker News · ⬆️ 2316 points · 💬 785 comments · 👤 fauigerzigerk
+🔶 Hacker News · ⬆️ 1539 points · 💬 619 comments · 👤 ashbreaker
 
-A link to twitter.com titled "Anthropic is becoming one of the greatest threats to scientific freedom", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to github.com titled "Block Anthropic traffic from your websites", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50965083) · [Source](https://twitter.com/mark_k/status/2134189805395120497)
+[Discuss on HN](https://news.ycombinator.com/item?id=50976255) · [Source](https://github.com/LEXUGE/robotic)
 
-2. MIT + NO CLAUDE License (MITNC-1.0)
+2. Goodbye, Anthropic
 
-🔶 Hacker News · ⬆️ 1854 points · 💬 439 comments · 👤 grej
+🔶 Hacker News · ⬆️ 1245 points · 💬 601 comments · 👤 v_e_r_n_e
 
-A link to github.com titled "MIT + NO CLAUDE License (MITNC-1.0)", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to verne.sh titled "Goodbye, Anthropic", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50966598) · [Source](https://github.com/the-shop/mitnc)
+[Discuss on HN](https://news.ycombinator.com/item?id=50983207) · [Source](https://verne.sh/goodbye-anthropic/)
 
-3. Don't pay Claude API rates
+3. It's already too late
 
-🔶 Hacker News · ⬆️ 692 points · 💬 319 comments · 👤 lukasschwab
+🔶 Hacker News · ⬆️ 756 points · 💬 713 comments · 👤 aghuang
 
-A link to lukasschwab.me titled "Don't pay Claude API rates", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to geohot.github.io titled "It's already too late", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50971112) · [Source](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50978627) · [Source](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 
-4. 1Password to stop using Linux devices after fake job interview led to breach
+4. I got a live feed of everyone's Gemini chat titles
 
-🔶 Hacker News · ⬆️ 342 points · 💬 311 comments · 👤 taubek
+🔶 Hacker News · ⬆️ 729 points · 💬 183 comments · 👤 sdko
 
-A link to theregister.com titled "1Password to stop using Linux devices after fake job interview led to breach", a popular story on the front page, with an active discussion thread.
+A link to paul.koeck.dev titled "I got a live feed of everyone's Gemini chat titles", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50965782) · [Source](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
+[Discuss on HN](https://news.ycombinator.com/item?id=50980867) · [Source](https://paul.koeck.dev/writeups/gemini-chat-titles)
 
-5. What code looks like when you're blind
+5. Anthropic to block Claude from being used to pretrain new AI models
 
-🔶 Hacker News · ⬆️ 327 points · 💬 40 comments · 👤 mwcampbell
+🔶 Hacker News · ⬆️ 511 points · 💬 101 comments · 👤 pcvarmint
 
-A link to quin.fyi titled "What code looks like when you're blind", a popular story on the front page.
+A link to cnbc.com titled "Anthropic to block Claude from being used to pretrain new AI models", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50965110) · [Source](https://quin.fyi/posts/what-code-looks-like.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50984048) · [Source](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 
-6. Woman experienced 'hibernation-like' state in winter for more than 30 years
+6. Anthropic's developer backlash has officially broken a GitHub record
 
-🔶 Hacker News · ⬆️ 302 points · 💬 149 comments · 👤 thunderbong
+🔶 Hacker News · ⬆️ 479 points · 💬 209 comments · 👤 g42gregory
 
-A link to theguardian.com titled "Woman experienced 'hibernation-like' state in winter for more than 30 years", a popular story on the front page, drawing significant discussion.
+A link to twitter.com titled "Anthropic's developer backlash has officially broken a GitHub record", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50961166) · [Source](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
+[Discuss on HN](https://news.ycombinator.com/item?id=50983734) · [Source](https://twitter.com/hanoverr56/status/2134663585133412667)
 
-7. Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+7. Mistral 5 Architecture Notes
 
-🔶 Hacker News · ⬆️ 290 points · 💬 121 comments · 👤 ethicsNotFound
+🔶 Hacker News · ⬆️ 440 points · 💬 52 comments · 👤 ModelForge
 
-A link to compute.cheap titled "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s", a popular story on the front page, drawing significant discussion.
+A link to sebastianraschka.com titled "Mistral 5 Architecture Notes", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50972876) · [Source](https://compute.cheap/models/deepseek-v4-1-flash)
+[Discuss on HN](https://news.ycombinator.com/item?id=50952276) · [Source](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
 
-8. Magnolia, a free post-quantum CA operated in Europe
+8. The irony behind Anna's Archive shutdown
 
-🦞 Lobsters · ⬆️ 215 points · 💬 27 comments · 👤 DMorsing
+🦞 Lobsters · ⬆️ 210 points · 💬 28 comments · 👤 LucidLynx
 
-A link to blog.magnolia-ca.eu titled "Magnolia, a free post-quantum CA operated in Europe", a popular story on the front page.
-
-[Discuss on Lobsters](https://lobste.rs/s/bkiyn5) · [Source](https://blog.magnolia-ca.eu/hello/)
-
-9. The irony behind Anna's Archive shutdown
-
-🦞 Lobsters · ⬆️ 190 points · 💬 24 comments · 👤 LucidLynx
-
-A link to carette.xyz titled "The irony behind Anna's Archive shutdown".
+A link to carette.xyz titled "The irony behind Anna's Archive shutdown", a popular story on the front page.
 
 [Discuss on Lobsters](https://lobste.rs/s/iqgmqg) · [Source](https://carette.xyz/posts/money_vs_justice/)
 
-10. What code looks like when you're blind
+9. What code looks like when you're blind
 
-🦞 Lobsters · ⬆️ 170 points · 💬 38 comments · 👤 Quin
+🦞 Lobsters · ⬆️ 208 points · 💬 43 comments · 👤 Quin
 
-A link to quin.fyi titled "What code looks like when you're blind".
+A link to quin.fyi titled "What code looks like when you're blind", a popular story on the front page.
 
 [Discuss on Lobsters](https://lobste.rs/s/tqjdmp) · [Source](https://quin.fyi/posts/what-code-looks-like.html)
 
-*daily-tech-digest · MileFisher · 2026-12-20T07:42:42.536Z*
+10. Three bugs in Anthropic's verified Rattle parser
+
+🦞 Lobsters · ⬆️ 109 points · 💬 39 comments · 👤 modulovalue
+
+A link to modulovalue.com titled "Three bugs in Anthropic's verified Rattle parser".
+
+[Discuss on Lobsters](https://lobste.rs/s/22yiyc) · [Source](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+
+*daily-tech-digest · MileFisher · 2026-12-21T08:31:12.153Z*
