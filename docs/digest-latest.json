@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "id": "item?id=50976255",
+      "id": "item?id=50999227",
       "title": {
-        "en": "Block Anthropic traffic from your websites",
-        "my": "သင့်ဝက်ဘ်ဆိုက်များမှ Anthropic တရားဝင်မဟုတ်သော အသွားအလာကို ပိတ်ပင်ပါ"
+        "en": "\"I can't give you that tokenizer\"",
+        "my": "\"ကျွန်ုပ် သင့်အား ထိုတိုကင်နိုက်ဇာကို ပေး၍ မရပါ\""
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1539,
-      "comments": 619,
-      "author": "ashbreaker",
-      "url": "https://github.com/LEXUGE/robotic",
-      "discussUrl": "https://news.ycombinator.com/item?id=50976255"
+      "score": 1861,
+      "comments": 548,
+      "author": "ubutler",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "discussUrl": "https://news.ycombinator.com/item?id=50999227"
     },
     {
-      "id": "item?id=50983207",
+      "id": "item?id=50995718",
       "title": {
-        "en": "Goodbye, Anthropic",
-        "my": "နှုတ်ဆက်ပါတယ်၊ Anthropic"
+        "en": "Opus 5.6 and Sonnet 5.6",
+        "my": "Opus 5.6 နှင့် Sonnet 5.6"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1245,
-      "comments": 601,
-      "author": "v_e_r_n_e",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50983207"
+      "score": 1157,
+      "comments": 1264,
+      "author": "_hmj",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "discussUrl": "https://news.ycombinator.com/item?id=50995718"
     },
     {
-      "id": "item?id=50978627",
+      "id": "item?id=50993391",
       "title": {
-        "en": "It's already too late",
-        "my": "အချိန်နောက်ကျလွန်းနေပါပြီ"
+        "en": "Pi Roam",
+        "my": "Pi Roam"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 756,
-      "comments": 713,
-      "author": "aghuang",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50978627"
+      "score": 807,
+      "comments": 227,
+      "author": "warthog",
+      "url": "https://pi.dev/roam",
+      "discussUrl": "https://news.ycombinator.com/item?id=50993391"
     },
     {
-      "id": "item?id=50980867",
+      "id": "item?id=50996047",
       "title": {
-        "en": "I got a live feed of everyone's Gemini chat titles",
-        "my": "ကျွန်ုပ်တွင် လူတိုင်း၏ Gemini စကားပြောဆိုမှု ခေါင်းစဉ်များ၏ တိုက်ရိုက်ထုတ်လွှင့်မှုတစ်ခု ရှိပါသည်။"
+        "en": "Upload your agent logs to accelerate open-source LLM research",
+        "my": "ဖွင့်ထားသောရင်းမြစ် LLM သုတေသနကို အရှိန်မြှင့်တင်ရန် သင့်အေးဂျင့်မှတ်တမ်းများကို အပ်လုဒ်လုပ်ပါ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 729,
-      "comments": 183,
-      "author": "sdko",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "discussUrl": "https://news.ycombinator.com/item?id=50980867"
+      "score": 688,
+      "comments": 245,
+      "author": "MonLiH",
+      "url": "https://commontraces.org/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50996047"
     },
     {
-      "id": "item?id=50984048",
+      "id": "item?id=51000839",
       "title": {
-        "en": "Anthropic to block Claude from being used to pretrain new AI models",
-        "my": "Claude ကို AI မော်ဒယ်အသစ်များအတွက် ကြိုတင်လေ့ကျင့်ရန် အသုံးပြုခြင်းမှ တားဆီးရန် Anthropic"
+        "en": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "my": "DeepSeek ၏ စျေးနှုန်းများသည် Anthropic အား အစိုးရစည်းမျဉ်းများအပေါ် လွှမ်းမိုးမှုရှိစေနိုင်သည်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 511,
-      "comments": 101,
-      "author": "pcvarmint",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50984048"
+      "score": 564,
+      "comments": 214,
+      "author": "0xbadcafebee",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51000839"
     },
     {
-      "id": "item?id=50983734",
+      "id": "item?id=51000756",
       "title": {
-        "en": "Anthropic's developer backlash has officially broken a GitHub record",
-        "my": "Anthropic ၏ ဒက်ဗလပာများ၏ ပြင်းထန်သောတုံ့ပြန်မှုသည် GitHub မှ စံချိန်တင်ခဲ့သည်"
+        "en": "Kimi K3.2 Flash",
+        "my": "Kimi K3.2 Flash"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 479,
-      "comments": 209,
-      "author": "g42gregory",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "discussUrl": "https://news.ycombinator.com/item?id=50983734"
+      "score": 520,
+      "comments": 106,
+      "author": "tocariimaa",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "discussUrl": "https://news.ycombinator.com/item?id=51000756"
     },
     {
-      "id": "item?id=50952276",
+      "id": "item?id=50999499",
       "title": {
-        "en": "Mistral 5 Architecture Notes",
-        "my": "Mistral 5 ပုံစံဖွဲ့စည်းပုံဆိုင်ရာ မှတ်စုများ"
+        "en": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+        "my": "Opus 5.6 သည် ဂဏန်းသီအိုရီနှင့် အက္ခရာသင်္ချာ ပုံသဏ္ဌာန်ဆိုင်ရာ သုတေသနပြုမှုအားလုံးကို တားဆီးထားပါသည်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 440,
-      "comments": 52,
-      "author": "ModelForge",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=50952276"
+      "score": 487,
+      "comments": 91,
+      "author": "yearoftherabbit",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "discussUrl": "https://news.ycombinator.com/item?id=50999499"
     },
     {
-      "id": "iqgmqg",
+      "id": "widi4g",
       "title": {
-        "en": "The irony behind Anna's Archive shutdown",
-        "my": "Anna's Archive ပိတ်သိမ်းမှုနောက်ကွယ်ရှိ ရယ်စရာကောင်းသော အကြောင်းအရာ"
+        "en": "Working on Servo and improving the web platform for everyone",
+        "my": "Servo တွင် လုပ်ဆောင်ခြင်းနှင့် လူတိုင်းအတွက် ဝဘ်ပလက်ဖောင်းကို တိုးတက်ကောင်းမွန်စေခြင်း"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 210,
-      "comments": 28,
-      "author": "LucidLynx",
-      "url": "https://carette.xyz/posts/money_vs_justice/",
-      "discussUrl": "https://lobste.rs/s/iqgmqg"
+      "score": 84,
+      "comments": 12,
+      "author": "Signez",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "discussUrl": "https://lobste.rs/s/widi4g"
     },
     {
-      "id": "tqjdmp",
+      "id": "ahbqfs",
       "title": {
-        "en": "What code looks like when you're blind",
-        "my": "သင်မျက်မမြင်ဖြစ်နေချိန်တွင် ကုဒ်သည် မည်သို့ပုံစံရှိသည်"
+        "en": "We have protobuf at home",
+        "my": "ကျွန်ုပ်တို့တွင် အိမ်တွင် protobuf ရှိသည်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 208,
-      "comments": 43,
-      "author": "Quin",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "discussUrl": "https://lobste.rs/s/tqjdmp"
+      "score": 62,
+      "comments": 13,
+      "author": "linkdd",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "discussUrl": "https://lobste.rs/s/ahbqfs"
     },
     {
-      "id": "22yiyc",
+      "id": "vz2uyr",
       "title": {
-        "en": "Three bugs in Anthropic's verified Rattle parser",
-        "my": "Anthropic ၏ အတည်ပြုထားသော Rattle parser ရှိ ချို့ယွင်းချက်သုံးခု"
+        "en": "Guix deployed on Top-500 supercomputer Adastra",
+        "my": "Guix ကို Top-500 စူပါကွန်ပျူတာ Adastra တွင် တပ်ဆင်ထားသည်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 109,
-      "comments": 39,
-      "author": "modulovalue",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "discussUrl": "https://lobste.rs/s/22yiyc"
+      "score": 49,
+      "comments": 6,
+      "author": "FedericoSchonborn",
+      "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+      "discussUrl": "https://lobste.rs/s/vz2uyr"
     }
   ]
 }

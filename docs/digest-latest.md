@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-21
+# 🗞️ Daily Tech Digest — 2026-12-22
 
-> Top 10 stories from Hacker News & Lobsters · Generated 15:31 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 15:33 ICT
 
 ---
 
-1. Block Anthropic traffic from your websites
+1. "I can't give you that tokenizer"
 
-🔶 Hacker News · ⬆️ 1539 points · 💬 619 comments · 👤 ashbreaker
+🔶 Hacker News · ⬆️ 1861 points · 💬 548 comments · 👤 ubutler
 
-A link to github.com titled "Block Anthropic traffic from your websites", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to claude.ai titled ""I can't give you that tokenizer"", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50976255) · [Source](https://github.com/LEXUGE/robotic)
+[Discuss on HN](https://news.ycombinator.com/item?id=50999227) · [Source](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 
-2. Goodbye, Anthropic
+2. Opus 5.6 and Sonnet 5.6
 
-🔶 Hacker News · ⬆️ 1245 points · 💬 601 comments · 👤 v_e_r_n_e
+🔶 Hacker News · ⬆️ 1157 points · 💬 1264 comments · 👤 _hmj
 
-A link to verne.sh titled "Goodbye, Anthropic", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to anthropic.com titled "Opus 5.6 and Sonnet 5.6", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50983207) · [Source](https://verne.sh/goodbye-anthropic/)
+[Discuss on HN](https://news.ycombinator.com/item?id=50995718) · [Source](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
-3. It's already too late
+3. Pi Roam
 
-🔶 Hacker News · ⬆️ 756 points · 💬 713 comments · 👤 aghuang
+🔶 Hacker News · ⬆️ 807 points · 💬 227 comments · 👤 warthog
 
-A link to geohot.github.io titled "It's already too late", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to pi.dev titled "Pi Roam", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50978627) · [Source](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50993391) · [Source](https://pi.dev/roam)
 
-4. I got a live feed of everyone's Gemini chat titles
+4. Upload your agent logs to accelerate open-source LLM research
 
-🔶 Hacker News · ⬆️ 729 points · 💬 183 comments · 👤 sdko
+🔶 Hacker News · ⬆️ 688 points · 💬 245 comments · 👤 MonLiH
 
-A link to paul.koeck.dev titled "I got a live feed of everyone's Gemini chat titles", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to commontraces.org titled "Upload your agent logs to accelerate open-source LLM research", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50980867) · [Source](https://paul.koeck.dev/writeups/gemini-chat-titles)
+[Discuss on HN](https://news.ycombinator.com/item?id=50996047) · [Source](https://commontraces.org/)
 
-5. Anthropic to block Claude from being used to pretrain new AI models
+5. DeepSeek prices may be causing Anthropic to influence government regulations
 
-🔶 Hacker News · ⬆️ 511 points · 💬 101 comments · 👤 pcvarmint
+🔶 Hacker News · ⬆️ 564 points · 💬 214 comments · 👤 0xbadcafebee
 
-A link to cnbc.com titled "Anthropic to block Claude from being used to pretrain new AI models", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to mutable.cc titled "DeepSeek prices may be causing Anthropic to influence government regulations", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50984048) · [Source](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=51000839) · [Source](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
 
-6. Anthropic's developer backlash has officially broken a GitHub record
+6. Kimi K3.2 Flash
 
-🔶 Hacker News · ⬆️ 479 points · 💬 209 comments · 👤 g42gregory
+🔶 Hacker News · ⬆️ 520 points · 💬 106 comments · 👤 tocariimaa
 
-A link to twitter.com titled "Anthropic's developer backlash has officially broken a GitHub record", a popular story on the front page, drawing significant discussion.
+A link to kimi.ai titled "Kimi K3.2 Flash", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50983734) · [Source](https://twitter.com/hanoverr56/status/2134663585133412667)
+[Discuss on HN](https://news.ycombinator.com/item?id=51000756) · [Source](https://www.kimi.ai/blog/kimi-k3-2-flash)
 
-7. Mistral 5 Architecture Notes
+7. Opus 5.6 blocks any research in number theory and algebraic geometry
 
-🔶 Hacker News · ⬆️ 440 points · 💬 52 comments · 👤 ModelForge
+🔶 Hacker News · ⬆️ 487 points · 💬 91 comments · 👤 yearoftherabbit
 
-A link to sebastianraschka.com titled "Mistral 5 Architecture Notes", a popular story on the front page.
+A link to twitter.com titled "Opus 5.6 blocks any research in number theory and algebraic geometry", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50952276) · [Source](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=50999499) · [Source](https://twitter.com/littmath/status/2135122318204526837)
 
-8. The irony behind Anna's Archive shutdown
+8. Working on Servo and improving the web platform for everyone
 
-🦞 Lobsters · ⬆️ 210 points · 💬 28 comments · 👤 LucidLynx
+🦞 Lobsters · ⬆️ 84 points · 💬 12 comments · 👤 Signez
 
-A link to carette.xyz titled "The irony behind Anna's Archive shutdown", a popular story on the front page.
+A link to blogs.igalia.com titled "Working on Servo and improving the web platform for everyone".
 
-[Discuss on Lobsters](https://lobste.rs/s/iqgmqg) · [Source](https://carette.xyz/posts/money_vs_justice/)
+[Discuss on Lobsters](https://lobste.rs/s/widi4g) · [Source](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 
-9. What code looks like when you're blind
+9. We have protobuf at home
 
-🦞 Lobsters · ⬆️ 208 points · 💬 43 comments · 👤 Quin
+🦞 Lobsters · ⬆️ 62 points · 💬 13 comments · 👤 linkdd
 
-A link to quin.fyi titled "What code looks like when you're blind", a popular story on the front page.
+A link to linkdd.github.io titled "We have protobuf at home".
 
-[Discuss on Lobsters](https://lobste.rs/s/tqjdmp) · [Source](https://quin.fyi/posts/what-code-looks-like.html)
+[Discuss on Lobsters](https://lobste.rs/s/ahbqfs) · [Source](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
 
-10. Three bugs in Anthropic's verified Rattle parser
+10. Guix deployed on Top-500 supercomputer Adastra
 
-🦞 Lobsters · ⬆️ 109 points · 💬 39 comments · 👤 modulovalue
+🦞 Lobsters · ⬆️ 49 points · 💬 6 comments · 👤 FedericoSchonborn
 
-A link to modulovalue.com titled "Three bugs in Anthropic's verified Rattle parser".
+A link to hpc.guix.info titled "Guix deployed on Top-500 supercomputer Adastra".
 
-[Discuss on Lobsters](https://lobste.rs/s/22yiyc) · [Source](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+[Discuss on Lobsters](https://lobste.rs/s/vz2uyr) · [Source](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
 
-*daily-tech-digest · MileFisher · 2026-12-21T08:31:12.153Z*
+*daily-tech-digest · MileFisher · 2026-12-22T08:33:57.134Z*
