@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "id": "item?id=50999227",
+      "id": "item?id=51008586",
       "title": {
-        "en": "\"I can't give you that tokenizer\"",
-        "my": "\"ကျွန်ုပ် သင့်အား ထိုတိုကင်နိုက်ဇာကို ပေး၍ မရပါ\""
+        "en": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "my": "Mistral Discovery- သိပ္ပံပညာရှင်များ၏ လက်ထဲရှိ နယ်စပ် AI"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1861,
-      "comments": 548,
-      "author": "ubutler",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "discussUrl": "https://news.ycombinator.com/item?id=50999227"
+      "score": 1472,
+      "comments": 304,
+      "author": "notfried",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51008586"
     },
     {
-      "id": "item?id=50995718",
+      "id": "item?id=51012156",
       "title": {
-        "en": "Opus 5.6 and Sonnet 5.6",
-        "my": "Opus 5.6 နှင့် Sonnet 5.6"
+        "en": "Starship Caught",
+        "my": "အာကာသယာဉ်ကို ဖမ်းမိပါပြီ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1157,
-      "comments": 1264,
-      "author": "_hmj",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "discussUrl": "https://news.ycombinator.com/item?id=50995718"
+      "score": 1419,
+      "comments": 750,
+      "author": "iamronaldo",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "discussUrl": "https://news.ycombinator.com/item?id=51012156"
     },
     {
-      "id": "item?id=50993391",
+      "id": "item?id=51017091",
       "title": {
-        "en": "Pi Roam",
-        "my": "Pi Roam"
+        "en": "Clint Eastwood has died",
+        "my": "Clint Eastwood ကွယ်လွန်သွားပြီ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 807,
-      "comments": 227,
-      "author": "warthog",
-      "url": "https://pi.dev/roam",
-      "discussUrl": "https://news.ycombinator.com/item?id=50993391"
+      "score": 623,
+      "comments": 148,
+      "author": "iamronaldo",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=51017091"
     },
     {
-      "id": "item?id=50996047",
+      "id": "item?id=51012951",
       "title": {
-        "en": "Upload your agent logs to accelerate open-source LLM research",
-        "my": "ဖွင့်ထားသောရင်းမြစ် LLM သုတေသနကို အရှိန်မြှင့်တင်ရန် သင့်အေးဂျင့်မှတ်တမ်းများကို အပ်လုဒ်လုပ်ပါ"
+        "en": "Verified ZDR",
+        "my": "အတည်ပြုထားသော ZDR"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 688,
-      "comments": 245,
-      "author": "MonLiH",
-      "url": "https://commontraces.org/",
-      "discussUrl": "https://news.ycombinator.com/item?id=50996047"
+      "score": 464,
+      "comments": 210,
+      "author": "Seattle3503",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51012951"
     },
     {
-      "id": "item?id=51000839",
+      "id": "item?id=51013015",
       "title": {
-        "en": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "my": "DeepSeek ၏ စျေးနှုန်းများသည် Anthropic အား အစိုးရစည်းမျဉ်းများအပေါ် လွှမ်းမိုးမှုရှိစေနိုင်သည်။"
+        "en": "The Blood programming language",
+        "my": "Blood ပရိုဂရမ်ရေးသားခြင်းဘာသာစကား"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 564,
-      "comments": 214,
-      "author": "0xbadcafebee",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51000839"
+      "score": 464,
+      "comments": 233,
+      "author": "closetheloopdev",
+      "url": "https://github.com/anomalyco/blood",
+      "discussUrl": "https://news.ycombinator.com/item?id=51013015"
     },
     {
-      "id": "item?id=51000756",
+      "id": "item?id=50998293",
       "title": {
-        "en": "Kimi K3.2 Flash",
-        "my": "Kimi K3.2 Flash"
+        "en": "New York governor vetoes threat to the open web",
+        "my": "နယူးယောက်ပြည်နယ် အုပ်ချုပ်ရေးမှူးက ပွင့်လင်းသော ဝဘ်ဆိုက်ကို ခြိမ်းခြောက်မှုအား ဗီတိုခွင့်သုံး၍ ပယ်ချလိုက်သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 520,
-      "comments": 106,
-      "author": "tocariimaa",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "discussUrl": "https://news.ycombinator.com/item?id=51000756"
+      "score": 429,
+      "comments": 105,
+      "author": "hn_acker",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "discussUrl": "https://news.ycombinator.com/item?id=50998293"
     },
     {
-      "id": "item?id=50999499",
+      "id": "item?id=51012173",
       "title": {
-        "en": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-        "my": "Opus 5.6 သည် ဂဏန်းသီအိုရီနှင့် အက္ခရာသင်္ချာ ပုံသဏ္ဌာန်ဆိုင်ရာ သုတေသနပြုမှုအားလုံးကို တားဆီးထားပါသည်။"
+        "en": "Google got Gemini back to the frontier",
+        "my": "Google သည် Gemini ကို ရှေ့တန်းသို့ ပြန်လည်ပို့ဆောင်ပေးခဲ့သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 487,
-      "comments": 91,
-      "author": "yearoftherabbit",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "discussUrl": "https://news.ycombinator.com/item?id=50999499"
+      "score": 399,
+      "comments": 183,
+      "author": "xnx",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51012173"
     },
     {
-      "id": "widi4g",
+      "id": "xl2iuk",
       "title": {
-        "en": "Working on Servo and improving the web platform for everyone",
-        "my": "Servo တွင် လုပ်ဆောင်ခြင်းနှင့် လူတိုင်းအတွက် ဝဘ်ပလက်ဖောင်းကို တိုးတက်ကောင်းမွန်စေခြင်း"
+        "en": "Apple has a private CSS property to add Liquid Glass effects to web content",
+        "my": "Apple တွင် ဝဘ်အကြောင်းအရာများတွင် Liquid Glass အကျိုးသက်ရောက်မှုများ ထည့်သွင်းရန် ပုဂ္ဂလိက CSS ဂုဏ်သတ္တိတစ်ခု ရှိပါသည်။"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 84,
-      "comments": 12,
-      "author": "Signez",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "discussUrl": "https://lobste.rs/s/widi4g"
+      "score": 83,
+      "comments": 23,
+      "author": "calvin",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "discussUrl": "https://lobste.rs/s/xl2iuk"
     },
     {
-      "id": "ahbqfs",
+      "id": "pejtxv",
       "title": {
-        "en": "We have protobuf at home",
-        "my": "ကျွန်ုပ်တို့တွင် အိမ်တွင် protobuf ရှိသည်"
+        "en": "The Rising Cost of Securing hyper",
+        "my": "hyper ကို လုံခြုံစေရန်အတွက် တိုးလာသော ကုန်ကျစရိတ်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 62,
-      "comments": 13,
-      "author": "linkdd",
-      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-      "discussUrl": "https://lobste.rs/s/ahbqfs"
+      "score": 74,
+      "comments": 16,
+      "author": "dureuill",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "discussUrl": "https://lobste.rs/s/pejtxv"
     },
     {
-      "id": "vz2uyr",
+      "id": "e5wpnr",
       "title": {
-        "en": "Guix deployed on Top-500 supercomputer Adastra",
-        "my": "Guix ကို Top-500 စူပါကွန်ပျူတာ Adastra တွင် တပ်ဆင်ထားသည်"
+        "en": "The Death of Flash",
+        "my": "Flash ၏ အဆုံးသတ်ခြင်း"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 49,
-      "comments": 6,
+      "score": 54,
+      "comments": 31,
       "author": "FedericoSchonborn",
-      "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
-      "discussUrl": "https://lobste.rs/s/vz2uyr"
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "discussUrl": "https://lobste.rs/s/e5wpnr"
     }
   ]
 }

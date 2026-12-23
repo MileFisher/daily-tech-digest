@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-22
+# 🗞️ Daily Tech Digest — 2026-12-23
 
-> Top 10 stories from Hacker News & Lobsters · Generated 15:33 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 15:26 ICT
 
 ---
 
-1. "I can't give you that tokenizer"
+1. Mistral Discovery: Frontier AI in the hands of scientists
 
-🔶 Hacker News · ⬆️ 1861 points · 💬 548 comments · 👤 ubutler
+🔶 Hacker News · ⬆️ 1472 points · 💬 304 comments · 👤 notfried
 
-A link to claude.ai titled ""I can't give you that tokenizer"", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to mistral.ai titled "Mistral Discovery: Frontier AI in the hands of scientists", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50999227) · [Source](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+[Discuss on HN](https://news.ycombinator.com/item?id=51008586) · [Source](https://mistral.ai/news/mistral-discovery/)
 
-2. Opus 5.6 and Sonnet 5.6
+2. Starship Caught
 
-🔶 Hacker News · ⬆️ 1157 points · 💬 1264 comments · 👤 _hmj
+🔶 Hacker News · ⬆️ 1419 points · 💬 750 comments · 👤 iamronaldo
 
-A link to anthropic.com titled "Opus 5.6 and Sonnet 5.6", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to space.com titled "Starship Caught", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50995718) · [Source](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+[Discuss on HN](https://news.ycombinator.com/item?id=51012156) · [Source](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 
-3. Pi Roam
+3. Clint Eastwood has died
 
-🔶 Hacker News · ⬆️ 807 points · 💬 227 comments · 👤 warthog
+🔶 Hacker News · ⬆️ 623 points · 💬 148 comments · 👤 iamronaldo
 
-A link to pi.dev titled "Pi Roam", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to nytimes.com titled "Clint Eastwood has died", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50993391) · [Source](https://pi.dev/roam)
+[Discuss on HN](https://news.ycombinator.com/item?id=51017091) · [Source](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 
-4. Upload your agent logs to accelerate open-source LLM research
+4. Verified ZDR
 
-🔶 Hacker News · ⬆️ 688 points · 💬 245 comments · 👤 MonLiH
+🔶 Hacker News · ⬆️ 464 points · 💬 210 comments · 👤 Seattle3503
 
-A link to commontraces.org titled "Upload your agent logs to accelerate open-source LLM research", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to openrouter.ai titled "Verified ZDR", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50996047) · [Source](https://commontraces.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51012951) · [Source](https://openrouter.ai/blog/announcements/verified-zdr/)
 
-5. DeepSeek prices may be causing Anthropic to influence government regulations
+5. The Blood programming language
 
-🔶 Hacker News · ⬆️ 564 points · 💬 214 comments · 👤 0xbadcafebee
+🔶 Hacker News · ⬆️ 464 points · 💬 233 comments · 👤 closetheloopdev
 
-A link to mutable.cc titled "DeepSeek prices may be causing Anthropic to influence government regulations", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to github.com titled "The Blood programming language", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51000839) · [Source](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51013015) · [Source](https://github.com/anomalyco/blood)
 
-6. Kimi K3.2 Flash
+6. New York governor vetoes threat to the open web
 
-🔶 Hacker News · ⬆️ 520 points · 💬 106 comments · 👤 tocariimaa
+🔶 Hacker News · ⬆️ 429 points · 💬 105 comments · 👤 hn_acker
 
-A link to kimi.ai titled "Kimi K3.2 Flash", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to eff.org titled "New York governor vetoes threat to the open web", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51000756) · [Source](https://www.kimi.ai/blog/kimi-k3-2-flash)
+[Discuss on HN](https://news.ycombinator.com/item?id=50998293) · [Source](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 
-7. Opus 5.6 blocks any research in number theory and algebraic geometry
+7. Google got Gemini back to the frontier
 
-🔶 Hacker News · ⬆️ 487 points · 💬 91 comments · 👤 yearoftherabbit
+🔶 Hacker News · ⬆️ 399 points · 💬 183 comments · 👤 xnx
 
-A link to twitter.com titled "Opus 5.6 blocks any research in number theory and algebraic geometry", a popular story on the front page.
+A link to blog.google titled "Google got Gemini back to the frontier", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50999499) · [Source](https://twitter.com/littmath/status/2135122318204526837)
+[Discuss on HN](https://news.ycombinator.com/item?id=51012173) · [Source](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 
-8. Working on Servo and improving the web platform for everyone
+8. Apple has a private CSS property to add Liquid Glass effects to web content
 
-🦞 Lobsters · ⬆️ 84 points · 💬 12 comments · 👤 Signez
+🦞 Lobsters · ⬆️ 83 points · 💬 23 comments · 👤 calvin
 
-A link to blogs.igalia.com titled "Working on Servo and improving the web platform for everyone".
+A link to alastair.is titled "Apple has a private CSS property to add Liquid Glass effects to web content".
 
-[Discuss on Lobsters](https://lobste.rs/s/widi4g) · [Source](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+[Discuss on Lobsters](https://lobste.rs/s/xl2iuk) · [Source](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
 
-9. We have protobuf at home
+9. The Rising Cost of Securing hyper
 
-🦞 Lobsters · ⬆️ 62 points · 💬 13 comments · 👤 linkdd
+🦞 Lobsters · ⬆️ 74 points · 💬 16 comments · 👤 dureuill
 
-A link to linkdd.github.io titled "We have protobuf at home".
+A link to seanmonstar.com titled "The Rising Cost of Securing hyper".
 
-[Discuss on Lobsters](https://lobste.rs/s/ahbqfs) · [Source](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
+[Discuss on Lobsters](https://lobste.rs/s/pejtxv) · [Source](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 
-10. Guix deployed on Top-500 supercomputer Adastra
+10. The Death of Flash
 
-🦞 Lobsters · ⬆️ 49 points · 💬 6 comments · 👤 FedericoSchonborn
+🦞 Lobsters · ⬆️ 54 points · 💬 31 comments · 👤 FedericoSchonborn
 
-A link to hpc.guix.info titled "Guix deployed on Top-500 supercomputer Adastra".
+A link to selfawaresoup.com titled "The Death of Flash".
 
-[Discuss on Lobsters](https://lobste.rs/s/vz2uyr) · [Source](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
+[Discuss on Lobsters](https://lobste.rs/s/e5wpnr) · [Source](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 
-*daily-tech-digest · MileFisher · 2026-12-22T08:33:57.134Z*
+*daily-tech-digest · MileFisher · 2026-12-23T08:26:08.563Z*

@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "item?id=51008586",
+      "title": {
+        "en": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "my": "Mistral Discovery- သိပ္ပံပညာရှင်များ၏ လက်ထဲရှိ နယ်စပ် AI"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1472,
+      "comments": 304,
+      "author": "notfried",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51008586"
+    },
+    {
+      "id": "item?id=51012156",
+      "title": {
+        "en": "Starship Caught",
+        "my": "အာကာသယာဉ်ကို ဖမ်းမိပါပြီ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1419,
+      "comments": 750,
+      "author": "iamronaldo",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "discussUrl": "https://news.ycombinator.com/item?id=51012156"
+    },
+    {
+      "id": "item?id=51017091",
+      "title": {
+        "en": "Clint Eastwood has died",
+        "my": "Clint Eastwood ကွယ်လွန်သွားပြီ"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 623,
+      "comments": 148,
+      "author": "iamronaldo",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=51017091"
+    },
+    {
+      "id": "item?id=51012951",
+      "title": {
+        "en": "Verified ZDR",
+        "my": "အတည်ပြုထားသော ZDR"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 464,
+      "comments": 210,
+      "author": "Seattle3503",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51012951"
+    },
+    {
+      "id": "item?id=51013015",
+      "title": {
+        "en": "The Blood programming language",
+        "my": "Blood ပရိုဂရမ်ရေးသားခြင်းဘာသာစကား"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 464,
+      "comments": 233,
+      "author": "closetheloopdev",
+      "url": "https://github.com/anomalyco/blood",
+      "discussUrl": "https://news.ycombinator.com/item?id=51013015"
+    },
+    {
+      "id": "item?id=50998293",
+      "title": {
+        "en": "New York governor vetoes threat to the open web",
+        "my": "နယူးယောက်ပြည်နယ် အုပ်ချုပ်ရေးမှူးက ပွင့်လင်းသော ဝဘ်ဆိုက်ကို ခြိမ်းခြောက်မှုအား ဗီတိုခွင့်သုံး၍ ပယ်ချလိုက်သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 429,
+      "comments": 105,
+      "author": "hn_acker",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "discussUrl": "https://news.ycombinator.com/item?id=50998293"
+    },
+    {
+      "id": "item?id=51012173",
+      "title": {
+        "en": "Google got Gemini back to the frontier",
+        "my": "Google သည် Gemini ကို ရှေ့တန်းသို့ ပြန်လည်ပို့ဆောင်ပေးခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 399,
+      "comments": 183,
+      "author": "xnx",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51012173"
+    },
+    {
+      "id": "xl2iuk",
+      "title": {
+        "en": "Apple has a private CSS property to add Liquid Glass effects to web content",
+        "my": "Apple တွင် ဝဘ်အကြောင်းအရာများတွင် Liquid Glass အကျိုးသက်ရောက်မှုများ ထည့်သွင်းရန် ပုဂ္ဂလိက CSS ဂုဏ်သတ္တိတစ်ခု ရှိပါသည်။"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 83,
+      "comments": 23,
+      "author": "calvin",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "discussUrl": "https://lobste.rs/s/xl2iuk"
+    },
+    {
+      "id": "pejtxv",
+      "title": {
+        "en": "The Rising Cost of Securing hyper",
+        "my": "hyper ကို လုံခြုံစေရန်အတွက် တိုးလာသော ကုန်ကျစရိတ်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 74,
+      "comments": 16,
+      "author": "dureuill",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "discussUrl": "https://lobste.rs/s/pejtxv"
+    },
+    {
+      "id": "e5wpnr",
+      "title": {
+        "en": "The Death of Flash",
+        "my": "Flash ၏ အဆုံးသတ်ခြင်း"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 54,
+      "comments": 31,
+      "author": "FedericoSchonborn",
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "discussUrl": "https://lobste.rs/s/e5wpnr"
+    }
+  ]
+}

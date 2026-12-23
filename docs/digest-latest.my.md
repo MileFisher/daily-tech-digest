@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-22
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-23
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 15:33 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 15:26 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. "ကျွန်ုပ် သင့်အား ထိုတိုကင်နိုက်ဇာကို ပေး၍ မရပါ"
+1. Mistral Discovery- သိပ္ပံပညာရှင်များ၏ လက်ထဲရှိ နယ်စပ် AI
 
-🔶 Hacker News · ⬆️ 1861 points · 💬 548 comments · 👤 ubutler
+🔶 Hacker News · ⬆️ 1472 points · 💬 304 comments · 👤 notfried
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်သည့် တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုပါရှိသည့် ""ကျွန်ုပ်သည် သင့်အား ထိုအက္ခရာခွဲစက်ကို ပေး၍မရပါ"" ဟု ခေါင်းစဉ်တပ်ထားသော claude.ai သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းပါဝင်သည့် "Mistral Discovery- သိပ္ပံပညာရှင်များ၏ လက်ထဲရှိ Frontier AI" ခေါင်းစဉ်ပါ mistral.ai သို့ ချိတ်ဆက်သည့် လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50999227) · [Source](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+[Discuss on HN](https://news.ycombinator.com/item?id=51008586) · [Source](https://mistral.ai/news/mistral-discovery/)
 
-2. Opus 5.6 နှင့် Sonnet 5.6
+2. အာကာသယာဉ်ကို ဖမ်းမိပါပြီ
 
-🔶 Hacker News · ⬆️ 1157 points · 💬 1264 comments · 👤 _hmj
+🔶 Hacker News · ⬆️ 1419 points · 💬 750 comments · 👤 iamronaldo
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုများ ပြုလုပ်နေသည့် "Opus 5.6 နှင့် Sonnet 5.6" ခေါင်းစဉ်ပါ anthropic.com သို့ လင့်ခ်တစ်ခု။
+"စတားရှစ်ပ် ဖမ်းမိပြီ" ခေါင်းစဉ်ပါ space.com သို့ လင့်ခ်တစ်ခု၊ ၎င်းသည် အရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိထားသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုများ ပြုလုပ်နေသည့် ဆွေးနွေးချက် စာကြောင်းတစ်ခုလည်း ပါဝင်ပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50995718) · [Source](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+[Discuss on HN](https://news.ycombinator.com/item?id=51012156) · [Source](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 
-3. Pi Roam
+3. Clint Eastwood ကွယ်လွန်သွားပြီ
 
-🔶 Hacker News · ⬆️ 807 points · 💬 227 comments · 👤 warthog
+🔶 Hacker News · ⬆️ 623 points · 💬 148 comments · 👤 iamronaldo
 
-pi.dev သို့ "Pi Roam" ဟု ခေါင်းစဉ်တပ်ထားသော လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိထားသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားပါသည်။
+"ကလင့်အစ်စဝုဒ် သေဆုံးသွားပြီ" ဟူသော ခေါင်းစဉ်ဖြင့် nytimes.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံး ရရှိထားသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50993391) · [Source](https://pi.dev/roam)
+[Discuss on HN](https://news.ycombinator.com/item?id=51017091) · [Source](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 
-4. ဖွင့်ထားသောရင်းမြစ် LLM သုတေသနကို အရှိန်မြှင့်တင်ရန် သင့်အေးဂျင့်မှတ်တမ်းများကို အပ်လုဒ်လုပ်ပါ
+4. အတည်ပြုထားသော ZDR
 
-🔶 Hacker News · ⬆️ 688 points · 💬 245 comments · 👤 MonLiH
+🔶 Hacker News · ⬆️ 464 points · 💬 210 comments · 👤 Seattle3503
 
-"သင့်အေးဂျင့်မှတ်တမ်းများကို အပ်လုဒ်လုပ်ပြီး အဖွင့်ရင်းမြစ် LLM သုတေသနကို အရှိန်မြှင့်ပါ" ဟု ခေါင်းစဉ်တပ်ထားသည့် commontraces.org သို့ ချိတ်ဆက်သည့်လင့်ခ်သည် အဆိုပါ ဝက်ဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အဆင့်အမြင့်ဆုံး သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+"အတည်ပြုထားသော ZDR" ဟု ခေါင်းစဉ်တပ်ထားသည့် openrouter.ai သို့ ချိတ်ဆက်မှုတစ်ခုဖြစ်ပြီး၊ ၎င်းသည် အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် ပင်မစာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50996047) · [Source](https://commontraces.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51012951) · [Source](https://openrouter.ai/blog/announcements/verified-zdr/)
 
-5. DeepSeek ၏ စျေးနှုန်းများသည် Anthropic အား အစိုးရစည်းမျဉ်းများအပေါ် လွှမ်းမိုးမှုရှိစေနိုင်သည်။
+5. Blood ပရိုဂရမ်ရေးသားခြင်းဘာသာစကား
 
-🔶 Hacker News · ⬆️ 564 points · 💬 214 comments · 👤 0xbadcafebee
+🔶 Hacker News · ⬆️ 464 points · 💬 233 comments · 👤 closetheloopdev
 
-"DeepSeek ၏ စျေးနှုန်းများသည် Anthropic အား အစိုးရစည်းမျဉ်းစည်းကမ်းများအပေါ် လွှမ်းမိုးမှုရှိစေနိုင်သည်။" ဟူသော ခေါင်းစဉ်ပါရှိသည့် mutable.cc သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အဆိုပါပထမစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရရှိသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေလျက်ရှိသည်။
+"The Blood programming language" ခေါင်းစဉ်ပါရှိသော github.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု၊ အဆိုပါလင့်ခ်သည် အဆိုပါဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ လူသိများသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51000839) · [Source](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51013015) · [Source](https://github.com/anomalyco/blood)
 
-6. Kimi K3.2 Flash
+6. နယူးယောက်ပြည်နယ် အုပ်ချုပ်ရေးမှူးက ပွင့်လင်းသော ဝဘ်ဆိုက်ကို ခြိမ်းခြောက်မှုအား ဗီတိုခွင့်သုံး၍ ပယ်ချလိုက်သည်
 
-🔶 Hacker News · ⬆️ 520 points · 💬 106 comments · 👤 tocariimaa
+🔶 Hacker News · ⬆️ 429 points · 💬 105 comments · 👤 hn_acker
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "Kimi K3.2 Flash" ခေါင်းစဉ်ပါ kimi.ai သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာရှိ လူသိများသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "နယူးယောက်ပြည်နယ် အုပ်ချုပ်ရေးမှူးက ပွင့်လင်းသော ဝဘ်ဆိုက်အတွက် ခြိမ်းခြောက်မှုကို ဗီတိုခွင့်သုံး၍ ပယ်ချလိုက်သည်" ဟု ခေါင်းစဉ်တပ်ထားသည့် eff.org သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51000756) · [Source](https://www.kimi.ai/blog/kimi-k3-2-flash)
+[Discuss on HN](https://news.ycombinator.com/item?id=50998293) · [Source](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 
-7. Opus 5.6 သည် ဂဏန်းသီအိုရီနှင့် အက္ခရာသင်္ချာ ပုံသဏ္ဌာန်ဆိုင်ရာ သုတေသနပြုမှုအားလုံးကို တားဆီးထားပါသည်။
+7. Google သည် Gemini ကို ရှေ့တန်းသို့ ပြန်လည်ပို့ဆောင်ပေးခဲ့သည်
 
-🔶 Hacker News · ⬆️ 487 points · 💬 91 comments · 👤 yearoftherabbit
+🔶 Hacker News · ⬆️ 399 points · 💬 183 comments · 👤 xnx
 
-"Opus 5.6 သည် ကိန်းဂဏန်းသီအိုရီနှင့် ဘီဇာပုံသဏ္ဌာန်ဂျီဩမေတြီဆိုင်ရာ သုတေသနပြုမှုအားလုံးကို တားဆီးထားသည်" ဟူသော ခေါင်းစဉ်ပါ twitter.com သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
+"Google သည် Gemini ကို Frontier သို့ ပြန်လည်ပို့ဆောင်ခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ blog.google သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ သတင်းသည် အိမ်စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50999499) · [Source](https://twitter.com/littmath/status/2135122318204526837)
+[Discuss on HN](https://news.ycombinator.com/item?id=51012173) · [Source](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
 
-8. Servo တွင် လုပ်ဆောင်ခြင်းနှင့် လူတိုင်းအတွက် ဝဘ်ပလက်ဖောင်းကို တိုးတက်ကောင်းမွန်စေခြင်း
+8. Apple တွင် ဝဘ်အကြောင်းအရာများတွင် Liquid Glass အကျိုးသက်ရောက်မှုများ ထည့်သွင်းရန် ပုဂ္ဂလိက CSS ဂုဏ်သတ္တိတစ်ခု ရှိပါသည်။
 
-🦞 Lobsters · ⬆️ 84 points · 💬 12 comments · 👤 Signez
+🦞 Lobsters · ⬆️ 83 points · 💬 23 comments · 👤 calvin
 
-"Servo တွင် အလုပ်လုပ်ခြင်းနှင့် လူတိုင်းအတွက် ဝဘ်ပလက်ဖောင်းကို တိုးတက်ကောင်းမွန်စေခြင်း" ခေါင်းစဉ်ဖြင့် blogs.igalia.com သို့ လင့်ခ်တစ်ခု။
+alastair.is သို့ လင့်ခ်တစ်ခုကို "Apple တွင် ဝဘ်အကြောင်းအရာများတွင် Liquid Glass အကျိုးသက်ရောက်မှုများ ထည့်သွင်းရန် ပုဂ္ဂလိက CSS ဂုဏ်သတ္တိတစ်ခု ရှိသည်" ဟု ခေါင်းစဉ်တပ်ထားသည်။
 
-[Discuss on Lobsters](https://lobste.rs/s/widi4g) · [Source](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+[Discuss on Lobsters](https://lobste.rs/s/xl2iuk) · [Source](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
 
-9. ကျွန်ုပ်တို့တွင် အိမ်တွင် protobuf ရှိသည်
+9. hyper ကို လုံခြုံစေရန်အတွက် တိုးလာသော ကုန်ကျစရိတ်
 
-🦞 Lobsters · ⬆️ 62 points · 💬 13 comments · 👤 linkdd
+🦞 Lobsters · ⬆️ 74 points · 💬 16 comments · 👤 dureuill
 
-"ကျွန်ုပ်တို့တွင် အိမ်တွင် protobuf ရှိသည်" ဟု ခေါင်းစဉ်တပ်ထားသော linkdd.github.io သို့ လင့်ခ်တစ်ခု။
+"The Rising Cost of Securing hyper" ခေါင်းစဉ်ပါ seanmonstar.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/ahbqfs) · [Source](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
+[Discuss on Lobsters](https://lobste.rs/s/pejtxv) · [Source](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 
-10. Guix ကို Top-500 စူပါကွန်ပျူတာ Adastra တွင် တပ်ဆင်ထားသည်
+10. Flash ၏ အဆုံးသတ်ခြင်း
 
-🦞 Lobsters · ⬆️ 49 points · 💬 6 comments · 👤 FedericoSchonborn
+🦞 Lobsters · ⬆️ 54 points · 💬 31 comments · 👤 FedericoSchonborn
 
-"Guix ကို Top-500 စူပါကွန်ပျူတာ Adastra တွင် တပ်ဆင်ထားသည်" ဟူသော ခေါင်းစဉ်ပါ hpc.guix.info သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခု။
+"ဖလက်ရှ်၏ သေဆုံးခြင်း" ခေါင်းစဉ်ပါ selfawaresoup.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/vz2uyr) · [Source](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
+[Discuss on Lobsters](https://lobste.rs/s/e5wpnr) · [Source](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 
-*daily-tech-digest · MileFisher · 2026-12-22T08:33:57.134Z*
+*daily-tech-digest · MileFisher · 2026-12-23T08:26:08.563Z*
