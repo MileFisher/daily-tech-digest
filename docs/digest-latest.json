@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
-      "id": "item?id=51008586",
+      "id": "item?id=51025885",
       "title": {
-        "en": "Mistral Discovery: Frontier AI in the hands of scientists",
-        "my": "Mistral Discovery- သိပ္ပံပညာရှင်များ၏ လက်ထဲရှိ နယ်စပ် AI"
+        "en": "Shellvetica",
+        "my": "Shellvetica"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1472,
-      "comments": 304,
-      "author": "notfried",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51008586"
-    },
-    {
-      "id": "item?id=51012156",
-      "title": {
-        "en": "Starship Caught",
-        "my": "အာကာသယာဉ်ကို ဖမ်းမိပါပြီ"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 1419,
-      "comments": 750,
-      "author": "iamronaldo",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "discussUrl": "https://news.ycombinator.com/item?id=51012156"
-    },
-    {
-      "id": "item?id=51017091",
-      "title": {
-        "en": "Clint Eastwood has died",
-        "my": "Clint Eastwood ကွယ်လွန်သွားပြီ"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 623,
+      "score": 1088,
       "comments": 148,
-      "author": "iamronaldo",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "discussUrl": "https://news.ycombinator.com/item?id=51017091"
+      "author": "samwho",
+      "url": "https://eieio.games/shellvetica/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51025885"
     },
     {
-      "id": "item?id=51012951",
+      "id": "item?id=50999769",
       "title": {
-        "en": "Verified ZDR",
-        "my": "အတည်ပြုထားသော ZDR"
+        "en": "We are entering the software singularity",
+        "my": "ကျွန်ုပ်တို့သည် ဆော့ဖ်ဝဲလ်ဆိုင်ရာ ထူးခြားမှုတစ်ခုထဲသို့ ဝင်ရောက်နေပြီဖြစ်သည်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 464,
-      "comments": 210,
-      "author": "Seattle3503",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51012951"
+      "score": 665,
+      "comments": 947,
+      "author": "carnevalem",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50999769"
     },
     {
-      "id": "item?id=51013015",
+      "id": "item?id=51030873",
       "title": {
-        "en": "The Blood programming language",
-        "my": "Blood ပရိုဂရမ်ရေးသားခြင်းဘာသာစကား"
+        "en": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "my": "Opus 5.6 သည် Opus 5.5 ကို ကျော်လွန်၍ အသင့်တော်ဆုံး မော်ဒယ်ဖြစ်လာသည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 464,
-      "comments": 233,
-      "author": "closetheloopdev",
-      "url": "https://github.com/anomalyco/blood",
-      "discussUrl": "https://news.ycombinator.com/item?id=51013015"
+      "score": 433,
+      "comments": 223,
+      "author": "seizethecheese",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51030873"
     },
     {
-      "id": "item?id=50998293",
+      "id": "item?id=51026332",
       "title": {
-        "en": "New York governor vetoes threat to the open web",
-        "my": "နယူးယောက်ပြည်နယ် အုပ်ချုပ်ရေးမှူးက ပွင့်လင်းသော ဝဘ်ဆိုက်ကို ခြိမ်းခြောက်မှုအား ဗီတိုခွင့်သုံး၍ ပယ်ချလိုက်သည်"
+        "en": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "my": "HN ကိုပြပါ- AI ဓာတ်ခွဲခန်းများနှင့် ၎င်းတို့၏ မော်ဒယ်များအပေါ် HN စိတ်ခံစားချက်ကို စောင့်ကြည့်ခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 429,
-      "comments": 105,
-      "author": "hn_acker",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "discussUrl": "https://news.ycombinator.com/item?id=50998293"
+      "score": 426,
+      "comments": 193,
+      "author": "hubraumhugo",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51026332"
     },
     {
-      "id": "item?id=51012173",
+      "id": "item?id=51032133",
       "title": {
-        "en": "Google got Gemini back to the frontier",
-        "my": "Google သည် Gemini ကို ရှေ့တန်းသို့ ပြန်လည်ပို့ဆောင်ပေးခဲ့သည်"
+        "en": "A sonnet for another machine",
+        "my": "အခြားစက်တစ်လုံးအတွက် ဆွန်းနက်ကဗျာတစ်ပုဒ်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 399,
-      "comments": 183,
-      "author": "xnx",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51012173"
+      "score": 354,
+      "comments": 358,
+      "author": "frabjoused",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51032133"
     },
     {
-      "id": "xl2iuk",
+      "id": "item?id=51025260",
       "title": {
-        "en": "Apple has a private CSS property to add Liquid Glass effects to web content",
-        "my": "Apple တွင် ဝဘ်အကြောင်းအရာများတွင် Liquid Glass အကျိုးသက်ရောက်မှုများ ထည့်သွင်းရန် ပုဂ္ဂလိက CSS ဂုဏ်သတ္တိတစ်ခု ရှိပါသည်။"
+        "en": "Beating optimized CUDA with ordinary Rust",
+        "my": "ပုံမှန် Rust ဖြင့် ပိုမိုကောင်းမွန်အောင်ပြုလုပ်ထားသော CUDA ကို ကျော်လွှားခြင်း"
       },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 83,
-      "comments": 23,
-      "author": "calvin",
-      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "discussUrl": "https://lobste.rs/s/xl2iuk"
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 350,
+      "comments": 130,
+      "author": "solaarphunk",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51025260"
+    },
+    {
+      "id": "item?id=51030851",
+      "title": {
+        "en": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "my": "Neon နှင့် Opus ကို နှိုင်းယှဉ်ခြင်း- စံနှုန်းများက မပြောပြနိုင်သည့် အချက်များကို ကျွန်ုပ်တို့ တိုင်းတာခဲ့သည်"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 303,
+      "comments": 107,
+      "author": "gmays",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "discussUrl": "https://news.ycombinator.com/item?id=51030851"
     },
     {
       "id": "pejtxv",
       "title": {
         "en": "The Rising Cost of Securing hyper",
-        "my": "hyper ကို လုံခြုံစေရန်အတွက် တိုးလာသော ကုန်ကျစရိတ်"
+        "my": "Hyper ကို လုံခြုံစေရန်အတွက် တိုးလာသော ကုန်ကျစရိတ်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 74,
-      "comments": 16,
+      "score": 116,
+      "comments": 51,
       "author": "dureuill",
       "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
       "discussUrl": "https://lobste.rs/s/pejtxv"
     },
     {
-      "id": "e5wpnr",
+      "id": "s1pwtn",
       "title": {
-        "en": "The Death of Flash",
-        "my": "Flash ၏ အဆုံးသတ်ခြင်း"
+        "en": "The Shellvetica Font Operating System",
+        "my": "Shellvetica ဖောင့် အော်ပရေတင်စနစ်"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 54,
-      "comments": 31,
-      "author": "FedericoSchonborn",
-      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
-      "discussUrl": "https://lobste.rs/s/e5wpnr"
+      "score": 73,
+      "comments": 5,
+      "author": "gavinmorrow",
+      "url": "https://eieio.games/shellvetica/",
+      "discussUrl": "https://lobste.rs/s/s1pwtn"
+    },
+    {
+      "id": "92kjv2",
+      "title": {
+        "en": "What the hell happened to SkyMall's IP addresses?",
+        "my": "SkyMall ရဲ့ IP လိပ်စာတွေ ဘာဖြစ်သွားတာလဲ။"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 62,
+      "comments": 2,
+      "author": "Quin",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "discussUrl": "https://lobste.rs/s/92kjv2"
     }
   ]
 }

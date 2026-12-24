@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-23
+# 🗞️ Daily Tech Digest — 2026-12-24
 
-> Top 10 stories from Hacker News & Lobsters · Generated 15:26 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 15:25 ICT
 
 ---
 
-1. Mistral Discovery: Frontier AI in the hands of scientists
+1. Shellvetica
 
-🔶 Hacker News · ⬆️ 1472 points · 💬 304 comments · 👤 notfried
+🔶 Hacker News · ⬆️ 1088 points · 💬 148 comments · 👤 samwho
 
-A link to mistral.ai titled "Mistral Discovery: Frontier AI in the hands of scientists", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to eieio.games titled "Shellvetica", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51008586) · [Source](https://mistral.ai/news/mistral-discovery/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51025885) · [Source](https://eieio.games/shellvetica/)
 
-2. Starship Caught
+2. We are entering the software singularity
 
-🔶 Hacker News · ⬆️ 1419 points · 💬 750 comments · 👤 iamronaldo
+🔶 Hacker News · ⬆️ 665 points · 💬 947 comments · 👤 carnevalem
 
-A link to space.com titled "Starship Caught", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to borischerny.com titled "We are entering the software singularity", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51012156) · [Source](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+[Discuss on HN](https://news.ycombinator.com/item?id=50999769) · [Source](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
-3. Clint Eastwood has died
+3. Opus 5.6 passes Opus 5.5 as most condescending model
 
-🔶 Hacker News · ⬆️ 623 points · 💬 148 comments · 👤 iamronaldo
+🔶 Hacker News · ⬆️ 433 points · 💬 223 comments · 👤 seizethecheese
 
-A link to nytimes.com titled "Clint Eastwood has died", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to micjm.com titled "Opus 5.6 passes Opus 5.5 as most condescending model", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51017091) · [Source](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=51030873) · [Source](https://micjm.com/blog/opus-5.6-most-condescending/)
 
-4. Verified ZDR
+4. Show HN: Tracking HN sentiment on AI labs and their models
 
-🔶 Hacker News · ⬆️ 464 points · 💬 210 comments · 👤 Seattle3503
+🔶 Hacker News · ⬆️ 426 points · 💬 193 comments · 👤 hubraumhugo
 
-A link to openrouter.ai titled "Verified ZDR", a popular story on the front page, drawing significant discussion.
+A link to adriankrebs.ch titled "Show HN: Tracking HN sentiment on AI labs and their models", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51012951) · [Source](https://openrouter.ai/blog/announcements/verified-zdr/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51026332) · [Source](https://www.adriankrebs.ch/hn-lab-sentiment/)
 
-5. The Blood programming language
+5. A sonnet for another machine
 
-🔶 Hacker News · ⬆️ 464 points · 💬 233 comments · 👤 closetheloopdev
+🔶 Hacker News · ⬆️ 354 points · 💬 358 comments · 👤 frabjoused
 
-A link to github.com titled "The Blood programming language", a popular story on the front page, drawing significant discussion.
+A link to openai.com titled "A sonnet for another machine", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51013015) · [Source](https://github.com/anomalyco/blood)
+[Discuss on HN](https://news.ycombinator.com/item?id=51032133) · [Source](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 
-6. New York governor vetoes threat to the open web
+6. Beating optimized CUDA with ordinary Rust
 
-🔶 Hacker News · ⬆️ 429 points · 💬 105 comments · 👤 hn_acker
+🔶 Hacker News · ⬆️ 350 points · 💬 130 comments · 👤 solaarphunk
 
-A link to eff.org titled "New York governor vetoes threat to the open web", a popular story on the front page, drawing significant discussion.
+A link to vectorware.com titled "Beating optimized CUDA with ordinary Rust", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50998293) · [Source](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
+[Discuss on HN](https://news.ycombinator.com/item?id=51025260) · [Source](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 
-7. Google got Gemini back to the frontier
+7. Neon vs. Opus: we measured what benchmarks can't tell you
 
-🔶 Hacker News · ⬆️ 399 points · 💬 183 comments · 👤 xnx
+🔶 Hacker News · ⬆️ 303 points · 💬 107 comments · 👤 gmays
 
-A link to blog.google titled "Google got Gemini back to the frontier", a popular story on the front page, drawing significant discussion.
+A link to devin.ai titled "Neon vs. Opus: we measured what benchmarks can't tell you", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51012173) · [Source](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51030851) · [Source](https://devin.ai/blog/neon-vs-opus)
 
-8. Apple has a private CSS property to add Liquid Glass effects to web content
+8. The Rising Cost of Securing hyper
 
-🦞 Lobsters · ⬆️ 83 points · 💬 23 comments · 👤 calvin
-
-A link to alastair.is titled "Apple has a private CSS property to add Liquid Glass effects to web content".
-
-[Discuss on Lobsters](https://lobste.rs/s/xl2iuk) · [Source](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
-
-9. The Rising Cost of Securing hyper
-
-🦞 Lobsters · ⬆️ 74 points · 💬 16 comments · 👤 dureuill
+🦞 Lobsters · ⬆️ 116 points · 💬 51 comments · 👤 dureuill
 
 A link to seanmonstar.com titled "The Rising Cost of Securing hyper".
 
 [Discuss on Lobsters](https://lobste.rs/s/pejtxv) · [Source](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 
-10. The Death of Flash
+9. The Shellvetica Font Operating System
 
-🦞 Lobsters · ⬆️ 54 points · 💬 31 comments · 👤 FedericoSchonborn
+🦞 Lobsters · ⬆️ 73 points · 💬 5 comments · 👤 gavinmorrow
 
-A link to selfawaresoup.com titled "The Death of Flash".
+A link to eieio.games titled "The Shellvetica Font Operating System".
 
-[Discuss on Lobsters](https://lobste.rs/s/e5wpnr) · [Source](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
+[Discuss on Lobsters](https://lobste.rs/s/s1pwtn) · [Source](https://eieio.games/shellvetica/)
 
-*daily-tech-digest · MileFisher · 2026-12-23T08:26:08.563Z*
+10. What the hell happened to SkyMall's IP addresses?
+
+🦞 Lobsters · ⬆️ 62 points · 💬 2 comments · 👤 Quin
+
+A link to quin.fyi titled "What the hell happened to SkyMall's IP addresses?".
+
+[Discuss on Lobsters](https://lobste.rs/s/92kjv2) · [Source](https://quin.fyi/posts/skymall.html)
+
+*daily-tech-digest · MileFisher · 2026-12-24T08:25:01.940Z*
