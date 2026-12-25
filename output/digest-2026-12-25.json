@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "item?id=51027595",
+      "title": {
+        "en": "Open-source AI backers are organizing for a Washington fight",
+        "my": "Open-source AI backers are organizing for a Washington fight"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1480,
+      "comments": 516,
+      "author": "jorispeeters",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "discussUrl": "https://news.ycombinator.com/item?id=51027595"
+    },
+    {
+      "id": "item?id=51025885",
+      "title": {
+        "en": "Shellvetica",
+        "my": "Shellvetica"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1379,
+      "comments": 166,
+      "author": "samwho",
+      "url": "https://eieio.games/shellvetica/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "id": "item?id=51036170",
+      "title": {
+        "en": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "my": "Jensen Huang says Nvidia will now be a frontier AI model company"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1191,
+      "comments": 718,
+      "author": "theanonymousone",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "discussUrl": "https://news.ycombinator.com/item?id=51036170"
+    },
+    {
+      "id": "item?id=50991550",
+      "title": {
+        "en": "Getting Started with Open Models",
+        "my": "Getting Started with Open Models"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1007,
+      "comments": 140,
+      "author": "abalashov",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "discussUrl": "https://news.ycombinator.com/item?id=50991550"
+    },
+    {
+      "id": "item?id=51036098",
+      "title": {
+        "en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "my": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 810,
+      "comments": 1075,
+      "author": "jacquesm",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51036098"
+    },
+    {
+      "id": "item?id=51041924",
+      "title": {
+        "en": "Backdoor in upstream anacron since Dec 2025",
+        "my": "Backdoor in upstream anacron since Dec 2025"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 507,
+      "comments": 156,
+      "author": "amlweems",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "discussUrl": "https://news.ycombinator.com/item?id=51041924"
+    },
+    {
+      "id": "item?id=51039008",
+      "title": {
+        "en": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "my": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 489,
+      "comments": 224,
+      "author": "trollied",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51039008"
+    },
+    {
+      "id": "s1pwtn",
+      "title": {
+        "en": "The Shellvetica Font Operating System",
+        "my": "The Shellvetica Font Operating System"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 118,
+      "comments": 8,
+      "author": "gavinmorrow",
+      "url": "https://eieio.games/shellvetica/",
+      "discussUrl": "https://lobste.rs/s/s1pwtn"
+    },
+    {
+      "id": "4fbd1w",
+      "title": {
+        "en": "backdoor in upstream anacron since Dec 2025",
+        "my": "backdoor in upstream anacron since Dec 2025"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 109,
+      "comments": 20,
+      "author": "dzwdz",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "discussUrl": "https://lobste.rs/s/4fbd1w"
+    },
+    {
+      "id": "92kjv2",
+      "title": {
+        "en": "What the hell happened to SkyMall's IP addresses?",
+        "my": "What the hell happened to SkyMall's IP addresses?"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 87,
+      "comments": 6,
+      "author": "Quin",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "discussUrl": "https://lobste.rs/s/92kjv2"
+    }
+  ]
+}
