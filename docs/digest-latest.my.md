@@ -1,12 +1,12 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-25
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-26
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 15:41 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 15:16 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
 1. Open-source AI backers are organizing for a Washington fight
 
-🔶 Hacker News · ⬆️ 1480 points · 💬 516 comments · 👤 jorispeeters
+🔶 Hacker News · ⬆️ 1920 points · 💬 694 comments · 👤 jorispeeters
 
 A link to semafor.com titled "Open-source AI backers are organizing for a Washington fight", one of the highest-scoring stories on the front page, with an active discussion thread.
 
@@ -14,74 +14,74 @@ A link to semafor.com titled "Open-source AI backers are organizing for a Washin
 
 2. Shellvetica
 
-🔶 Hacker News · ⬆️ 1379 points · 💬 166 comments · 👤 samwho
+🔶 Hacker News · ⬆️ 1452 points · 💬 168 comments · 👤 samwho
 
 A link to eieio.games titled "Shellvetica", one of the highest-scoring stories on the front page, drawing significant discussion.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=51025885) · [Source](https://eieio.games/shellvetica/)
 
-3. Jensen Huang says Nvidia will now be a frontier AI model company
+3. Freenet 1.0
 
-🔶 Hacker News · ⬆️ 1191 points · 💬 718 comments · 👤 theanonymousone
+🔶 Hacker News · ⬆️ 1018 points · 💬 337 comments · 👤 theanonymousone
 
-A link to vectorwire.ai titled "Jensen Huang says Nvidia will now be a frontier AI model company", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to freenet.org titled "Freenet 1.0", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51036170) · [Source](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+[Discuss on HN](https://news.ycombinator.com/item?id=51052051) · [Source](https://freenet.org/about/news/freenet-1-0/)
 
-4. Getting Started with Open Models
+4. The Grug Brained Developer (2022)
 
-🔶 Hacker News · ⬆️ 1007 points · 💬 140 comments · 👤 abalashov
+🔶 Hacker News · ⬆️ 640 points · 💬 201 comments · 👤 tosh
 
-A link to gist.github.com titled "Getting Started with Open Models", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to grugbrain.dev titled "The Grug Brained Developer (2022)", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=50991550) · [Source](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+[Discuss on HN](https://news.ycombinator.com/item?id=51049398) · [Source](https://grugbrain.dev/)
 
-5. Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+5. Found a backdoor on my NixOS laptop
 
-🔶 Hacker News · ⬆️ 810 points · 💬 1075 comments · 👤 jacquesm
+🔶 Hacker News · ⬆️ 573 points · 💬 463 comments · 👤 aendruk
 
-A link to reuters.com titled "Dutch court orders Meta to halt sales of smart glasses in the Netherlands", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to discourse.nixos.org titled "Found a backdoor on my NixOS laptop", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51036098) · [Source](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51050196) · [Source](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 
-6. Backdoor in upstream anacron since Dec 2025
+6. Inference Cooperative
 
-🔶 Hacker News · ⬆️ 507 points · 💬 156 comments · 👤 amlweems
+🔶 Hacker News · ⬆️ 358 points · 💬 121 comments · 👤 ntnsndr
 
-A link to openwall.com titled "Backdoor in upstream anacron since Dec 2025", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to docs.inference.coop titled "Inference Cooperative", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51041924) · [Source](https://www.openwall.com/lists/oss-security/2026/12/24/12)
+[Discuss on HN](https://news.ycombinator.com/item?id=51050669) · [Source](https://docs.inference.coop/)
 
-7. An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+7. Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
 
-🔶 Hacker News · ⬆️ 489 points · 💬 224 comments · 👤 trollied
+🔶 Hacker News · ⬆️ 348 points · 💬 225 comments · 👤 enraged_camel
 
-A link to jeffgeerling.com titled "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs", a popular story on the front page, drawing significant discussion.
+A link to twitter.com titled "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51039008) · [Source](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51053188) · [Source](https://twitter.com/_sholtodouglas/status/2136543791209455758)
 
-8. The Shellvetica Font Operating System
+8. backdoor in upstream anacron since Dec 2025
 
-🦞 Lobsters · ⬆️ 118 points · 💬 8 comments · 👤 gavinmorrow
-
-A link to eieio.games titled "The Shellvetica Font Operating System".
-
-[Discuss on Lobsters](https://lobste.rs/s/s1pwtn) · [Source](https://eieio.games/shellvetica/)
-
-9. backdoor in upstream anacron since Dec 2025
-
-🦞 Lobsters · ⬆️ 109 points · 💬 20 comments · 👤 dzwdz
+🦞 Lobsters · ⬆️ 170 points · 💬 36 comments · 👤 dzwdz
 
 A link to openwall.com titled "backdoor in upstream anacron since Dec 2025".
 
 [Discuss on Lobsters](https://lobste.rs/s/4fbd1w) · [Source](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 
-10. What the hell happened to SkyMall's IP addresses?
+9. Futhark 1.0 released
 
-🦞 Lobsters · ⬆️ 87 points · 💬 6 comments · 👤 Quin
+🦞 Lobsters · ⬆️ 90 points · 💬 15 comments · 👤 athas
 
-A link to quin.fyi titled "What the hell happened to SkyMall's IP addresses?".
+A link to futhark-lang.org titled "Futhark 1.0 released".
 
-[Discuss on Lobsters](https://lobste.rs/s/92kjv2) · [Source](https://quin.fyi/posts/skymall.html)
+[Discuss on Lobsters](https://lobste.rs/s/s0q0jc) · [Source](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 
-*daily-tech-digest · MileFisher · 2026-12-25T08:41:35.586Z*
+10. Gram 3.8.0 released
+
+🦞 Lobsters · ⬆️ 71 points · 💬 3 comments · 👤 FedericoSchonborn
+
+A link to gram-editor.com titled "Gram 3.8.0 released".
+
+[Discuss on Lobsters](https://lobste.rs/s/pct003) · [Source](https://gram-editor.com/posts/release-3.8.0/)
+
+*daily-tech-digest · MileFisher · 2026-12-26T08:16:56.612Z*

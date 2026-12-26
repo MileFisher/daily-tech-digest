@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
       "id": "item?id=51027595",
@@ -9,8 +9,8 @@
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1480,
-      "comments": 516,
+      "score": 1920,
+      "comments": 694,
       "author": "jorispeeters",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "discussUrl": "https://news.ycombinator.com/item?id=51027595"
@@ -23,95 +23,81 @@
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1379,
-      "comments": 166,
+      "score": 1452,
+      "comments": 168,
       "author": "samwho",
       "url": "https://eieio.games/shellvetica/",
       "discussUrl": "https://news.ycombinator.com/item?id=51025885"
     },
     {
-      "id": "item?id=51036170",
+      "id": "item?id=51052051",
       "title": {
-        "en": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "my": "Jensen Huang says Nvidia will now be a frontier AI model company"
+        "en": "Freenet 1.0",
+        "my": "Freenet 1.0"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1191,
-      "comments": 718,
+      "score": 1018,
+      "comments": 337,
       "author": "theanonymousone",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "discussUrl": "https://news.ycombinator.com/item?id=51036170"
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51052051"
     },
     {
-      "id": "item?id=50991550",
+      "id": "item?id=51049398",
       "title": {
-        "en": "Getting Started with Open Models",
-        "my": "Getting Started with Open Models"
+        "en": "The Grug Brained Developer (2022)",
+        "my": "The Grug Brained Developer (2022)"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1007,
-      "comments": 140,
-      "author": "abalashov",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "discussUrl": "https://news.ycombinator.com/item?id=50991550"
+      "score": 640,
+      "comments": 201,
+      "author": "tosh",
+      "url": "https://grugbrain.dev/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51049398"
     },
     {
-      "id": "item?id=51036098",
+      "id": "item?id=51050196",
       "title": {
-        "en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-        "my": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+        "en": "Found a backdoor on my NixOS laptop",
+        "my": "Found a backdoor on my NixOS laptop"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 810,
-      "comments": 1075,
-      "author": "jacquesm",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51036098"
+      "score": 573,
+      "comments": 463,
+      "author": "aendruk",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "discussUrl": "https://news.ycombinator.com/item?id=51050196"
     },
     {
-      "id": "item?id=51041924",
+      "id": "item?id=51050669",
       "title": {
-        "en": "Backdoor in upstream anacron since Dec 2025",
-        "my": "Backdoor in upstream anacron since Dec 2025"
+        "en": "Inference Cooperative",
+        "my": "Inference Cooperative"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 507,
-      "comments": 156,
-      "author": "amlweems",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "discussUrl": "https://news.ycombinator.com/item?id=51041924"
+      "score": 358,
+      "comments": 121,
+      "author": "ntnsndr",
+      "url": "https://docs.inference.coop/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51050669"
     },
     {
-      "id": "item?id=51039008",
+      "id": "item?id=51053188",
       "title": {
-        "en": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-        "my": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+        "en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "my": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 489,
-      "comments": 224,
-      "author": "trollied",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51039008"
-    },
-    {
-      "id": "s1pwtn",
-      "title": {
-        "en": "The Shellvetica Font Operating System",
-        "my": "The Shellvetica Font Operating System"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 118,
-      "comments": 8,
-      "author": "gavinmorrow",
-      "url": "https://eieio.games/shellvetica/",
-      "discussUrl": "https://lobste.rs/s/s1pwtn"
+      "score": 348,
+      "comments": 225,
+      "author": "enraged_camel",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "discussUrl": "https://news.ycombinator.com/item?id=51053188"
     },
     {
       "id": "4fbd1w",
@@ -121,25 +107,39 @@
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 109,
-      "comments": 20,
+      "score": 170,
+      "comments": 36,
       "author": "dzwdz",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "discussUrl": "https://lobste.rs/s/4fbd1w"
     },
     {
-      "id": "92kjv2",
+      "id": "s0q0jc",
       "title": {
-        "en": "What the hell happened to SkyMall's IP addresses?",
-        "my": "What the hell happened to SkyMall's IP addresses?"
+        "en": "Futhark 1.0 released",
+        "my": "Futhark 1.0 released"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 87,
-      "comments": 6,
-      "author": "Quin",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "discussUrl": "https://lobste.rs/s/92kjv2"
+      "score": 90,
+      "comments": 15,
+      "author": "athas",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "discussUrl": "https://lobste.rs/s/s0q0jc"
+    },
+    {
+      "id": "pct003",
+      "title": {
+        "en": "Gram 3.8.0 released",
+        "my": "Gram 3.8.0 released"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 71,
+      "comments": 3,
+      "author": "FedericoSchonborn",
+      "url": "https://gram-editor.com/posts/release-3.8.0/",
+      "discussUrl": "https://lobste.rs/s/pct003"
     }
   ]
 }
