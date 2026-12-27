@@ -1,103 +1,103 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "id": "item?id=51027595",
+      "id": "item?id=51062875",
       "title": {
-        "en": "Open-source AI backers are organizing for a Washington fight",
-        "my": "Open-source AI backers are organizing for a Washington fight"
+        "en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "my": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1920,
-      "comments": 694,
-      "author": "jorispeeters",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "discussUrl": "https://news.ycombinator.com/item?id=51027595"
+      "score": 987,
+      "comments": 393,
+      "author": "ksec",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "discussUrl": "https://news.ycombinator.com/item?id=51062875"
     },
     {
-      "id": "item?id=51025885",
+      "id": "item?id=51061657",
       "title": {
-        "en": "Shellvetica",
-        "my": "Shellvetica"
+        "en": "The bitter lesson of biology: Compute doesn’t always win",
+        "my": "The bitter lesson of biology: Compute doesn’t always win"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1452,
-      "comments": 168,
-      "author": "samwho",
-      "url": "https://eieio.games/shellvetica/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51025885"
+      "score": 369,
+      "comments": 387,
+      "author": "JohnHammersley",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "discussUrl": "https://news.ycombinator.com/item?id=51061657"
     },
     {
-      "id": "item?id=51052051",
+      "id": "item?id=51055663",
       "title": {
-        "en": "Freenet 1.0",
-        "my": "Freenet 1.0"
+        "en": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "my": "Pill designed to remove radioactive metals well tolerated in first human trial"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1018,
-      "comments": 337,
+      "score": 313,
+      "comments": 75,
+      "author": "geox",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "discussUrl": "https://news.ycombinator.com/item?id=51055663"
+    },
+    {
+      "id": "item?id=51053815",
+      "title": {
+        "en": "Roughly Here: Finds where you are from network delay alone",
+        "my": "Roughly Here: Finds where you are from network delay alone"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 286,
+      "comments": 124,
       "author": "theanonymousone",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51052051"
+      "url": "https://roughlyhere.com/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51053815"
     },
     {
-      "id": "item?id=51049398",
+      "id": "item?id=51065904",
       "title": {
-        "en": "The Grug Brained Developer (2022)",
-        "my": "The Grug Brained Developer (2022)"
+        "en": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "my": "Filling arbitrary shapes with non-overlapping procedural floral patterns"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 640,
-      "comments": 201,
-      "author": "tosh",
-      "url": "https://grugbrain.dev/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51049398"
+      "score": 238,
+      "comments": 13,
+      "author": "ndr",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51065904"
     },
     {
-      "id": "item?id=51050196",
+      "id": "item?id=51057952",
       "title": {
-        "en": "Found a backdoor on my NixOS laptop",
-        "my": "Found a backdoor on my NixOS laptop"
+        "en": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+        "my": "Pebble mosaic found at the school where Aristotle taught Alexander the Great"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 573,
-      "comments": 463,
-      "author": "aendruk",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "discussUrl": "https://news.ycombinator.com/item?id=51050196"
+      "score": 220,
+      "comments": 59,
+      "author": "geox",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51057952"
     },
     {
-      "id": "item?id=51050669",
+      "id": "item?id=51063954",
       "title": {
-        "en": "Inference Cooperative",
-        "my": "Inference Cooperative"
+        "en": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "my": "Proxmox VE flaw lets container console users run commands as root on the host"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 358,
-      "comments": 121,
-      "author": "ntnsndr",
-      "url": "https://docs.inference.coop/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51050669"
-    },
-    {
-      "id": "item?id=51053188",
-      "title": {
-        "en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-        "my": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 348,
-      "comments": 225,
-      "author": "enraged_camel",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "discussUrl": "https://news.ycombinator.com/item?id=51053188"
+      "score": 187,
+      "comments": 83,
+      "author": "acossta",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "discussUrl": "https://news.ycombinator.com/item?id=51063954"
     },
     {
       "id": "4fbd1w",
@@ -107,39 +107,39 @@
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 170,
-      "comments": 36,
+      "score": 181,
+      "comments": 43,
       "author": "dzwdz",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "discussUrl": "https://lobste.rs/s/4fbd1w"
     },
     {
-      "id": "s0q0jc",
+      "id": "tb7z1m",
       "title": {
-        "en": "Futhark 1.0 released",
-        "my": "Futhark 1.0 released"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 90,
-      "comments": 15,
-      "author": "athas",
-      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
-      "discussUrl": "https://lobste.rs/s/s0q0jc"
-    },
-    {
-      "id": "pct003",
-      "title": {
-        "en": "Gram 3.8.0 released",
-        "my": "Gram 3.8.0 released"
+        "en": "I Got an E-Ink Keychain Thing",
+        "my": "I Got an E-Ink Keychain Thing"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
       "score": 71,
-      "comments": 3,
-      "author": "FedericoSchonborn",
-      "url": "https://gram-editor.com/posts/release-3.8.0/",
-      "discussUrl": "https://lobste.rs/s/pct003"
+      "comments": 8,
+      "author": "abhigyantrips",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+      "discussUrl": "https://lobste.rs/s/tb7z1m"
+    },
+    {
+      "id": "siyepb",
+      "title": {
+        "en": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+        "my": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 61,
+      "comments": 4,
+      "author": "lorddimwit",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "discussUrl": "https://lobste.rs/s/siyepb"
     }
   ]
 }
