@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-27
+# 🗞️ Daily Tech Digest — 2026-12-28
 
-> Top 10 stories from Hacker News & Lobsters · Generated 15:22 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 16:27 ICT
 
 ---
 
-1. Frontier AI arrives in laptop-sized open models approximately 11 months later
+1. Pulling up the ladder, locking down the future
 
-🔶 Hacker News · ⬆️ 987 points · 💬 393 comments · 👤 ksec
+🔶 Hacker News · ⬆️ 1447 points · 💬 619 comments · 👤 joshstrange
 
-A link to epoch.ai titled "Frontier AI arrives in laptop-sized open models approximately 11 months later", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to joshstrange.com titled "Pulling up the ladder, locking down the future", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51062875) · [Source](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+[Discuss on HN](https://news.ycombinator.com/item?id=51074546) · [Source](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 
-2. The bitter lesson of biology: Compute doesn’t always win
+2. Anthropic engineer confirms putting a trojan in Claude Desktop
 
-🔶 Hacker News · ⬆️ 369 points · 💬 387 comments · 👤 JohnHammersley
+🔶 Hacker News · ⬆️ 1341 points · 💬 380 comments · 👤 stefan_
 
-A link to aaronfeller.substack.com titled "The bitter lesson of biology: Compute doesn’t always win", a popular story on the front page, with an active discussion thread.
+A link to twitter.com titled "Anthropic engineer confirms putting a trojan in Claude Desktop", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51061657) · [Source](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)
+[Discuss on HN](https://news.ycombinator.com/item?id=51080837) · [Source](https://twitter.com/addyosmani/status/2137276318526148657)
 
-3. Pill designed to remove radioactive metals well tolerated in first human trial
+3. New Collision Attacks on SHA-512
 
-🔶 Hacker News · ⬆️ 313 points · 💬 75 comments · 👤 geox
+🔶 Hacker News · ⬆️ 608 points · 💬 182 comments · 👤 quantumauditlab
 
-A link to michiganmedicine.org titled "Pill designed to remove radioactive metals well tolerated in first human trial", a popular story on the front page.
+A link to eprint.iacr.org titled "New Collision Attacks on SHA-512", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51055663) · [Source](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
+[Discuss on HN](https://news.ycombinator.com/item?id=51072633) · [Source](https://eprint.iacr.org/2026/3595)
 
-4. Roughly Here: Finds where you are from network delay alone
+4. JSON Huang: an algorithm for parsing JSON on GPUs
 
-🔶 Hacker News · ⬆️ 286 points · 💬 124 comments · 👤 theanonymousone
+🔶 Hacker News · ⬆️ 568 points · 💬 103 comments · 👤 matthewmatthew
 
-A link to roughlyhere.com titled "Roughly Here: Finds where you are from network delay alone", a popular story on the front page, drawing significant discussion.
+A link to chunkofcoal.com titled "JSON Huang: an algorithm for parsing JSON on GPUs", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51053815) · [Source](https://roughlyhere.com/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51075712) · [Source](http://chunkofcoal.com/posts/gpu-json/)
 
-5. Filling arbitrary shapes with non-overlapping procedural floral patterns
+5. Asahi Linux Progress Linux 7.4
 
-🔶 Hacker News · ⬆️ 238 points · 💬 13 comments · 👤 ndr
+🔶 Hacker News · ⬆️ 510 points · 💬 204 comments · 👤 hjun1052
 
-A link to media.mit.edu titled "Filling arbitrary shapes with non-overlapping procedural floral patterns", a popular story on the front page.
+A link to asahilinux.org titled "Asahi Linux Progress Linux 7.4", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51065904) · [Source](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51072336) · [Source](https://asahilinux.org/2026/12/progress-report-7-4/)
 
-6. Pebble mosaic found at the school where Aristotle taught Alexander the Great
+6. M4 Max on Linux: up to 2.8× the battery life
 
-🔶 Hacker News · ⬆️ 220 points · 💬 59 comments · 👤 geox
+🔶 Hacker News · ⬆️ 490 points · 💬 256 comments · 👤 cwaffles
 
-A link to archaeologymag.com titled "Pebble mosaic found at the school where Aristotle taught Alexander the Great", a popular story on the front page.
+A link to axxzywastaken.github.io titled "M4 Max on Linux: up to 2.8× the battery life", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51057952) · [Source](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51080048) · [Source](https://axxzywastaken.github.io/aurora-feed/)
 
-7. Proxmox VE flaw lets container console users run commands as root on the host
+7. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
 
-🔶 Hacker News · ⬆️ 187 points · 💬 83 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 405 points · 💬 314 comments · 👤 acossta
 
-A link to stepsecurity.io titled "Proxmox VE flaw lets container console users run commands as root on the host".
+A link to epoch.ai titled "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023", a popular story on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51063954) · [Source](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
+[Discuss on HN](https://news.ycombinator.com/item?id=51073598) · [Source](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 
-8. backdoor in upstream anacron since Dec 2025
+8. Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns
 
-🦞 Lobsters · ⬆️ 181 points · 💬 43 comments · 👤 dzwdz
-
-A link to openwall.com titled "backdoor in upstream anacron since Dec 2025".
-
-[Discuss on Lobsters](https://lobste.rs/s/4fbd1w) · [Source](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-
-9. I Got an E-Ink Keychain Thing
-
-🦞 Lobsters · ⬆️ 71 points · 💬 8 comments · 👤 abhigyantrips
-
-A link to abhi.now titled "I Got an E-Ink Keychain Thing".
-
-[Discuss on Lobsters](https://lobste.rs/s/tb7z1m) · [Source](https://abhi.now/blog/an-eink-keychain-thing/)
-
-10. Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns
-
-🦞 Lobsters · ⬆️ 61 points · 💬 4 comments · 👤 lorddimwit
+🦞 Lobsters · ⬆️ 134 points · 💬 7 comments · 👤 lorddimwit
 
 A link to media.mit.edu titled "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns".
 
 [Discuss on Lobsters](https://lobste.rs/s/siyepb) · [Source](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 
-*daily-tech-digest · MileFisher · 2026-12-27T08:22:58.366Z*
+9. Asahi Linux Progress Report: Linux 7.4
+
+🦞 Lobsters · ⬆️ 86 points · 💬 1 comments · 👤 hugoarnal
+
+A link to asahilinux.org titled "Asahi Linux Progress Report: Linux 7.4".
+
+[Discuss on Lobsters](https://lobste.rs/s/ms8hdi) · [Source](https://asahilinux.org/2026/12/progress-report-7-4/)
+
+10. Publishing Git repos with a static site generator
+
+🦞 Lobsters · ⬆️ 79 points · 💬 17 comments · 👤 hugoarnal
+
+A link to alexwlchan.net titled "Publishing Git repos with a static site generator".
+
+[Discuss on Lobsters](https://lobste.rs/s/12fja2) · [Source](https://alexwlchan.net/2026/static-git/)
+
+*daily-tech-digest · MileFisher · 2026-12-28T09:27:28.634Z*

@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "id": "item?id=51062875",
+      "id": "item?id=51074546",
       "title": {
-        "en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "my": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+        "en": "Pulling up the ladder, locking down the future",
+        "my": "လှေကားကို ဆွဲတင်ခြင်း၊ အနာဂတ်ကို ပိတ်ဆို့ခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 987,
-      "comments": 393,
-      "author": "ksec",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "discussUrl": "https://news.ycombinator.com/item?id=51062875"
+      "score": 1447,
+      "comments": 619,
+      "author": "joshstrange",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51074546"
     },
     {
-      "id": "item?id=51061657",
+      "id": "item?id=51080837",
       "title": {
-        "en": "The bitter lesson of biology: Compute doesn’t always win",
-        "my": "The bitter lesson of biology: Compute doesn’t always win"
+        "en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "my": "Anthropic အင်ဂျင်နီယာက Claude Desktop တွင် ထရော်ဂျန်တစ်ခု ထည့်သွင်းထားကြောင်း အတည်ပြုလိုက်သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 369,
-      "comments": 387,
-      "author": "JohnHammersley",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "discussUrl": "https://news.ycombinator.com/item?id=51061657"
+      "score": 1341,
+      "comments": 380,
+      "author": "stefan_",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "discussUrl": "https://news.ycombinator.com/item?id=51080837"
     },
     {
-      "id": "item?id=51055663",
+      "id": "item?id=51072633",
       "title": {
-        "en": "Pill designed to remove radioactive metals well tolerated in first human trial",
-        "my": "Pill designed to remove radioactive metals well tolerated in first human trial"
+        "en": "New Collision Attacks on SHA-512",
+        "my": "SHA-512 တွင် တိုက်ခိုက်မှုအသစ်များ တိုက်မိခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 313,
-      "comments": 75,
-      "author": "geox",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "discussUrl": "https://news.ycombinator.com/item?id=51055663"
+      "score": 608,
+      "comments": 182,
+      "author": "quantumauditlab",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "discussUrl": "https://news.ycombinator.com/item?id=51072633"
     },
     {
-      "id": "item?id=51053815",
+      "id": "item?id=51075712",
       "title": {
-        "en": "Roughly Here: Finds where you are from network delay alone",
-        "my": "Roughly Here: Finds where you are from network delay alone"
+        "en": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "my": "JSON Huang- GPU များပေါ်တွင် JSON ကိုခွဲခြမ်းစိတ်ဖြာရန် အယ်လ်ဂိုရီသမ်တစ်ခု"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 286,
-      "comments": 124,
-      "author": "theanonymousone",
-      "url": "https://roughlyhere.com/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51053815"
+      "score": 568,
+      "comments": 103,
+      "author": "matthewmatthew",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51075712"
     },
     {
-      "id": "item?id=51065904",
+      "id": "item?id=51072336",
       "title": {
-        "en": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-        "my": "Filling arbitrary shapes with non-overlapping procedural floral patterns"
+        "en": "Asahi Linux Progress Linux 7.4",
+        "my": "Asahi Linux တိုးတက်မှု Linux 7.4"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 238,
-      "comments": 13,
-      "author": "ndr",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51065904"
+      "score": 510,
+      "comments": 204,
+      "author": "hjun1052",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51072336"
     },
     {
-      "id": "item?id=51057952",
+      "id": "item?id=51080048",
       "title": {
-        "en": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-        "my": "Pebble mosaic found at the school where Aristotle taught Alexander the Great"
+        "en": "M4 Max on Linux: up to 2.8× the battery life",
+        "my": "Linux ရှိ M4 Max - ဘက်ထရီသက်တမ်း 2.8 ဆအထိ တိုးမြှင့်ပေးနိုင်သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 220,
-      "comments": 59,
-      "author": "geox",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51057952"
+      "score": 490,
+      "comments": 256,
+      "author": "cwaffles",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51080048"
     },
     {
-      "id": "item?id=51063954",
+      "id": "item?id=51073598",
       "title": {
-        "en": "Proxmox VE flaw lets container console users run commands as root on the host",
-        "my": "Proxmox VE flaw lets container console users run commands as root on the host"
+        "en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "my": "Nvidia ၏ AI ချစ်ပ်များသည် ကမ္ဘာ့ EUV စွမ်းရည်၏ 6–9% ကို အသုံးပြုပြီး 2023 ခုနှစ်တွင် 1% မှ တိုးလာခြင်းဖြစ်သည်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 187,
-      "comments": 83,
+      "score": 405,
+      "comments": 314,
       "author": "acossta",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "discussUrl": "https://news.ycombinator.com/item?id=51063954"
-    },
-    {
-      "id": "4fbd1w",
-      "title": {
-        "en": "backdoor in upstream anacron since Dec 2025",
-        "my": "backdoor in upstream anacron since Dec 2025"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 181,
-      "comments": 43,
-      "author": "dzwdz",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "discussUrl": "https://lobste.rs/s/4fbd1w"
-    },
-    {
-      "id": "tb7z1m",
-      "title": {
-        "en": "I Got an E-Ink Keychain Thing",
-        "my": "I Got an E-Ink Keychain Thing"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 71,
-      "comments": 8,
-      "author": "abhigyantrips",
-      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
-      "discussUrl": "https://lobste.rs/s/tb7z1m"
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "discussUrl": "https://news.ycombinator.com/item?id=51073598"
     },
     {
       "id": "siyepb",
       "title": {
         "en": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-        "my": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns"
+        "my": "မထပ်နေသော လုပ်ငန်းစဉ်ဆိုင်ရာ ပန်းပုံစံများဖြင့် မည်သည့်ပုံစံမျိုးကိုမဆို ဖြည့်ခြင်း"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 61,
-      "comments": 4,
+      "score": 134,
+      "comments": 7,
       "author": "lorddimwit",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "discussUrl": "https://lobste.rs/s/siyepb"
+    },
+    {
+      "id": "ms8hdi",
+      "title": {
+        "en": "Asahi Linux Progress Report: Linux 7.4",
+        "my": "Asahi Linux တိုးတက်မှုအစီရင်ခံစာ- Linux 7.4"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 86,
+      "comments": 1,
+      "author": "hugoarnal",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "discussUrl": "https://lobste.rs/s/ms8hdi"
+    },
+    {
+      "id": "12fja2",
+      "title": {
+        "en": "Publishing Git repos with a static site generator",
+        "my": "စံဝက်ဘ်ဆိုက်ထုတ်လုပ်စက်ဖြင့် Git ရီပိုဇီတိုရီများကို ထုတ်ဝေခြင်း"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 79,
+      "comments": 17,
+      "author": "hugoarnal",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "discussUrl": "https://lobste.rs/s/12fja2"
     }
   ]
 }
