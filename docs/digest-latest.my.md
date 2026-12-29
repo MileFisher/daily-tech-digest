@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-28
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-29
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:27 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:12 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. လှေကားကို ဆွဲတင်ခြင်း၊ အနာဂတ်ကို ပိတ်ဆို့ခြင်း
+1. Time to DeClaude
 
-🔶 Hacker News · ⬆️ 1447 points · 💬 619 comments · 👤 joshstrange
+🔶 Hacker News · ⬆️ 1674 points · 💬 378 comments · 👤 hdjY28
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းပါဝင်သည့် "လှေကားကို ဆွဲတင်ခြင်း၊ အနာဂတ်ကို ပိတ်ဆို့ခြင်း" ခေါင်းစဉ်ပါ joshstrange.com သို့ လင့်ခ်တစ်ခု။
+A link to de-claude.net titled "Time to DeClaude", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51074546) · [Source](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51093837) · [Source](https://de-claude.net/)
 
-2. Anthropic အင်ဂျင်နီယာက Claude Desktop တွင် ထရော်ဂျန်တစ်ခု ထည့်သွင်းထားကြောင်း အတည်ပြုလိုက်သည်
+2. US launches airstrikes on Cuba
 
-🔶 Hacker News · ⬆️ 1341 points · 💬 380 comments · 👤 stefan_
+🔶 Hacker News · ⬆️ 1054 points · 💬 2184 comments · 👤 flexie
 
-"Anthropic အင်ဂျင်နီယာက Claude Desktop မှာ ထရෝජန်ဗိုင်းရပ်စ်ထည့်ထားကြောင်း အတည်ပြုပါတယ်" ဟု ခေါင်းစဉ်တပ်ထားသည့် twitter.com သို့ လင့်ခ်တစ်ခုသည် အဆိုပါ ဝက်ဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ကြိုးတစ်ခုလည်း ပါဝင်ပါသည်။
+A link to apnews.com titled "US launches airstrikes on Cuba", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51080837) · [Source](https://twitter.com/addyosmani/status/2137276318526148657)
+[Discuss on HN](https://news.ycombinator.com/item?id=51083354) · [Source](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 
-3. SHA-512 တွင် တိုက်ခိုက်မှုအသစ်များ တိုက်မိခြင်း
+3. Check if Claude Desktop's hidden device check ran on your computer
 
-🔶 Hacker News · ⬆️ 608 points · 💬 182 comments · 👤 quantumauditlab
+🔶 Hacker News · ⬆️ 938 points · 💬 325 comments · 👤 prototo3
 
-အရေးပါသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သော "SHA-512 တွင် တိုက်ခိုက်မှုများ ပဋိပက္ခအသစ်များ" ခေါင်းစဉ်ဖြင့် eprint.iacr.org သို့ လင့်ခ်တစ်ခု။
+A link to github.com titled "Check if Claude Desktop's hidden device check ran on your computer", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51072633) · [Source](https://eprint.iacr.org/2026/3595)
+[Discuss on HN](https://news.ycombinator.com/item?id=51093851) · [Source](https://github.com/LayoutXML/Umber-Finch-check)
 
-4. JSON Huang- GPU များပေါ်တွင် JSON ကိုခွဲခြမ်းစိတ်ဖြာရန် အယ်လ်ဂိုရီသမ်တစ်ခု
+4. Claymation with Three.js
 
-🔶 Hacker News · ⬆️ 568 points · 💬 103 comments · 👤 matthewmatthew
+🔶 Hacker News · ⬆️ 825 points · 💬 139 comments · 👤 _doctor_love
 
-အဆိုပါ "JSON Huang- GPU များပေါ်တွင် JSON ကို ခွဲခြမ်းစိတ်ဖြာရန် အယ်လဂိုရီသမ်တစ်ခု" ဟူသော ခေါင်းစဉ်ဖြင့် chunkofcoal.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ပင်မစာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရရှိသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+A link to github.com titled "Claymation with Three.js", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51075712) · [Source](http://chunkofcoal.com/posts/gpu-json/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51090336) · [Source](https://github.com/fournarin/claymation)
 
-5. Asahi Linux တိုးတက်မှု Linux 7.4
+5. Linux man-pages are no longer maintained due to lack of funding
 
-🔶 Hacker News · ⬆️ 510 points · 💬 204 comments · 👤 hjun1052
+🔶 Hacker News · ⬆️ 798 points · 💬 368 comments · 👤 LawnGnome
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "Asahi Linux Progress Linux 7.4" ဟူသော ခေါင်းစဉ်ပါ asahilinux.org သို့ လင့်ခ်တစ်ခု။
+A link to lwn.net titled "Linux man-pages are no longer maintained due to lack of funding", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51072336) · [Source](https://asahilinux.org/2026/12/progress-report-7-4/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51093501) · [Source](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
 
-6. Linux ရှိ M4 Max - ဘက်ထရီသက်တမ်း 2.8 ဆအထိ တိုးမြှင့်ပေးနိုင်သည်
+6. The Mind of a DeepSeek Engineer
 
-🔶 Hacker News · ⬆️ 490 points · 💬 256 comments · 👤 cwaffles
+🔶 Hacker News · ⬆️ 577 points · 💬 276 comments · 👤 airhangerf15
 
-"M4 Max on Linux: up to 2.8× the battery life" ဟူသော ခေါင်းစဉ်ပါ axxzywastaken.github.io သို့ လင့်ခ်တစ်ခု၊ ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+A link to fredgao.com titled "The Mind of a DeepSeek Engineer", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51080048) · [Source](https://axxzywastaken.github.io/aurora-feed/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51093131) · [Source](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
 
-7. Nvidia ၏ AI ချစ်ပ်များသည် ကမ္ဘာ့ EUV စွမ်းရည်၏ 6–9% ကို အသုံးပြုပြီး 2023 ခုနှစ်တွင် 1% မှ တိုးလာခြင်းဖြစ်သည်။
+7. Removing a fraud prevention test from Claude
 
-🔶 Hacker News · ⬆️ 405 points · 💬 314 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 560 points · 💬 377 comments · 👤 matthieu_bl
 
-ရှေ့စာမျက်နှာရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးနေသည့် ဆွေးနွေးချက်ခေါင်းစဉ်တစ်ခုဖြစ်သည့် "Nvidia ၏ AI ချစ်ပ်များသည် ၂၀၂၃ ခုနှစ်တွင် ၁% မှ ကမ္ဘာ့ EUV စွမ်းရည်၏ ၆–၉% အထိ အသုံးပြုနေသည်" ဟု ခေါင်းစဉ်တပ်ထားသည့် epoch.ai သို့ လင့်ခ်တစ်ခု။
+A link to support.claude.com titled "Removing a fraud prevention test from Claude", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51073598) · [Source](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+[Discuss on HN](https://news.ycombinator.com/item?id=51097445) · [Source](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 
-8. မထပ်နေသော လုပ်ငန်းစဉ်ဆိုင်ရာ ပန်းပုံစံများဖြင့် မည်သည့်ပုံစံမျိုးကိုမဆို ဖြည့်ခြင်း
+8. Asahi Linux Progress Report: Linux 7.4
 
-🦞 Lobsters · ⬆️ 134 points · 💬 7 comments · 👤 lorddimwit
+🦞 Lobsters · ⬆️ 94 points · 💬 1 comments · 👤 hugoarnal
 
-"အချင်းချင်း မထပ်နေသော လုပ်ထုံးလုပ်နည်းဆိုင်ရာ ပန်းပုံစံများဖြင့် မည်သို့ပင်ဖြစ်စေ ပုံသဏ္ဌာန်များကို ဖြည့်သွင်းခြင်း" ခေါင်းစဉ်ပါ media.mit.edu သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on Lobsters](https://lobste.rs/s/siyepb) · [Source](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
-
-9. Asahi Linux တိုးတက်မှုအစီရင်ခံစာ- Linux 7.4
-
-🦞 Lobsters · ⬆️ 86 points · 💬 1 comments · 👤 hugoarnal
-
-"Asahi Linux တိုးတက်မှုအစီရင်ခံစာ- Linux 7.4" ဟူသော ခေါင်းစဉ်ဖြင့် asahilinux.org သို့ ချိတ်ဆက်သည့်လင့်ခ်။
+A link to asahilinux.org titled "Asahi Linux Progress Report: Linux 7.4".
 
 [Discuss on Lobsters](https://lobste.rs/s/ms8hdi) · [Source](https://asahilinux.org/2026/12/progress-report-7-4/)
 
-10. စံဝက်ဘ်ဆိုက်ထုတ်လုပ်စက်ဖြင့် Git ရီပိုဇီတိုရီများကို ထုတ်ဝေခြင်း
+9. Insecure RSA Keys in China's Passport-issuing certificates
 
-🦞 Lobsters · ⬆️ 79 points · 💬 17 comments · 👤 hugoarnal
+🦞 Lobsters · ⬆️ 84 points · 💬 19 comments · 👤 hanno
 
-"စံသတ်မှတ်ချက် ဝက်ဘ်ဆိုက်ထုတ်လုပ်သည့်စနစ်ဖြင့် Git ရီပိုစီတိုရီများကို ထုတ်ဝေခြင်း" ခေါင်းစဉ်ပါ alexwlchan.net သို့ လင့်ခ်တစ်ခု။
+A link to blog.hboeck.de titled "Insecure RSA Keys in China's Passport-issuing certificates".
 
-[Discuss on Lobsters](https://lobste.rs/s/12fja2) · [Source](https://alexwlchan.net/2026/static-git/)
+[Discuss on Lobsters](https://lobste.rs/s/tkka8h) · [Source](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 
-*daily-tech-digest · MileFisher · 2026-12-28T09:27:28.634Z*
+10. Linux man-pages are no longer maintained due to lack of funding
+
+🦞 Lobsters · ⬆️ 65 points · 💬 14 comments · 👤 nemoralis
+
+A link to lwn.net titled "Linux man-pages are no longer maintained due to lack of funding".
+
+[Discuss on Lobsters](https://lobste.rs/s/my0gqz) · [Source](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
+
+*daily-tech-digest · MileFisher · 2026-12-29T09:12:46.357Z*

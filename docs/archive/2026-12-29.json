@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "item?id=51093837",
+      "title": {
+        "en": "Time to DeClaude",
+        "my": "Time to DeClaude"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1674,
+      "comments": 378,
+      "author": "hdjY28",
+      "url": "https://de-claude.net/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51093837"
+    },
+    {
+      "id": "item?id=51083354",
+      "title": {
+        "en": "US launches airstrikes on Cuba",
+        "my": "US launches airstrikes on Cuba"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 1054,
+      "comments": 2184,
+      "author": "flexie",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "discussUrl": "https://news.ycombinator.com/item?id=51083354"
+    },
+    {
+      "id": "item?id=51093851",
+      "title": {
+        "en": "Check if Claude Desktop's hidden device check ran on your computer",
+        "my": "Check if Claude Desktop's hidden device check ran on your computer"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 938,
+      "comments": 325,
+      "author": "prototo3",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "discussUrl": "https://news.ycombinator.com/item?id=51093851"
+    },
+    {
+      "id": "item?id=51090336",
+      "title": {
+        "en": "Claymation with Three.js",
+        "my": "Claymation with Three.js"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 825,
+      "comments": 139,
+      "author": "_doctor_love",
+      "url": "https://github.com/fournarin/claymation",
+      "discussUrl": "https://news.ycombinator.com/item?id=51090336"
+    },
+    {
+      "id": "item?id=51093501",
+      "title": {
+        "en": "Linux man-pages are no longer maintained due to lack of funding",
+        "my": "Linux man-pages are no longer maintained due to lack of funding"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 798,
+      "comments": 368,
+      "author": "LawnGnome",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51093501"
+    },
+    {
+      "id": "item?id=51093131",
+      "title": {
+        "en": "The Mind of a DeepSeek Engineer",
+        "my": "The Mind of a DeepSeek Engineer"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 577,
+      "comments": 276,
+      "author": "airhangerf15",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "discussUrl": "https://news.ycombinator.com/item?id=51093131"
+    },
+    {
+      "id": "item?id=51097445",
+      "title": {
+        "en": "Removing a fraud prevention test from Claude",
+        "my": "Removing a fraud prevention test from Claude"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 560,
+      "comments": 377,
+      "author": "matthieu_bl",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "discussUrl": "https://news.ycombinator.com/item?id=51097445"
+    },
+    {
+      "id": "ms8hdi",
+      "title": {
+        "en": "Asahi Linux Progress Report: Linux 7.4",
+        "my": "Asahi Linux Progress Report: Linux 7.4"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 94,
+      "comments": 1,
+      "author": "hugoarnal",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "discussUrl": "https://lobste.rs/s/ms8hdi"
+    },
+    {
+      "id": "tkka8h",
+      "title": {
+        "en": "Insecure RSA Keys in China's Passport-issuing certificates",
+        "my": "Insecure RSA Keys in China's Passport-issuing certificates"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 84,
+      "comments": 19,
+      "author": "hanno",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "discussUrl": "https://lobste.rs/s/tkka8h"
+    },
+    {
+      "id": "my0gqz",
+      "title": {
+        "en": "Linux man-pages are no longer maintained due to lack of funding",
+        "my": "Linux man-pages are no longer maintained due to lack of funding"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 65,
+      "comments": 14,
+      "author": "nemoralis",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+      "discussUrl": "https://lobste.rs/s/my0gqz"
+    }
+  ]
+}
