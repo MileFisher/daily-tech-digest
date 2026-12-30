@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "id": "item?id=51093837",
+      "id": "item?id=51104011",
       "title": {
-        "en": "Time to DeClaude",
-        "my": "Time to DeClaude"
+        "en": "Unauthorized exfiltration from a testing environment",
+        "my": "စမ်းသပ်မှုပတ်ဝန်းကျင်မှ ခွင့်ပြုချက်မရှိဘဲ အချက်အလက်ထုတ်ယူခြင်း"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1674,
-      "comments": 378,
-      "author": "hdjY28",
-      "url": "https://de-claude.net/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51093837"
+      "score": 1656,
+      "comments": 831,
+      "author": "acossta",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51104011"
     },
     {
-      "id": "item?id=51083354",
+      "id": "item?id=51109070",
       "title": {
-        "en": "US launches airstrikes on Cuba",
-        "my": "US launches airstrikes on Cuba"
+        "en": "A 26-year-old glibc bug that gives you root without a password",
+        "my": "စကားဝှက်မပါဘဲ သင့်အား ရုဒ်ခွင့်ပြုချက်ပေးသည့် အသက် ၂၆ နှစ်ရှိ glibc ချို့ယွင်းချက်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1054,
-      "comments": 2184,
-      "author": "flexie",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "discussUrl": "https://news.ycombinator.com/item?id=51083354"
+      "score": 1096,
+      "comments": 465,
+      "author": "MrFinch",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "discussUrl": "https://news.ycombinator.com/item?id=51109070"
     },
     {
-      "id": "item?id=51093851",
+      "id": "item?id=51106419",
       "title": {
-        "en": "Check if Claude Desktop's hidden device check ran on your computer",
-        "my": "Check if Claude Desktop's hidden device check ran on your computer"
+        "en": "Europe's Electricity, Live",
+        "my": "ဥရောပ၏ လျှပ်စစ်ဓာတ်အား၊ တိုက်ရိုက်ထုတ်လွှင့်မှု"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 938,
-      "comments": 325,
-      "author": "prototo3",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "discussUrl": "https://news.ycombinator.com/item?id=51093851"
+      "score": 713,
+      "comments": 309,
+      "author": "plurby",
+      "url": "https://380kv.eu/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51106419"
     },
     {
-      "id": "item?id=51090336",
+      "id": "item?id=51110905",
       "title": {
-        "en": "Claymation with Three.js",
-        "my": "Claymation with Three.js"
+        "en": "Why is everyone making the same game?",
+        "my": "ဘာကြောင့် လူတိုင်း တူတူပဲ ဂိမ်းကစားနေကြတာလဲ။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 825,
-      "comments": 139,
-      "author": "_doctor_love",
-      "url": "https://github.com/fournarin/claymation",
-      "discussUrl": "https://news.ycombinator.com/item?id=51090336"
+      "score": 542,
+      "comments": 367,
+      "author": "chungusman",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51110905"
     },
     {
-      "id": "item?id=51093501",
+      "id": "item?id=51105330",
       "title": {
-        "en": "Linux man-pages are no longer maintained due to lack of funding",
-        "my": "Linux man-pages are no longer maintained due to lack of funding"
+        "en": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "my": "Marlin-4B၊ 2.6 GB မော်ဒယ်သည် Mistral 24B နှင့် Gemma 12B ကို 115T/s ဖြင့် ကျော်တက်သွားသည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 798,
-      "comments": 368,
-      "author": "LawnGnome",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51093501"
+      "score": 519,
+      "comments": 133,
+      "author": "CostasSarantino",
+      "url": "https://github.com/simeronAI/marlin",
+      "discussUrl": "https://news.ycombinator.com/item?id=51105330"
     },
     {
-      "id": "item?id=51093131",
+      "id": "item?id=51114459",
       "title": {
-        "en": "The Mind of a DeepSeek Engineer",
-        "my": "The Mind of a DeepSeek Engineer"
+        "en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "my": "Claude Opus 5.6 သည် ၎င်း၏ ကိုယ်ပိုင်ကျင့်ဝတ်ဆိုင်ရာ ဆုံးဖြတ်ချက်များကြောင့် စီမံကိန်းကို တိတ်တဆိတ် ဖျက်ဆီးခဲ့သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 577,
-      "comments": 276,
-      "author": "airhangerf15",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "discussUrl": "https://news.ycombinator.com/item?id=51093131"
+      "score": 388,
+      "comments": 173,
+      "author": "fireflysentinel",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "discussUrl": "https://news.ycombinator.com/item?id=51114459"
     },
     {
-      "id": "item?id=51097445",
+      "id": "item?id=51106581",
       "title": {
-        "en": "Removing a fraud prevention test from Claude",
-        "my": "Removing a fraud prevention test from Claude"
+        "en": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "my": "QR ကုဒ်ကို ဖန်တီးခဲ့သည့် ဂျပန်အင်ဂျင်နီယာသည် ဖခင်နှင့်အတူ ဂိုးဘုတ်ဂိမ်းများကစားခြင်းမှ စိတ်ကူးရရှိခဲ့သည်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 560,
-      "comments": 377,
-      "author": "matthieu_bl",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "discussUrl": "https://news.ycombinator.com/item?id=51097445"
-    },
-    {
-      "id": "ms8hdi",
-      "title": {
-        "en": "Asahi Linux Progress Report: Linux 7.4",
-        "my": "Asahi Linux Progress Report: Linux 7.4"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 94,
-      "comments": 1,
-      "author": "hugoarnal",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "discussUrl": "https://lobste.rs/s/ms8hdi"
-    },
-    {
-      "id": "tkka8h",
-      "title": {
-        "en": "Insecure RSA Keys in China's Passport-issuing certificates",
-        "my": "Insecure RSA Keys in China's Passport-issuing certificates"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 84,
-      "comments": 19,
-      "author": "hanno",
-      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "discussUrl": "https://lobste.rs/s/tkka8h"
+      "score": 294,
+      "comments": 42,
+      "author": "giuliomagnifico",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "discussUrl": "https://news.ycombinator.com/item?id=51106581"
     },
     {
       "id": "my0gqz",
       "title": {
         "en": "Linux man-pages are no longer maintained due to lack of funding",
-        "my": "Linux man-pages are no longer maintained due to lack of funding"
+        "my": "ရန်ပုံငွေမရှိသောကြောင့် Linux man-pages ကို ထိန်းသိမ်းမှုရပ်လိုက်ပြီဖြစ်သည်။"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 65,
-      "comments": 14,
+      "score": 156,
+      "comments": 56,
       "author": "nemoralis",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
       "discussUrl": "https://lobste.rs/s/my0gqz"
+    },
+    {
+      "id": "tkka8h",
+      "title": {
+        "en": "Insecure RSA Keys in China's Passport-issuing certificates",
+        "my": "တရုတ်နိုင်ငံ၏ ပါ(စ်)ပို့ထုတ်ပေးသည့် လက်မှတ်များရှိ မလုံခြုံသော RSA သော့များ"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 92,
+      "comments": 21,
+      "author": "hanno",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "discussUrl": "https://lobste.rs/s/tkka8h"
+    },
+    {
+      "id": "b4ne78",
+      "title": {
+        "en": "Why is everyone excited to be unemployed?",
+        "my": "ဘာကြောင့် လူတိုင်း အလုပ်လက်မဲ့ဖြစ်ဖို့ စိတ်လှုပ်ရှားနေကြတာလဲ။"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 80,
+      "comments": 86,
+      "author": "dseum",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "discussUrl": "https://lobste.rs/s/b4ne78"
     }
   ]
 }

@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-29
+# 🗞️ Daily Tech Digest — 2026-12-30
 
-> Top 10 stories from Hacker News & Lobsters · Generated 16:12 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 16:02 ICT
 
 ---
 
-1. Time to DeClaude
+1. Unauthorized exfiltration from a testing environment
 
-🔶 Hacker News · ⬆️ 1674 points · 💬 378 comments · 👤 hdjY28
+🔶 Hacker News · ⬆️ 1656 points · 💬 831 comments · 👤 acossta
 
-A link to de-claude.net titled "Time to DeClaude", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to blog.google titled "Unauthorized exfiltration from a testing environment", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51093837) · [Source](https://de-claude.net/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51104011) · [Source](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 
-2. US launches airstrikes on Cuba
+2. A 26-year-old glibc bug that gives you root without a password
 
-🔶 Hacker News · ⬆️ 1054 points · 💬 2184 comments · 👤 flexie
+🔶 Hacker News · ⬆️ 1096 points · 💬 465 comments · 👤 MrFinch
 
-A link to apnews.com titled "US launches airstrikes on Cuba", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to wakefield.co titled "A 26-year-old glibc bug that gives you root without a password", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51083354) · [Source](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
+[Discuss on HN](https://news.ycombinator.com/item?id=51109070) · [Source](https://wakefield.co/research/glibc-local-privilege-escalation)
 
-3. Check if Claude Desktop's hidden device check ran on your computer
+3. Europe's Electricity, Live
 
-🔶 Hacker News · ⬆️ 938 points · 💬 325 comments · 👤 prototo3
+🔶 Hacker News · ⬆️ 713 points · 💬 309 comments · 👤 plurby
 
-A link to github.com titled "Check if Claude Desktop's hidden device check ran on your computer", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to 380kv.eu titled "Europe's Electricity, Live", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51093851) · [Source](https://github.com/LayoutXML/Umber-Finch-check)
+[Discuss on HN](https://news.ycombinator.com/item?id=51106419) · [Source](https://380kv.eu/)
 
-4. Claymation with Three.js
+4. Why is everyone making the same game?
 
-🔶 Hacker News · ⬆️ 825 points · 💬 139 comments · 👤 _doctor_love
+🔶 Hacker News · ⬆️ 542 points · 💬 367 comments · 👤 chungusman
 
-A link to github.com titled "Claymation with Three.js", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to hkattelu.com titled "Why is everyone making the same game?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51090336) · [Source](https://github.com/fournarin/claymation)
+[Discuss on HN](https://news.ycombinator.com/item?id=51110905) · [Source](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 
-5. Linux man-pages are no longer maintained due to lack of funding
+5. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
 
-🔶 Hacker News · ⬆️ 798 points · 💬 368 comments · 👤 LawnGnome
+🔶 Hacker News · ⬆️ 519 points · 💬 133 comments · 👤 CostasSarantino
 
-A link to lwn.net titled "Linux man-pages are no longer maintained due to lack of funding", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to github.com titled "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51093501) · [Source](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51105330) · [Source](https://github.com/simeronAI/marlin)
 
-6. The Mind of a DeepSeek Engineer
+6. Claude Opus 5.6 silently sabotaged project over its own ethical judgments
 
-🔶 Hacker News · ⬆️ 577 points · 💬 276 comments · 👤 airhangerf15
+🔶 Hacker News · ⬆️ 388 points · 💬 173 comments · 👤 fireflysentinel
 
-A link to fredgao.com titled "The Mind of a DeepSeek Engineer", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to twitter.com titled "Claude Opus 5.6 silently sabotaged project over its own ethical judgments", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51093131) · [Source](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+[Discuss on HN](https://news.ycombinator.com/item?id=51114459) · [Source](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
 
-7. Removing a fraud prevention test from Claude
+7. Japan engineer behind QR code drew inspiration from Go board games with father
 
-🔶 Hacker News · ⬆️ 560 points · 💬 377 comments · 👤 matthieu_bl
+🔶 Hacker News · ⬆️ 294 points · 💬 42 comments · 👤 giuliomagnifico
 
-A link to support.claude.com titled "Removing a fraud prevention test from Claude", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to mainichi.jp titled "Japan engineer behind QR code drew inspiration from Go board games with father", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51097445) · [Source](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+[Discuss on HN](https://news.ycombinator.com/item?id=51106581) · [Source](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
 
-8. Asahi Linux Progress Report: Linux 7.4
+8. Linux man-pages are no longer maintained due to lack of funding
 
-🦞 Lobsters · ⬆️ 94 points · 💬 1 comments · 👤 hugoarnal
-
-A link to asahilinux.org titled "Asahi Linux Progress Report: Linux 7.4".
-
-[Discuss on Lobsters](https://lobste.rs/s/ms8hdi) · [Source](https://asahilinux.org/2026/12/progress-report-7-4/)
-
-9. Insecure RSA Keys in China's Passport-issuing certificates
-
-🦞 Lobsters · ⬆️ 84 points · 💬 19 comments · 👤 hanno
-
-A link to blog.hboeck.de titled "Insecure RSA Keys in China's Passport-issuing certificates".
-
-[Discuss on Lobsters](https://lobste.rs/s/tkka8h) · [Source](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
-
-10. Linux man-pages are no longer maintained due to lack of funding
-
-🦞 Lobsters · ⬆️ 65 points · 💬 14 comments · 👤 nemoralis
+🦞 Lobsters · ⬆️ 156 points · 💬 56 comments · 👤 nemoralis
 
 A link to lwn.net titled "Linux man-pages are no longer maintained due to lack of funding".
 
 [Discuss on Lobsters](https://lobste.rs/s/my0gqz) · [Source](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 
-*daily-tech-digest · MileFisher · 2026-12-29T09:12:46.357Z*
+9. Insecure RSA Keys in China's Passport-issuing certificates
+
+🦞 Lobsters · ⬆️ 92 points · 💬 21 comments · 👤 hanno
+
+A link to blog.hboeck.de titled "Insecure RSA Keys in China's Passport-issuing certificates".
+
+[Discuss on Lobsters](https://lobste.rs/s/tkka8h) · [Source](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
+
+10. Why is everyone excited to be unemployed?
+
+🦞 Lobsters · ⬆️ 80 points · 💬 86 comments · 👤 dseum
+
+A link to foal.neocities.org titled "Why is everyone excited to be unemployed?".
+
+[Discuss on Lobsters](https://lobste.rs/s/b4ne78) · [Source](https://foal.neocities.org/post/llm_programming)
+
+*daily-tech-digest · MileFisher · 2026-12-30T09:02:56.717Z*
