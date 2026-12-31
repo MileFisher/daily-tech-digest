@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-30
+# 🗞️ Daily Tech Digest — 2026-12-31
 
-> Top 10 stories from Hacker News & Lobsters · Generated 16:02 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 16:01 ICT
 
 ---
 
-1. Unauthorized exfiltration from a testing environment
+1. Ladybird is now available for Windows
 
-🔶 Hacker News · ⬆️ 1656 points · 💬 831 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 1130 points · 💬 521 comments · 👤 frabjoused
 
-A link to blog.google titled "Unauthorized exfiltration from a testing environment", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to ladybird.org titled "Ladybird is now available for Windows", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51104011) · [Source](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120999) · [Source](https://ladybird.org/posts/windows-alpha/)
 
-2. A 26-year-old glibc bug that gives you root without a password
+2. How LLMs work, an intuitive and visual guide
 
-🔶 Hacker News · ⬆️ 1096 points · 💬 465 comments · 👤 MrFinch
+🔶 Hacker News · ⬆️ 999 points · 💬 213 comments · 👤 jonathanhuang
 
-A link to wakefield.co titled "A 26-year-old glibc bug that gives you root without a password", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to jonathanlhuang.com titled "How LLMs work, an intuitive and visual guide", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51109070) · [Source](https://wakefield.co/research/glibc-local-privilege-escalation)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120884) · [Source](https://www.jonathanlhuang.com/llms/)
 
-3. Europe's Electricity, Live
+3. Cryptographic Algorithm Transitions
 
-🔶 Hacker News · ⬆️ 713 points · 💬 309 comments · 👤 plurby
+🔶 Hacker News · ⬆️ 561 points · 💬 346 comments · 👤 jacobedawson
 
-A link to 380kv.eu titled "Europe's Electricity, Live", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to csrc.nist.gov titled "Cryptographic Algorithm Transitions", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51106419) · [Source](https://380kv.eu/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51125724) · [Source](https://csrc.nist.gov/projects/crypto-transitions)
 
-4. Why is everyone making the same game?
+4. Shrooms.md – recreational drugs for your agent
 
-🔶 Hacker News · ⬆️ 542 points · 💬 367 comments · 👤 chungusman
+🔶 Hacker News · ⬆️ 548 points · 💬 162 comments · 👤 idempotent_
 
-A link to hkattelu.com titled "Why is everyone making the same game?", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to github.com titled "Shrooms.md – recreational drugs for your agent", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51110905) · [Source](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120843) · [Source](https://github.com/xraymemory/shrooms.md)
 
-5. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
+5. Down the USB-C rabbit hole
 
-🔶 Hacker News · ⬆️ 519 points · 💬 133 comments · 👤 CostasSarantino
+🔶 Hacker News · ⬆️ 422 points · 💬 242 comments · 👤 speckx
 
-A link to github.com titled "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to chuck.is titled "Down the USB-C rabbit hole", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51105330) · [Source](https://github.com/simeronAI/marlin)
+[Discuss on HN](https://news.ycombinator.com/item?id=51121362) · [Source](https://chuck.is/usb-c/)
 
-6. Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+6. RSS is the modern web at a more sensible pace
 
-🔶 Hacker News · ⬆️ 388 points · 💬 173 comments · 👤 fireflysentinel
+🔶 Hacker News · ⬆️ 406 points · 💬 157 comments · 👤 speckx
 
-A link to twitter.com titled "Claude Opus 5.6 silently sabotaged project over its own ethical judgments", a popular story on the front page, drawing significant discussion.
+A link to chrs.wales titled "RSS is the modern web at a more sensible pace", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51114459) · [Source](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+[Discuss on HN](https://news.ycombinator.com/item?id=51123718) · [Source](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 
-7. Japan engineer behind QR code drew inspiration from Go board games with father
+7. Vegetables are now half as nutritious than 60 years ago?
 
-🔶 Hacker News · ⬆️ 294 points · 💬 42 comments · 👤 giuliomagnifico
+🔶 Hacker News · ⬆️ 361 points · 💬 175 comments · 👤 Tomte
 
-A link to mainichi.jp titled "Japan engineer behind QR code drew inspiration from Go board games with father", a popular story on the front page.
+A link to independent.co.uk titled "Vegetables are now half as nutritious than 60 years ago?", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51106581) · [Source](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120890) · [Source](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
 
-8. Linux man-pages are no longer maintained due to lack of funding
+8. Why is everyone excited to be unemployed?
 
-🦞 Lobsters · ⬆️ 156 points · 💬 56 comments · 👤 nemoralis
+🦞 Lobsters · ⬆️ 105 points · 💬 126 comments · 👤 dseum
 
-A link to lwn.net titled "Linux man-pages are no longer maintained due to lack of funding".
-
-[Discuss on Lobsters](https://lobste.rs/s/my0gqz) · [Source](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
-
-9. Insecure RSA Keys in China's Passport-issuing certificates
-
-🦞 Lobsters · ⬆️ 92 points · 💬 21 comments · 👤 hanno
-
-A link to blog.hboeck.de titled "Insecure RSA Keys in China's Passport-issuing certificates".
-
-[Discuss on Lobsters](https://lobste.rs/s/tkka8h) · [Source](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
-
-10. Why is everyone excited to be unemployed?
-
-🦞 Lobsters · ⬆️ 80 points · 💬 86 comments · 👤 dseum
-
-A link to foal.neocities.org titled "Why is everyone excited to be unemployed?".
+A link to foal.neocities.org titled "Why is everyone excited to be unemployed?", drawing significant discussion.
 
 [Discuss on Lobsters](https://lobste.rs/s/b4ne78) · [Source](https://foal.neocities.org/post/llm_programming)
 
-*daily-tech-digest · MileFisher · 2026-12-30T09:02:56.717Z*
+9. Banning ZeroVer and verifying SemVer | Gleam v1.20.0
+
+🦞 Lobsters · ⬆️ 92 points · 💬 15 comments · 👤 seafoamteal
+
+A link to gleam.run titled "Banning ZeroVer and verifying SemVer | Gleam v1.20.0".
+
+[Discuss on Lobsters](https://lobste.rs/s/iylyjo) · [Source](https://gleam.run/news/banning-zerover-and-verifying-semver/)
+
+10. The story of my reward check from Don Knuth
+
+🦞 Lobsters · ⬆️ 48 points · no comments yet · 👤 ehamberg
+
+A link to mathstodon.xyz titled "The story of my reward check from Don Knuth".
+
+[Discuss on Lobsters](https://lobste.rs/s/t48tin) · [Source](https://mathstodon.xyz/@byorgey/117673139818437657)
+
+*daily-tech-digest · MileFisher · 2026-12-31T09:01:03.130Z*

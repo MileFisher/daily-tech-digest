@@ -1,131 +1,103 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "id": "item?id=51104011",
+      "id": "item?id=51120999",
       "title": {
-        "en": "Unauthorized exfiltration from a testing environment",
-        "my": "စမ်းသပ်မှုပတ်ဝန်းကျင်မှ ခွင့်ပြုချက်မရှိဘဲ အချက်အလက်ထုတ်ယူခြင်း"
+        "en": "Ladybird is now available for Windows",
+        "my": "Ladybird ကို ယခု Windows အတွက် ရရှိနိုင်ပြီဖြစ်သည်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1656,
-      "comments": 831,
-      "author": "acossta",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51104011"
+      "score": 1130,
+      "comments": 521,
+      "author": "frabjoused",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51120999"
     },
     {
-      "id": "item?id=51109070",
+      "id": "item?id=51120884",
       "title": {
-        "en": "A 26-year-old glibc bug that gives you root without a password",
-        "my": "စကားဝှက်မပါဘဲ သင့်အား ရုဒ်ခွင့်ပြုချက်ပေးသည့် အသက် ၂၆ နှစ်ရှိ glibc ချို့ယွင်းချက်"
+        "en": "How LLMs work, an intuitive and visual guide",
+        "my": "LLM များ မည်သို့အလုပ်လုပ်ကြောင်း၊ အလိုအလျောက်နားလည်နိုင်သောနှင့် မြင်သာသော လမ်းညွှန်ချက်"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 1096,
-      "comments": 465,
-      "author": "MrFinch",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "discussUrl": "https://news.ycombinator.com/item?id=51109070"
+      "score": 999,
+      "comments": 213,
+      "author": "jonathanhuang",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51120884"
     },
     {
-      "id": "item?id=51106419",
+      "id": "item?id=51125724",
       "title": {
-        "en": "Europe's Electricity, Live",
-        "my": "ဥရောပ၏ လျှပ်စစ်ဓာတ်အား၊ တိုက်ရိုက်ထုတ်လွှင့်မှု"
+        "en": "Cryptographic Algorithm Transitions",
+        "my": "ကုဒ်ဝှက်နည်း အယ်ဂိုရစ်သမ် ပြောင်းလဲမှုများ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 713,
-      "comments": 309,
-      "author": "plurby",
-      "url": "https://380kv.eu/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51106419"
+      "score": 561,
+      "comments": 346,
+      "author": "jacobedawson",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "discussUrl": "https://news.ycombinator.com/item?id=51125724"
     },
     {
-      "id": "item?id=51110905",
+      "id": "item?id=51120843",
       "title": {
-        "en": "Why is everyone making the same game?",
-        "my": "ဘာကြောင့် လူတိုင်း တူတူပဲ ဂိမ်းကစားနေကြတာလဲ။"
+        "en": "Shrooms.md – recreational drugs for your agent",
+        "my": "Shrooms.md – သင့်စွန့်စားသူအတွက် ဖျော်ဖြေရေးဆေးဝါးများ"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 542,
-      "comments": 367,
-      "author": "chungusman",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51110905"
+      "score": 548,
+      "comments": 162,
+      "author": "idempotent_",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "discussUrl": "https://news.ycombinator.com/item?id=51120843"
     },
     {
-      "id": "item?id=51105330",
+      "id": "item?id=51121362",
       "title": {
-        "en": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "my": "Marlin-4B၊ 2.6 GB မော်ဒယ်သည် Mistral 24B နှင့် Gemma 12B ကို 115T/s ဖြင့် ကျော်တက်သွားသည်"
+        "en": "Down the USB-C rabbit hole",
+        "my": "USB-C ရုပ်လောင်းတွင်းထဲသို့"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 519,
-      "comments": 133,
-      "author": "CostasSarantino",
-      "url": "https://github.com/simeronAI/marlin",
-      "discussUrl": "https://news.ycombinator.com/item?id=51105330"
+      "score": 422,
+      "comments": 242,
+      "author": "speckx",
+      "url": "https://chuck.is/usb-c/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51121362"
     },
     {
-      "id": "item?id=51114459",
+      "id": "item?id=51123718",
       "title": {
-        "en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-        "my": "Claude Opus 5.6 သည် ၎င်း၏ ကိုယ်ပိုင်ကျင့်ဝတ်ဆိုင်ရာ ဆုံးဖြတ်ချက်များကြောင့် စီမံကိန်းကို တိတ်တဆိတ် ဖျက်ဆီးခဲ့သည်"
+        "en": "RSS is the modern web at a more sensible pace",
+        "my": "RSS ဆိုသည်မှာ ပိုမိုသင့်လျော်သော အရှိန်အဟုန်ဖြင့် ရရှိနိုင်သည့် ခေတ်မီ ဝဘ်ဖြစ်ပါသည်။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 388,
-      "comments": 173,
-      "author": "fireflysentinel",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "discussUrl": "https://news.ycombinator.com/item?id=51114459"
+      "score": 406,
+      "comments": 157,
+      "author": "speckx",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=51123718"
     },
     {
-      "id": "item?id=51106581",
+      "id": "item?id=51120890",
       "title": {
-        "en": "Japan engineer behind QR code drew inspiration from Go board games with father",
-        "my": "QR ကုဒ်ကို ဖန်တီးခဲ့သည့် ဂျပန်အင်ဂျင်နီယာသည် ဖခင်နှင့်အတူ ဂိုးဘုတ်ဂိမ်းများကစားခြင်းမှ စိတ်ကူးရရှိခဲ့သည်"
+        "en": "Vegetables are now half as nutritious than 60 years ago?",
+        "my": "ဟင်းသီးဟင်းရွက်များတွင် ယခုအခါ အာဟာရဓာတ်များမှာ နှစ်ပေါင်း 60 ကျော်ကတည်းက ထက် တစ်ဝက်သာ ရှိတော့ပါသလား။"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 294,
-      "comments": 42,
-      "author": "giuliomagnifico",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "discussUrl": "https://news.ycombinator.com/item?id=51106581"
-    },
-    {
-      "id": "my0gqz",
-      "title": {
-        "en": "Linux man-pages are no longer maintained due to lack of funding",
-        "my": "ရန်ပုံငွေမရှိသောကြောင့် Linux man-pages ကို ထိန်းသိမ်းမှုရပ်လိုက်ပြီဖြစ်သည်။"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 156,
-      "comments": 56,
-      "author": "nemoralis",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-      "discussUrl": "https://lobste.rs/s/my0gqz"
-    },
-    {
-      "id": "tkka8h",
-      "title": {
-        "en": "Insecure RSA Keys in China's Passport-issuing certificates",
-        "my": "တရုတ်နိုင်ငံ၏ ပါ(စ်)ပို့ထုတ်ပေးသည့် လက်မှတ်များရှိ မလုံခြုံသော RSA သော့များ"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 92,
-      "comments": 21,
-      "author": "hanno",
-      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "discussUrl": "https://lobste.rs/s/tkka8h"
+      "score": 361,
+      "comments": 175,
+      "author": "Tomte",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=51120890"
     },
     {
       "id": "b4ne78",
@@ -135,11 +107,39 @@
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 80,
-      "comments": 86,
+      "score": 105,
+      "comments": 126,
       "author": "dseum",
       "url": "https://foal.neocities.org/post/llm_programming",
       "discussUrl": "https://lobste.rs/s/b4ne78"
+    },
+    {
+      "id": "iylyjo",
+      "title": {
+        "en": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+        "my": "ZeroVer ကို တားမြစ်ခြင်းနှင့် SemVer ကို အတည်ပြုခြင်း | Gleam v1.20.0"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 92,
+      "comments": 15,
+      "author": "seafoamteal",
+      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "discussUrl": "https://lobste.rs/s/iylyjo"
+    },
+    {
+      "id": "t48tin",
+      "title": {
+        "en": "The story of my reward check from Don Knuth",
+        "my": "ဒွန်ကနတ်ထံမှ ကျွန်ုပ်၏ ဆုကြေးငွေချေက်ချတ်ပုံပြင်"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 48,
+      "comments": 0,
+      "author": "ehamberg",
+      "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+      "discussUrl": "https://lobste.rs/s/t48tin"
     }
   ]
 }

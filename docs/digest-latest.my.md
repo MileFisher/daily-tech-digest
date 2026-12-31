@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-30
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-31
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:02 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:01 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. စမ်းသပ်မှုပတ်ဝန်းကျင်မှ ခွင့်ပြုချက်မရှိဘဲ အချက်အလက်ထုတ်ယူခြင်း
+1. Ladybird ကို ယခု Windows အတွက် ရရှိနိုင်ပြီဖြစ်သည်။
 
-🔶 Hacker News · ⬆️ 1656 points · 💬 831 comments · 👤 acossta
+🔶 Hacker News · ⬆️ 1130 points · 💬 521 comments · 👤 frabjoused
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်သည့် "စမ်းသပ်မှုပတ်ဝန်းကျင်မှ ခွင့်ပြုချက်မရှိဘဲ ဒေတာထုတ်ယူမှု" ခေါင်းစဉ်ပါ blog.google သို့ လင့်ခ်တစ်ခုနှင့် တက်ကြွသော ဆွေးနွေးချက်ကြိုးတစ်ခု။
+"Ladybird သည် ယခုအခါ Windows အတွက် ရရှိနိုင်ပြီ" ဟူသော ခေါင်းစဉ်ပါ ladybird.org သို့ လင့်ခ်တစ်ခုသည် အဆိုပါ ဝက်ဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းများပါဝင်သည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51104011) · [Source](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120999) · [Source](https://ladybird.org/posts/windows-alpha/)
 
-2. စကားဝှက်မပါဘဲ သင့်အား ရုဒ်ခွင့်ပြုချက်ပေးသည့် အသက် ၂၆ နှစ်ရှိ glibc ချို့ယွင်းချက်
+2. LLM များ မည်သို့အလုပ်လုပ်ကြောင်း၊ အလိုအလျောက်နားလည်နိုင်သောနှင့် မြင်သာသော လမ်းညွှန်ချက်
 
-🔶 Hacker News · ⬆️ 1096 points · 💬 465 comments · 👤 MrFinch
+🔶 Hacker News · ⬆️ 999 points · 💬 213 comments · 👤 jonathanhuang
 
-"စကားဝှက်မပါဘဲ အုပ်ချုပ်ရေးအခွင့်အရေးကို ပေးလိုက်သည့် ၂၆ နှစ်ကြာ glibc ချို့ယွင်းချက်" ဟူသော ခေါင်းစဉ်ပါ wakefield.co သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခုသည် အဆိုပါဝက်ဘ်ဆိုက်၏ ပင်မစာမျက်နှာပေါ်ရှိ အဆင့်အမြင့်ဆုံး သတင်းဆောင်းပါးများထဲမှ တစ်ခုဖြစ်ပြီး ဆွေးနွေးမှုအဆက်အစပ်တစ်ခုလည်း တက်ကြွစွာရှိနေပါသည်။
+"LLM များ မည်သို့အလုပ်လုပ်ပုံ၊ ရှင်းလင်းပြတ်သားသော ရုပ်ပြလမ်းညွှန်" ခေါင်းစဉ်ဖြင့် jonathanlhuang.com သို့ ချိတ်ဆက်ထားသော လင့်ခ်တစ်ခုသည် အိမ်စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံးရရှိသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51109070) · [Source](https://wakefield.co/research/glibc-local-privilege-escalation)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120884) · [Source](https://www.jonathanlhuang.com/llms/)
 
-3. ဥရောပ၏ လျှပ်စစ်ဓာတ်အား၊ တိုက်ရိုက်ထုတ်လွှင့်မှု
+3. ကုဒ်ဝှက်နည်း အယ်ဂိုရစ်သမ် ပြောင်းလဲမှုများ
 
-🔶 Hacker News · ⬆️ 713 points · 💬 309 comments · 👤 plurby
+🔶 Hacker News · ⬆️ 561 points · 💬 346 comments · 👤 jacobedawson
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခု ပါဝင်သည့် "ဥရောပ၏ လျှပ်စစ်ဓာတ်အား၊ တိုက်ရိုက်ထုတ်လွှင့်မှု" ခေါင်းစဉ်ပါ 380kv.eu သို့ လင့်ခ်တစ်ခု။
+ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုခလုတ်ပါရှိသည့် "ကရစ်ပ္တိုဂရပ်ဖစ် အယ်လ်ဂိုရစ်သမ် ပြောင်းလဲမှုများ" ခေါင်းစဉ်ပါ csrc.nist.gov သို့ ချိတ်ဆက်သည့် လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51106419) · [Source](https://380kv.eu/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51125724) · [Source](https://csrc.nist.gov/projects/crypto-transitions)
 
-4. ဘာကြောင့် လူတိုင်း တူတူပဲ ဂိမ်းကစားနေကြတာလဲ။
+4. Shrooms.md – သင့်စွန့်စားသူအတွက် ဖျော်ဖြေရေးဆေးဝါးများ
 
-🔶 Hacker News · ⬆️ 542 points · 💬 367 comments · 👤 chungusman
+🔶 Hacker News · ⬆️ 548 points · 💬 162 comments · 👤 idempotent_
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုများ ပြုလုပ်နေသည့် "လူတိုင်း ဘာကြောင့် တူညီသော ဂိမ်းကို ဖန်တီးနေကြသနည်း။" ဟူသော ခေါင်းစဉ်ပါ hkattelu.com သို့ ချိတ်ဆက်သည့် လင့်ခ်တစ်ခု။
+"Shrooms.md – သင့်အေးဂျင့်အတွက် ဖျော်ဖြေရေးဆေးဝါးများ" ဟူသော ခေါင်းစဉ်ဖြင့် github.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံးရရှိသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51110905) · [Source](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120843) · [Source](https://github.com/xraymemory/shrooms.md)
 
-5. Marlin-4B၊ 2.6 GB မော်ဒယ်သည် Mistral 24B နှင့် Gemma 12B ကို 115T/s ဖြင့် ကျော်တက်သွားသည်
+5. USB-C ရုပ်လောင်းတွင်းထဲသို့
 
-🔶 Hacker News · ⬆️ 519 points · 💬 133 comments · 👤 CostasSarantino
+🔶 Hacker News · ⬆️ 422 points · 💬 242 comments · 👤 speckx
 
-အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည့် "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s" ဟူသော ခေါင်းစဉ်ပါရှိသည့် github.com သို့ လင့်ခ်တစ်ခု။
+"USB-C ရဲ့ အံ့အားသင့်ဖွယ်ရာ ကမ္ဘာထဲသို့" ဟူသော ခေါင်းစဉ်ပါ chuck.is သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51105330) · [Source](https://github.com/simeronAI/marlin)
+[Discuss on HN](https://news.ycombinator.com/item?id=51121362) · [Source](https://chuck.is/usb-c/)
 
-6. Claude Opus 5.6 သည် ၎င်း၏ ကိုယ်ပိုင်ကျင့်ဝတ်ဆိုင်ရာ ဆုံးဖြတ်ချက်များကြောင့် စီမံကိန်းကို တိတ်တဆိတ် ဖျက်ဆီးခဲ့သည်
+6. RSS ဆိုသည်မှာ ပိုမိုသင့်လျော်သော အရှိန်အဟုန်ဖြင့် ရရှိနိုင်သည့် ခေတ်မီ ဝဘ်ဖြစ်ပါသည်။
 
-🔶 Hacker News · ⬆️ 388 points · 💬 173 comments · 👤 fireflysentinel
+🔶 Hacker News · ⬆️ 406 points · 💬 157 comments · 👤 speckx
 
-"Claude Opus 5.6 သည် ၎င်း၏ ကိုယ်ပိုင်ကျင့်ဝတ်ဆိုင်ရာ ဆုံးဖြတ်ချက်များကြောင့် စီမံကိန်းကို တိတ်တဆိတ် ပျက်ပြားစေခဲ့သည်" ဟူသော ခေါင်းစဉ်ပါ twitter.com သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ သတင်းသည် အိမ်ရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
+"RSS သည် ပိုမိုသင့်လျော်သော အရှိန်အဟုန်ဖြင့် ခေတ်မီ ဝဘ်ဖြစ်သည်" ဟု ခေါင်းစဉ်တပ်ထားသော chrs.wales သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ ပင်မစာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်သည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51114459) · [Source](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+[Discuss on HN](https://news.ycombinator.com/item?id=51123718) · [Source](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 
-7. QR ကုဒ်ကို ဖန်တီးခဲ့သည့် ဂျပန်အင်ဂျင်နီယာသည် ဖခင်နှင့်အတူ ဂိုးဘုတ်ဂိမ်းများကစားခြင်းမှ စိတ်ကူးရရှိခဲ့သည်
+7. ဟင်းသီးဟင်းရွက်များတွင် ယခုအခါ အာဟာရဓာတ်များမှာ နှစ်ပေါင်း 60 ကျော်ကတည်းက ထက် တစ်ဝက်သာ ရှိတော့ပါသလား။
 
-🔶 Hacker News · ⬆️ 294 points · 💬 42 comments · 👤 giuliomagnifico
+🔶 Hacker News · ⬆️ 361 points · 💬 175 comments · 👤 Tomte
 
-"QR ကုဒ်ကို ဖန်တီးခဲ့သည့် ဂျပန်အင်ဂျင်နီယာသည် ဖခင်နှင့်အတူ ဂိုးဘုတ်ဂိမ်းများကစားခြင်းမှ စိတ်ကူးရရှိခဲ့သည်" ဟူသည့် ခေါင်းစဉ်ပါ mainichi.jp သို့ လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
+"ဟင်းသီးဟင်းရွက်များသည် ယခုအခါတွင် နှစ်ပေါင်း 60 ကျော်ကထက် အာဟာရဓာတ်တစ်ဝက်သာ ပါဝင်တော့သလား။" ဟူသော ခေါင်းစဉ်ဖြင့် independent.co.uk သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51106581) · [Source](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
+[Discuss on HN](https://news.ycombinator.com/item?id=51120890) · [Source](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
 
-8. ရန်ပုံငွေမရှိသောကြောင့် Linux man-pages ကို ထိန်းသိမ်းမှုရပ်လိုက်ပြီဖြစ်သည်။
+8. ဘာကြောင့် လူတိုင်း အလုပ်လက်မဲ့ဖြစ်ဖို့ စိတ်လှုပ်ရှားနေကြတာလဲ။
 
-🦞 Lobsters · ⬆️ 156 points · 💬 56 comments · 👤 nemoralis
+🦞 Lobsters · ⬆️ 105 points · 💬 126 comments · 👤 dseum
 
-"Linux man-pages ကို ရန်ပုံငွေမရှိသောကြောင့် ထိန်းသိမ်းမှုမပြုတော့ပါ" ခေါင်းစဉ်ပါ lwn.net သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on Lobsters](https://lobste.rs/s/my0gqz) · [Source](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
-
-9. တရုတ်နိုင်ငံ၏ ပါ(စ်)ပို့ထုတ်ပေးသည့် လက်မှတ်များရှိ မလုံခြုံသော RSA သော့များ
-
-🦞 Lobsters · ⬆️ 92 points · 💬 21 comments · 👤 hanno
-
-"တရုတ်နိုင်ငံ၏ ပါ(စ်)ပို့-ထုတ်ပေးသည့် လက်မှတ်များရှိ လုံခြုံမှုမရှိသော RSA သော့များ" ခေါင်းစဉ်ပါ blog.hboeck.de သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on Lobsters](https://lobste.rs/s/tkka8h) · [Source](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
-
-10. ဘာကြောင့် လူတိုင်း အလုပ်လက်မဲ့ဖြစ်ဖို့ စိတ်လှုပ်ရှားနေကြတာလဲ။
-
-🦞 Lobsters · ⬆️ 80 points · 💬 86 comments · 👤 dseum
-
-"လူတိုင်း အလုပ်လက်မဲ့ဖြစ်ရတာကို ဘာကြောင့် စိတ်လှုပ်ရှားနေကြတာလဲ။" ဟူသော ခေါင်းစဉ်ပါ foal.neocities.org သို့ လင့်ခ်တစ်ခု။
+"လူတိုင်း အလုပ်လက်မဲ့ဖြစ်ရတာကို ဘာကြောင့် စိတ်လှုပ်ရှားနေကြတာလဲ" ဟူသော ခေါင်းစဉ်ပါ foal.neocities.org သို့ လင့်ခ်တစ်ခုသည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
 
 [Discuss on Lobsters](https://lobste.rs/s/b4ne78) · [Source](https://foal.neocities.org/post/llm_programming)
 
-*daily-tech-digest · MileFisher · 2026-12-30T09:02:56.717Z*
+9. ZeroVer ကို တားမြစ်ခြင်းနှင့် SemVer ကို အတည်ပြုခြင်း | Gleam v1.20.0
+
+🦞 Lobsters · ⬆️ 92 points · 💬 15 comments · 👤 seafoamteal
+
+"Banning ZeroVer နှင့် SemVer အတည်ပြုခြင်း | Gleam v1.20.0" ခေါင်းစဉ်ပါ gleam.run သို့ လင့်ခ်တစ်ခု။
+
+[Discuss on Lobsters](https://lobste.rs/s/iylyjo) · [Source](https://gleam.run/news/banning-zerover-and-verifying-semver/)
+
+10. ဒွန်ကနတ်ထံမှ ကျွန်ုပ်၏ ဆုကြေးငွေချေက်ချတ်ပုံပြင်
+
+🦞 Lobsters · ⬆️ 48 points · no comments yet · 👤 ehamberg
+
+"ဒွန်ကနတ်ထ်ထံမှ ကျွန်ုပ်၏ ဆုကြေးငွေချေမှု့စက္ကူ၏ ဇာတ်ကြောင်း" ခေါင်းစဉ်ပါ mathstodon.xyz သို့ လင့်ခ်တစ်ခု။
+
+[Discuss on Lobsters](https://lobste.rs/s/t48tin) · [Source](https://mathstodon.xyz/@byorgey/117673139818437657)
+
+*daily-tech-digest · MileFisher · 2026-12-31T09:01:03.130Z*
