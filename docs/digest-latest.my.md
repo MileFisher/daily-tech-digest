@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2026-12-31
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2027-01-01
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:01 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:25 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Ladybird ကို ယခု Windows အတွက် ရရှိနိုင်ပြီဖြစ်သည်။
+1. Grok 5
 
-🔶 Hacker News · ⬆️ 1130 points · 💬 521 comments · 👤 frabjoused
+🔶 Hacker News · ⬆️ 965 points · 💬 668 comments · 👤 jdoliner
 
-"Ladybird သည် ယခုအခါ Windows အတွက် ရရှိနိုင်ပြီ" ဟူသော ခေါင်းစဉ်ပါ ladybird.org သို့ လင့်ခ်တစ်ခုသည် အဆိုပါ ဝက်ဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးချက် စာကြောင်းများပါဝင်သည်။
+ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုပါဝင်သည့် "Grok 5" ခေါင်းစဉ်ပါ spacexsi.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120999) · [Source](https://ladybird.org/posts/windows-alpha/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51138528) · [Source](https://spacexsi.com/news/grok-5)
 
-2. LLM များ မည်သို့အလုပ်လုပ်ကြောင်း၊ အလိုအလျောက်နားလည်နိုင်သောနှင့် မြင်သာသော လမ်းညွှန်ချက်
+2. River-1-Base- 2.66T-ပါရာမီတာ ပွင့်လင်းအလေးချိန် မော်ဒယ်
 
-🔶 Hacker News · ⬆️ 999 points · 💬 213 comments · 👤 jonathanhuang
+🔶 Hacker News · ⬆️ 843 points · 💬 201 comments · 👤 jasondavies
 
-"LLM များ မည်သို့အလုပ်လုပ်ပုံ၊ ရှင်းလင်းပြတ်သားသော ရုပ်ပြလမ်းညွှန်" ခေါင်းစဉ်ဖြင့် jonathanlhuang.com သို့ ချိတ်ဆက်ထားသော လင့်ခ်တစ်ခုသည် အိမ်စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံးရရှိသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+"River-1-Base: 2.66T-parameter open-weight model" ဟု ခေါင်းစဉ်တပ်ထားသော river.ai သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120884) · [Source](https://www.jonathanlhuang.com/llms/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51136885) · [Source](https://river.ai/river-1-base)
 
-3. ကုဒ်ဝှက်နည်း အယ်ဂိုရစ်သမ် ပြောင်းလဲမှုများ
+3. နောက်ဆုံးစင် – Anna's Archive ကို ဗဟိုချုပ်ကိုင်မှုလျှော့ချရေး စီမံကိန်းတစ်ခု
 
-🔶 Hacker News · ⬆️ 561 points · 💬 346 comments · 👤 jacobedawson
+🔶 Hacker News · ⬆️ 464 points · 💬 87 comments · 👤 rzk
 
-ရှေ့စာမျက်နှာပေါ်ရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွစွာ ဆွေးနွေးမှုခလုတ်ပါရှိသည့် "ကရစ်ပ္တိုဂရပ်ဖစ် အယ်လ်ဂိုရစ်သမ် ပြောင်းလဲမှုများ" ခေါင်းစဉ်ပါ csrc.nist.gov သို့ ချိတ်ဆက်သည့် လင့်ခ်တစ်ခု။
+"The Last Shelf – Anna's Archive ကို ဗဟိုချုပ်ကိုင်မှုကင်းမဲ့စေမည့် ပရောဂျက်တစ်ခု" ဟူသော ခေါင်းစဉ်ပါ thelastshelf.org သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51125724) · [Source](https://csrc.nist.gov/projects/crypto-transitions)
+[Discuss on HN](https://news.ycombinator.com/item?id=51137492) · [Source](https://thelastshelf.org/)
 
-4. Shrooms.md – သင့်စွန့်စားသူအတွက် ဖျော်ဖြေရေးဆေးဝါးများ
+4. ရိုးသားစွာဖြစ်သော အမှားများလား သို့မဟုတ် လိမ်လည်မှုလား။ သိပ္ပံနည်းကျ စာတမ်းများအား AI စစ်ဆေးမှုများသည် မေးခွန်းပေါင်းများစွာကို မေးခွန်းထုတ်စေသည်
 
-🔶 Hacker News · ⬆️ 548 points · 💬 162 comments · 👤 idempotent_
+🔶 Hacker News · ⬆️ 194 points · 💬 134 comments · 👤 EA-3167
 
-"Shrooms.md – သင့်အေးဂျင့်အတွက် ဖျော်ဖြေရေးဆေးဝါးများ" ဟူသော ခေါင်းစဉ်ဖြင့် github.com သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာပေါ်ရှိ အမှတ်အများဆုံးရရှိသည့် သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+"ရိုးသားသော အမှားများလား သို့မဟုတ် လိမ်လည်မှုလား။ သိပ္ပံဆိုင်ရာ စာတမ်းများ၏ AI စစ်ဆေးမှုများသည် မေးခွန်းပေါင်းများစွာကို မေးလာစေပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120843) · [Source](https://github.com/xraymemory/shrooms.md)
+[Discuss on HN](https://news.ycombinator.com/item?id=51139415) · [Source](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
 
-5. USB-C ရုပ်လောင်းတွင်းထဲသို့
+5. Codex Desktop သည် ခွဲခြမ်းစိတ်ဖြာမှုကို ပိတ်ထားသည့်အနေအထားဖြင့် ခွဲခြမ်းစိတ်ဖြာမှုများထံ Git diffs မူလအချက်အလက်များကို ပို့ပေးသည်
 
-🔶 Hacker News · ⬆️ 422 points · 💬 242 comments · 👤 speckx
+🔶 Hacker News · ⬆️ 174 points · 💬 40 comments · 👤 aiunpacks
 
-"USB-C ရဲ့ အံ့အားသင့်ဖွယ်ရာ ကမ္ဘာထဲသို့" ဟူသော ခေါင်းစဉ်ပါ chuck.is သို့ လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+"Codex Desktop သည် ခွဲခြမ်းစိတ်ဖြာမှုကို ပိတ်ထားသည့်အနေအထားဖြင့် ခွဲခြမ်းစိတ်ဖြာမှုများထံ Git diffs မူရင်းများကို ပို့ပေးသည်" ဟူသော ခေါင်းစဉ်ပါရှိသည့် github.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51121362) · [Source](https://chuck.is/usb-c/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51143884) · [Source](https://github.com/openai/codex/issues/71902)
 
-6. RSS ဆိုသည်မှာ ပိုမိုသင့်လျော်သော အရှိန်အဟုန်ဖြင့် ရရှိနိုင်သည့် ခေတ်မီ ဝဘ်ဖြစ်ပါသည်။
+6. Home Assistant၊ မီးခလုတ်ထက်ပို၍
 
-🔶 Hacker News · ⬆️ 406 points · 💬 157 comments · 👤 speckx
+🔶 Hacker News · ⬆️ 171 points · 💬 88 comments · 👤 knz42
 
-"RSS သည် ပိုမိုသင့်လျော်သော အရှိန်အဟုန်ဖြင့် ခေတ်မီ ဝဘ်ဖြစ်သည်" ဟု ခေါင်းစဉ်တပ်ထားသော chrs.wales သို့ လင့်ခ်တစ်ခု၊ အဆိုပါ ပင်မစာမျက်နှာရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်သည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+"Home Assistant၊ မီးခလုတ်ထက်ပို၍" ခေါင်းစဉ်ပါ dr-knz.net သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51123718) · [Source](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=51133521) · [Source](https://dr-knz.net/ha/)
 
-7. ဟင်းသီးဟင်းရွက်များတွင် ယခုအခါ အာဟာရဓာတ်များမှာ နှစ်ပေါင်း 60 ကျော်ကတည်းက ထက် တစ်ဝက်သာ ရှိတော့ပါသလား။
+7. မှတ်တမ်းရှိ ပြဿနာများကို ဖွင့်ပါ
 
-🔶 Hacker News · ⬆️ 361 points · 💬 175 comments · 👤 Tomte
+🔶 Hacker News · ⬆️ 163 points · 💬 48 comments · 👤 whythismatters
 
-"ဟင်းသီးဟင်းရွက်များသည် ယခုအခါတွင် နှစ်ပေါင်း 60 ကျော်ကထက် အာဟာရဓာတ်တစ်ဝက်သာ ပါဝင်တော့သလား။" ဟူသော ခေါင်းစဉ်ဖြင့် independent.co.uk သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် ရှေ့စာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်ဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+"သမိုင်းဆိုင်ရာ ဖြေရှင်းမရသေးသော ပြဿနာများ" ခေါင်းစဉ်ပါ historyproblems.com သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120890) · [Source](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=51139625) · [Source](https://historyproblems.com/about)
 
-8. ဘာကြောင့် လူတိုင်း အလုပ်လက်မဲ့ဖြစ်ဖို့ စိတ်လှုပ်ရှားနေကြတာလဲ။
+8. ကျွန်ုပ်သည် lemmy.1095.me စပမ်ဘော့များထံမှ ဒေါ်လာ ၉၆၀ ကို ခိုးယူခဲ့သည် ။
 
-🦞 Lobsters · ⬆️ 105 points · 💬 126 comments · 👤 dseum
+🦞 Lobsters · ⬆️ 108 points · 💬 6 comments · 👤 FedericoSchonborn
 
-"လူတိုင်း အလုပ်လက်မဲ့ဖြစ်ရတာကို ဘာကြောင့် စိတ်လှုပ်ရှားနေကြတာလဲ" ဟူသော ခေါင်းစဉ်ပါ foal.neocities.org သို့ လင့်ခ်တစ်ခုသည် သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။
+"ကျွန်ုပ်သည် lemmy.1095.me စပမ်ဘော့များထံမှ ဒေါ်လာ 960 ကို ခိုးယူခဲ့သည်" ဟု ခေါင်းစဉ်တပ်ထားသော fedia.io သို့ လင့်ခ်တစ်ခု။
 
-[Discuss on Lobsters](https://lobste.rs/s/b4ne78) · [Source](https://foal.neocities.org/post/llm_programming)
+[Discuss on Lobsters](https://lobste.rs/s/qx84tq) · [Source](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
 
 9. ZeroVer ကို တားမြစ်ခြင်းနှင့် SemVer ကို အတည်ပြုခြင်း | Gleam v1.20.0
 
-🦞 Lobsters · ⬆️ 92 points · 💬 15 comments · 👤 seafoamteal
+🦞 Lobsters · ⬆️ 100 points · 💬 16 comments · 👤 seafoamteal
 
 "Banning ZeroVer နှင့် SemVer အတည်ပြုခြင်း | Gleam v1.20.0" ခေါင်းစဉ်ပါ gleam.run သို့ လင့်ခ်တစ်ခု။
 
 [Discuss on Lobsters](https://lobste.rs/s/iylyjo) · [Source](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 
-10. ဒွန်ကနတ်ထံမှ ကျွန်ုပ်၏ ဆုကြေးငွေချေက်ချတ်ပုံပြင်
+10. LLM များမှ ထုတ်ပေးသောကုဒ်ကို GNU အထုပ်များထဲသို့ မသွင်းပါနှင့်
 
-🦞 Lobsters · ⬆️ 48 points · no comments yet · 👤 ehamberg
+🦞 Lobsters · ⬆️ 48 points · 💬 22 comments · 👤 vu3rdd
 
-"ဒွန်ကနတ်ထ်ထံမှ ကျွန်ုပ်၏ ဆုကြေးငွေချေမှု့စက္ကူ၏ ဇာတ်ကြောင်း" ခေါင်းစဉ်ပါ mathstodon.xyz သို့ လင့်ခ်တစ်ခု။
+"LLM များမှ ဖန်တီးထားသောကုဒ်ကို GNU အထုပ်များထဲသို့ မသွင်းပါနှင့်" ဟူသော ခေါင်းစဉ်ပါ gnu.org သို့ ချိတ်ဆက်သည့်လင့်ခ်။
 
-[Discuss on Lobsters](https://lobste.rs/s/t48tin) · [Source](https://mathstodon.xyz/@byorgey/117673139818437657)
+[Discuss on Lobsters](https://lobste.rs/s/0fidy2) · [Source](https://www.gnu.org/philosophy/tentative-no-llm-code.html)
 
-*daily-tech-digest · MileFisher · 2026-12-31T09:01:03.130Z*
+*daily-tech-digest · MileFisher · 2027-01-01T09:25:23.105Z*

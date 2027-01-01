@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2026-12-31
+# 🗞️ Daily Tech Digest — 2027-01-01
 
-> Top 10 stories from Hacker News & Lobsters · Generated 16:01 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 16:25 ICT
 
 ---
 
-1. Ladybird is now available for Windows
+1. Grok 5
 
-🔶 Hacker News · ⬆️ 1130 points · 💬 521 comments · 👤 frabjoused
+🔶 Hacker News · ⬆️ 965 points · 💬 668 comments · 👤 jdoliner
 
-A link to ladybird.org titled "Ladybird is now available for Windows", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to spacexsi.com titled "Grok 5", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120999) · [Source](https://ladybird.org/posts/windows-alpha/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51138528) · [Source](https://spacexsi.com/news/grok-5)
 
-2. How LLMs work, an intuitive and visual guide
+2. River-1-Base: 2.66T-parameter open-weight model
 
-🔶 Hacker News · ⬆️ 999 points · 💬 213 comments · 👤 jonathanhuang
+🔶 Hacker News · ⬆️ 843 points · 💬 201 comments · 👤 jasondavies
 
-A link to jonathanlhuang.com titled "How LLMs work, an intuitive and visual guide", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to river.ai titled "River-1-Base: 2.66T-parameter open-weight model", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120884) · [Source](https://www.jonathanlhuang.com/llms/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51136885) · [Source](https://river.ai/river-1-base)
 
-3. Cryptographic Algorithm Transitions
+3. The Last Shelf – A Project to Decentralize Anna's Archive
 
-🔶 Hacker News · ⬆️ 561 points · 💬 346 comments · 👤 jacobedawson
+🔶 Hacker News · ⬆️ 464 points · 💬 87 comments · 👤 rzk
 
-A link to csrc.nist.gov titled "Cryptographic Algorithm Transitions", one of the highest-scoring stories on the front page, with an active discussion thread.
+A link to thelastshelf.org titled "The Last Shelf – A Project to Decentralize Anna's Archive", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51125724) · [Source](https://csrc.nist.gov/projects/crypto-transitions)
+[Discuss on HN](https://news.ycombinator.com/item?id=51137492) · [Source](https://thelastshelf.org/)
 
-4. Shrooms.md – recreational drugs for your agent
+4. Honest errors or fraud? AI audits of scientific papers raise host of questions
 
-🔶 Hacker News · ⬆️ 548 points · 💬 162 comments · 👤 idempotent_
+🔶 Hacker News · ⬆️ 194 points · 💬 134 comments · 👤 EA-3167
 
-A link to github.com titled "Shrooms.md – recreational drugs for your agent", one of the highest-scoring stories on the front page, drawing significant discussion.
+A link to science.org titled "Honest errors or fraud? AI audits of scientific papers raise host of questions", drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120843) · [Source](https://github.com/xraymemory/shrooms.md)
+[Discuss on HN](https://news.ycombinator.com/item?id=51139415) · [Source](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
 
-5. Down the USB-C rabbit hole
+5. Codex Desktop sends raw Git diffs to analytics with analytics disabled
 
-🔶 Hacker News · ⬆️ 422 points · 💬 242 comments · 👤 speckx
+🔶 Hacker News · ⬆️ 174 points · 💬 40 comments · 👤 aiunpacks
 
-A link to chuck.is titled "Down the USB-C rabbit hole", a popular story on the front page, drawing significant discussion.
+A link to github.com titled "Codex Desktop sends raw Git diffs to analytics with analytics disabled".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51121362) · [Source](https://chuck.is/usb-c/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51143884) · [Source](https://github.com/openai/codex/issues/71902)
 
-6. RSS is the modern web at a more sensible pace
+6. Home Assistant, beyond the light switch
 
-🔶 Hacker News · ⬆️ 406 points · 💬 157 comments · 👤 speckx
+🔶 Hacker News · ⬆️ 171 points · 💬 88 comments · 👤 knz42
 
-A link to chrs.wales titled "RSS is the modern web at a more sensible pace", a popular story on the front page, drawing significant discussion.
+A link to dr-knz.net titled "Home Assistant, beyond the light switch".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51123718) · [Source](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=51133521) · [Source](https://dr-knz.net/ha/)
 
-7. Vegetables are now half as nutritious than 60 years ago?
+7. Open Problems in History
 
-🔶 Hacker News · ⬆️ 361 points · 💬 175 comments · 👤 Tomte
+🔶 Hacker News · ⬆️ 163 points · 💬 48 comments · 👤 whythismatters
 
-A link to independent.co.uk titled "Vegetables are now half as nutritious than 60 years ago?", a popular story on the front page, drawing significant discussion.
+A link to historyproblems.com titled "Open Problems in History".
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51120890) · [Source](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
+[Discuss on HN](https://news.ycombinator.com/item?id=51139625) · [Source](https://historyproblems.com/about)
 
-8. Why is everyone excited to be unemployed?
+8. I just stole $960 from the lemmy.1095.me spambots
 
-🦞 Lobsters · ⬆️ 105 points · 💬 126 comments · 👤 dseum
+🦞 Lobsters · ⬆️ 108 points · 💬 6 comments · 👤 FedericoSchonborn
 
-A link to foal.neocities.org titled "Why is everyone excited to be unemployed?", drawing significant discussion.
+A link to fedia.io titled "I just stole $960 from the lemmy.1095.me spambots".
 
-[Discuss on Lobsters](https://lobste.rs/s/b4ne78) · [Source](https://foal.neocities.org/post/llm_programming)
+[Discuss on Lobsters](https://lobste.rs/s/qx84tq) · [Source](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
 
 9. Banning ZeroVer and verifying SemVer | Gleam v1.20.0
 
-🦞 Lobsters · ⬆️ 92 points · 💬 15 comments · 👤 seafoamteal
+🦞 Lobsters · ⬆️ 100 points · 💬 16 comments · 👤 seafoamteal
 
 A link to gleam.run titled "Banning ZeroVer and verifying SemVer | Gleam v1.20.0".
 
 [Discuss on Lobsters](https://lobste.rs/s/iylyjo) · [Source](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 
-10. The story of my reward check from Don Knuth
+10. Please Do Not Install Code Generated By LLMs Into GNU Packages
 
-🦞 Lobsters · ⬆️ 48 points · no comments yet · 👤 ehamberg
+🦞 Lobsters · ⬆️ 48 points · 💬 22 comments · 👤 vu3rdd
 
-A link to mathstodon.xyz titled "The story of my reward check from Don Knuth".
+A link to gnu.org titled "Please Do Not Install Code Generated By LLMs Into GNU Packages".
 
-[Discuss on Lobsters](https://lobste.rs/s/t48tin) · [Source](https://mathstodon.xyz/@byorgey/117673139818437657)
+[Discuss on Lobsters](https://lobste.rs/s/0fidy2) · [Source](https://www.gnu.org/philosophy/tentative-no-llm-code.html)
 
-*daily-tech-digest · MileFisher · 2026-12-31T09:01:03.130Z*
+*daily-tech-digest · MileFisher · 2027-01-01T09:25:23.105Z*
