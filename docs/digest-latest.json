@@ -1,145 +1,145 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
-    {
-      "id": "item?id=51138528",
-      "title": {
-        "en": "Grok 5",
-        "my": "Grok 5"
-      },
-      "sourceIcon": "hn",
-      "source": "Hacker News",
-      "score": 965,
-      "comments": 668,
-      "author": "jdoliner",
-      "url": "https://spacexsi.com/news/grok-5",
-      "discussUrl": "https://news.ycombinator.com/item?id=51138528"
-    },
     {
       "id": "item?id=51136885",
       "title": {
         "en": "River-1-Base: 2.66T-parameter open-weight model",
-        "my": "River-1-Base- 2.66T-ပါရာမီတာ ပွင့်လင်းအလေးချိန် မော်ဒယ်"
+        "my": "River-1-Base: 2.66T-parameter open-weight model"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 843,
-      "comments": 201,
+      "score": 1111,
+      "comments": 267,
       "author": "jasondavies",
       "url": "https://river.ai/river-1-base",
       "discussUrl": "https://news.ycombinator.com/item?id=51136885"
     },
     {
-      "id": "item?id=51137492",
+      "id": "item?id=51148915",
       "title": {
-        "en": "The Last Shelf – A Project to Decentralize Anna's Archive",
-        "my": "နောက်ဆုံးစင် – Anna's Archive ကို ဗဟိုချုပ်ကိုင်မှုလျှော့ချရေး စီမံကိန်းတစ်ခု"
+        "en": "TRELLIS.3",
+        "my": "TRELLIS.3"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 464,
-      "comments": 87,
-      "author": "rzk",
-      "url": "https://thelastshelf.org/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51137492"
+      "score": 789,
+      "comments": 251,
+      "author": "lasajar",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51148915"
     },
     {
-      "id": "item?id=51139415",
+      "id": "item?id=51147917",
       "title": {
-        "en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-        "my": "ရိုးသားစွာဖြစ်သော အမှားများလား သို့မဟုတ် လိမ်လည်မှုလား။ သိပ္ပံနည်းကျ စာတမ်းများအား AI စစ်ဆေးမှုများသည် မေးခွန်းပေါင်းများစွာကို မေးခွန်းထုတ်စေသည်"
+        "en": "What if the bottleneck is software demand, not supply?",
+        "my": "What if the bottleneck is software demand, not supply?"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 194,
-      "comments": 134,
-      "author": "EA-3167",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "discussUrl": "https://news.ycombinator.com/item?id=51139415"
+      "score": 584,
+      "comments": 507,
+      "author": "lokicik",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51147917"
     },
     {
-      "id": "item?id=51143884",
+      "id": "item?id=51155532",
       "title": {
-        "en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-        "my": "Codex Desktop သည် ခွဲခြမ်းစိတ်ဖြာမှုကို ပိတ်ထားသည့်အနေအထားဖြင့် ခွဲခြမ်းစိတ်ဖြာမှုများထံ Git diffs မူလအချက်အလက်များကို ပို့ပေးသည်"
+        "en": "Stewart Brand has died",
+        "my": "Stewart Brand has died"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 174,
-      "comments": 40,
-      "author": "aiunpacks",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "discussUrl": "https://news.ycombinator.com/item?id=51143884"
+      "score": 467,
+      "comments": 77,
+      "author": "loganfrederick",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=51155532"
     },
     {
-      "id": "item?id=51133521",
+      "id": "item?id=51147905",
       "title": {
-        "en": "Home Assistant, beyond the light switch",
-        "my": "Home Assistant၊ မီးခလုတ်ထက်ပို၍"
+        "en": "The frustrations of Show HN in the AI age",
+        "my": "The frustrations of Show HN in the AI age"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 171,
-      "comments": 88,
-      "author": "knz42",
-      "url": "https://dr-knz.net/ha/",
-      "discussUrl": "https://news.ycombinator.com/item?id=51133521"
+      "score": 375,
+      "comments": 224,
+      "author": "tjansen",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "discussUrl": "https://news.ycombinator.com/item?id=51147905"
     },
     {
-      "id": "item?id=51139625",
+      "id": "item?id=51148557",
       "title": {
-        "en": "Open Problems in History",
-        "my": "မှတ်တမ်းရှိ ပြဿနာများကို ဖွင့်ပါ"
+        "en": "Newer Claude seems more willing to implement user tracking",
+        "my": "Newer Claude seems more willing to implement user tracking"
       },
       "sourceIcon": "hn",
       "source": "Hacker News",
-      "score": 163,
-      "comments": 48,
-      "author": "whythismatters",
-      "url": "https://historyproblems.com/about",
-      "discussUrl": "https://news.ycombinator.com/item?id=51139625"
+      "score": 302,
+      "comments": 109,
+      "author": "ModelForge",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "discussUrl": "https://news.ycombinator.com/item?id=51148557"
     },
     {
-      "id": "qx84tq",
+      "id": "item?id=51155182",
       "title": {
-        "en": "I just stole $960 from the lemmy.1095.me spambots",
-        "my": "ကျွန်ုပ်သည် lemmy.1095.me စပမ်ဘော့များထံမှ ဒေါ်လာ ၉၆၀ ကို ခိုးယူခဲ့သည် ။"
+        "en": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "my": "174 new Polymarket accounts bet 18.6x normal before the Iran strike"
+      },
+      "sourceIcon": "hn",
+      "source": "Hacker News",
+      "score": 270,
+      "comments": 152,
+      "author": "p-s-v",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "discussUrl": "https://news.ycombinator.com/item?id=51155182"
+    },
+    {
+      "id": "ejjfrn",
+      "title": {
+        "en": "The Mac I Want is Linux",
+        "my": "The Mac I Want is Linux"
       },
       "sourceIcon": "lobsters",
       "source": "Lobsters",
-      "score": 108,
-      "comments": 6,
+      "score": 99,
+      "comments": 43,
+      "author": "wezm",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "discussUrl": "https://lobste.rs/s/ejjfrn"
+    },
+    {
+      "id": "y8xygr",
+      "title": {
+        "en": "Agents Don’t Hallucinate",
+        "my": "Agents Don’t Hallucinate"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 73,
+      "comments": 47,
+      "author": "mitsuhiko",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "discussUrl": "https://lobste.rs/s/y8xygr"
+    },
+    {
+      "id": "qudndk",
+      "title": {
+        "en": "Sysadmins: Just use RSA-4096 and stop caring",
+        "my": "Sysadmins: Just use RSA-4096 and stop caring"
+      },
+      "sourceIcon": "lobsters",
+      "source": "Lobsters",
+      "score": 57,
+      "comments": 33,
       "author": "FedericoSchonborn",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "discussUrl": "https://lobste.rs/s/qx84tq"
-    },
-    {
-      "id": "iylyjo",
-      "title": {
-        "en": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-        "my": "ZeroVer ကို တားမြစ်ခြင်းနှင့် SemVer ကို အတည်ပြုခြင်း | Gleam v1.20.0"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 100,
-      "comments": 16,
-      "author": "seafoamteal",
-      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
-      "discussUrl": "https://lobste.rs/s/iylyjo"
-    },
-    {
-      "id": "0fidy2",
-      "title": {
-        "en": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-        "my": "LLM များမှ ထုတ်ပေးသောကုဒ်ကို GNU အထုပ်များထဲသို့ မသွင်းပါနှင့်"
-      },
-      "sourceIcon": "lobsters",
-      "source": "Lobsters",
-      "score": 48,
-      "comments": 22,
-      "author": "vu3rdd",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "discussUrl": "https://lobste.rs/s/0fidy2"
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "discussUrl": "https://lobste.rs/s/qudndk"
     }
   ]
 }

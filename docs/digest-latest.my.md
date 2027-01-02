@@ -1,87 +1,87 @@
-# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2027-01-01
+# 🗞️ နေ့စဉ် နည်းပညာသတင်းများ — 2027-01-02
 
-> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 16:25 ICT တွင် ထုတ်လုပ်ခဲ့သည်
+> Hacker News နှင့် Lobsters မှ ထိပ်တန်း 10 ခု · 15:51 ICT တွင် ထုတ်လုပ်ခဲ့သည်
 
 ---
 
-1. Grok 5
+1. River-1-Base: 2.66T-parameter open-weight model
 
-🔶 Hacker News · ⬆️ 965 points · 💬 668 comments · 👤 jdoliner
+🔶 Hacker News · ⬆️ 1111 points · 💬 267 comments · 👤 jasondavies
 
-ရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရ သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး တက်ကြွသော ဆွေးနွေးမှုကြိုးတစ်ခုပါဝင်သည့် "Grok 5" ခေါင်းစဉ်ပါ spacexsi.com သို့ လင့်ခ်တစ်ခု။
-
-[Discuss on HN](https://news.ycombinator.com/item?id=51138528) · [Source](https://spacexsi.com/news/grok-5)
-
-2. River-1-Base- 2.66T-ပါရာမီတာ ပွင့်လင်းအလေးချိန် မော်ဒယ်
-
-🔶 Hacker News · ⬆️ 843 points · 💬 201 comments · 👤 jasondavies
-
-"River-1-Base: 2.66T-parameter open-weight model" ဟု ခေါင်းစဉ်တပ်ထားသော river.ai သို့ ချိတ်ဆက်ထားသည့် လင့်ခ်တစ်ခုသည် အဆိုပါ ဝဘ်ဆိုက်၏ အရှေ့စာမျက်နှာရှိ အမြင့်ဆုံးရမှတ်ရသော သတင်းများထဲမှ တစ်ခုဖြစ်ပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဆွဲဆောင်ထားသည်။
+A link to river.ai titled "River-1-Base: 2.66T-parameter open-weight model", one of the highest-scoring stories on the front page, drawing significant discussion.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=51136885) · [Source](https://river.ai/river-1-base)
 
-3. နောက်ဆုံးစင် – Anna's Archive ကို ဗဟိုချုပ်ကိုင်မှုလျှော့ချရေး စီမံကိန်းတစ်ခု
+2. TRELLIS.3
 
-🔶 Hacker News · ⬆️ 464 points · 💬 87 comments · 👤 rzk
+🔶 Hacker News · ⬆️ 789 points · 💬 251 comments · 👤 lasajar
 
-"The Last Shelf – Anna's Archive ကို ဗဟိုချုပ်ကိုင်မှုကင်းမဲ့စေမည့် ပရောဂျက်တစ်ခု" ဟူသော ခေါင်းစဉ်ပါ thelastshelf.org သို့ ချိတ်ဆက်သည့်လင့်ခ်တစ်ခု၊ ပင်မစာမျက်နှာပေါ်ရှိ လူကြိုက်များသော သတင်းတစ်ပုဒ်။
+A link to microsoft.github.io titled "TRELLIS.3", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51137492) · [Source](https://thelastshelf.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51148915) · [Source](https://microsoft.github.io/TRELLIS.3/)
 
-4. ရိုးသားစွာဖြစ်သော အမှားများလား သို့မဟုတ် လိမ်လည်မှုလား။ သိပ္ပံနည်းကျ စာတမ်းများအား AI စစ်ဆေးမှုများသည် မေးခွန်းပေါင်းများစွာကို မေးခွန်းထုတ်စေသည်
+3. What if the bottleneck is software demand, not supply?
 
-🔶 Hacker News · ⬆️ 194 points · 💬 134 comments · 👤 EA-3167
+🔶 Hacker News · ⬆️ 584 points · 💬 507 comments · 👤 lokicik
 
-"ရိုးသားသော အမှားများလား သို့မဟုတ် လိမ်လည်မှုလား။ သိပ္ပံဆိုင်ရာ စာတမ်းများ၏ AI စစ်ဆေးမှုများသည် မေးခွန်းပေါင်းများစွာကို မေးလာစေပြီး သိသာထင်ရှားသော ဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေပါသည်။
+A link to codemanship.wordpress.com titled "What if the bottleneck is software demand, not supply?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51139415) · [Source](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+[Discuss on HN](https://news.ycombinator.com/item?id=51147917) · [Source](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)
 
-5. Codex Desktop သည် ခွဲခြမ်းစိတ်ဖြာမှုကို ပိတ်ထားသည့်အနေအထားဖြင့် ခွဲခြမ်းစိတ်ဖြာမှုများထံ Git diffs မူလအချက်အလက်များကို ပို့ပေးသည်
+4. Stewart Brand has died
 
-🔶 Hacker News · ⬆️ 174 points · 💬 40 comments · 👤 aiunpacks
+🔶 Hacker News · ⬆️ 467 points · 💬 77 comments · 👤 loganfrederick
 
-"Codex Desktop သည် ခွဲခြမ်းစိတ်ဖြာမှုကို ပိတ်ထားသည့်အနေအထားဖြင့် ခွဲခြမ်းစိတ်ဖြာမှုများထံ Git diffs မူရင်းများကို ပို့ပေးသည်" ဟူသော ခေါင်းစဉ်ပါရှိသည့် github.com သို့ လင့်ခ်တစ်ခု။
+A link to nytimes.com titled "Stewart Brand has died", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51143884) · [Source](https://github.com/openai/codex/issues/71902)
+[Discuss on HN](https://news.ycombinator.com/item?id=51155532) · [Source](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
 
-6. Home Assistant၊ မီးခလုတ်ထက်ပို၍
+5. The frustrations of Show HN in the AI age
 
-🔶 Hacker News · ⬆️ 171 points · 💬 88 comments · 👤 knz42
+🔶 Hacker News · ⬆️ 375 points · 💬 224 comments · 👤 tjansen
 
-"Home Assistant၊ မီးခလုတ်ထက်ပို၍" ခေါင်းစဉ်ပါ dr-knz.net သို့ လင့်ခ်တစ်ခု။
+A link to timjansen.id titled "The frustrations of Show HN in the AI age", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51133521) · [Source](https://dr-knz.net/ha/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51147905) · [Source](https://timjansen.id/p/feed/post/21)
 
-7. မှတ်တမ်းရှိ ပြဿနာများကို ဖွင့်ပါ
+6. Newer Claude seems more willing to implement user tracking
 
-🔶 Hacker News · ⬆️ 163 points · 💬 48 comments · 👤 whythismatters
+🔶 Hacker News · ⬆️ 302 points · 💬 109 comments · 👤 ModelForge
 
-"သမိုင်းဆိုင်ရာ ဖြေရှင်းမရသေးသော ပြဿနာများ" ခေါင်းစဉ်ပါ historyproblems.com သို့ လင့်ခ်တစ်ခု။
+A link to lesswrong.com titled "Newer Claude seems more willing to implement user tracking", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51139625) · [Source](https://historyproblems.com/about)
+[Discuss on HN](https://news.ycombinator.com/item?id=51148557) · [Source](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)
 
-8. ကျွန်ုပ်သည် lemmy.1095.me စပမ်ဘော့များထံမှ ဒေါ်လာ ၉၆၀ ကို ခိုးယူခဲ့သည် ။
+7. 174 new Polymarket accounts bet 18.6x normal before the Iran strike
 
-🦞 Lobsters · ⬆️ 108 points · 💬 6 comments · 👤 FedericoSchonborn
+🔶 Hacker News · ⬆️ 270 points · 💬 152 comments · 👤 p-s-v
 
-"ကျွန်ုပ်သည် lemmy.1095.me စပမ်ဘော့များထံမှ ဒေါ်လာ 960 ကို ခိုးယူခဲ့သည်" ဟု ခေါင်းစဉ်တပ်ထားသော fedia.io သို့ လင့်ခ်တစ်ခု။
+A link to petervijeh.com titled "174 new Polymarket accounts bet 18.6x normal before the Iran strike", a popular story on the front page, drawing significant discussion.
 
-[Discuss on Lobsters](https://lobste.rs/s/qx84tq) · [Source](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
+[Discuss on HN](https://news.ycombinator.com/item?id=51155182) · [Source](https://www.petervijeh.com/projects/iran-strike)
 
-9. ZeroVer ကို တားမြစ်ခြင်းနှင့် SemVer ကို အတည်ပြုခြင်း | Gleam v1.20.0
+8. The Mac I Want is Linux
 
-🦞 Lobsters · ⬆️ 100 points · 💬 16 comments · 👤 seafoamteal
+🦞 Lobsters · ⬆️ 99 points · 💬 43 comments · 👤 wezm
 
-"Banning ZeroVer နှင့် SemVer အတည်ပြုခြင်း | Gleam v1.20.0" ခေါင်းစဉ်ပါ gleam.run သို့ လင့်ခ်တစ်ခု။
+A link to ignorethecode.net titled "The Mac I Want is Linux".
 
-[Discuss on Lobsters](https://lobste.rs/s/iylyjo) · [Source](https://gleam.run/news/banning-zerover-and-verifying-semver/)
+[Discuss on Lobsters](https://lobste.rs/s/ejjfrn) · [Source](https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/)
 
-10. LLM များမှ ထုတ်ပေးသောကုဒ်ကို GNU အထုပ်များထဲသို့ မသွင်းပါနှင့်
+9. Agents Don’t Hallucinate
 
-🦞 Lobsters · ⬆️ 48 points · 💬 22 comments · 👤 vu3rdd
+🦞 Lobsters · ⬆️ 73 points · 💬 47 comments · 👤 mitsuhiko
 
-"LLM များမှ ဖန်တီးထားသောကုဒ်ကို GNU အထုပ်များထဲသို့ မသွင်းပါနှင့်" ဟူသော ခေါင်းစဉ်ပါ gnu.org သို့ ချိတ်ဆက်သည့်လင့်ခ်။
+A link to lucumr.pocoo.org titled "Agents Don’t Hallucinate".
 
-[Discuss on Lobsters](https://lobste.rs/s/0fidy2) · [Source](https://www.gnu.org/philosophy/tentative-no-llm-code.html)
+[Discuss on Lobsters](https://lobste.rs/s/y8xygr) · [Source](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)
 
-*daily-tech-digest · MileFisher · 2027-01-01T09:25:23.105Z*
+10. Sysadmins: Just use RSA-4096 and stop caring
+
+🦞 Lobsters · ⬆️ 57 points · 💬 33 comments · 👤 FedericoSchonborn
+
+A link to just-use-rsa-4096-and-stop-caring.com titled "Sysadmins: Just use RSA-4096 and stop caring".
+
+[Discuss on Lobsters](https://lobste.rs/s/qudndk) · [Source](https://just-use-rsa-4096-and-stop-caring.com/)
+
+*daily-tech-digest · MileFisher · 2027-01-02T08:51:26.509Z*

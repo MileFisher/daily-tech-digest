@@ -1,87 +1,87 @@
-# 🗞️ Daily Tech Digest — 2027-01-01
+# 🗞️ Daily Tech Digest — 2027-01-02
 
-> Top 10 stories from Hacker News & Lobsters · Generated 16:25 ICT
+> Top 10 stories from Hacker News & Lobsters · Generated 15:51 ICT
 
 ---
 
-1. Grok 5
+1. River-1-Base: 2.66T-parameter open-weight model
 
-🔶 Hacker News · ⬆️ 965 points · 💬 668 comments · 👤 jdoliner
-
-A link to spacexsi.com titled "Grok 5", one of the highest-scoring stories on the front page, with an active discussion thread.
-
-[Discuss on HN](https://news.ycombinator.com/item?id=51138528) · [Source](https://spacexsi.com/news/grok-5)
-
-2. River-1-Base: 2.66T-parameter open-weight model
-
-🔶 Hacker News · ⬆️ 843 points · 💬 201 comments · 👤 jasondavies
+🔶 Hacker News · ⬆️ 1111 points · 💬 267 comments · 👤 jasondavies
 
 A link to river.ai titled "River-1-Base: 2.66T-parameter open-weight model", one of the highest-scoring stories on the front page, drawing significant discussion.
 
 [Discuss on HN](https://news.ycombinator.com/item?id=51136885) · [Source](https://river.ai/river-1-base)
 
-3. The Last Shelf – A Project to Decentralize Anna's Archive
+2. TRELLIS.3
 
-🔶 Hacker News · ⬆️ 464 points · 💬 87 comments · 👤 rzk
+🔶 Hacker News · ⬆️ 789 points · 💬 251 comments · 👤 lasajar
 
-A link to thelastshelf.org titled "The Last Shelf – A Project to Decentralize Anna's Archive", a popular story on the front page.
+A link to microsoft.github.io titled "TRELLIS.3", one of the highest-scoring stories on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51137492) · [Source](https://thelastshelf.org/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51148915) · [Source](https://microsoft.github.io/TRELLIS.3/)
 
-4. Honest errors or fraud? AI audits of scientific papers raise host of questions
+3. What if the bottleneck is software demand, not supply?
 
-🔶 Hacker News · ⬆️ 194 points · 💬 134 comments · 👤 EA-3167
+🔶 Hacker News · ⬆️ 584 points · 💬 507 comments · 👤 lokicik
 
-A link to science.org titled "Honest errors or fraud? AI audits of scientific papers raise host of questions", drawing significant discussion.
+A link to codemanship.wordpress.com titled "What if the bottleneck is software demand, not supply?", one of the highest-scoring stories on the front page, with an active discussion thread.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51139415) · [Source](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+[Discuss on HN](https://news.ycombinator.com/item?id=51147917) · [Source](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)
 
-5. Codex Desktop sends raw Git diffs to analytics with analytics disabled
+4. Stewart Brand has died
 
-🔶 Hacker News · ⬆️ 174 points · 💬 40 comments · 👤 aiunpacks
+🔶 Hacker News · ⬆️ 467 points · 💬 77 comments · 👤 loganfrederick
 
-A link to github.com titled "Codex Desktop sends raw Git diffs to analytics with analytics disabled".
+A link to nytimes.com titled "Stewart Brand has died", a popular story on the front page.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51143884) · [Source](https://github.com/openai/codex/issues/71902)
+[Discuss on HN](https://news.ycombinator.com/item?id=51155532) · [Source](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
 
-6. Home Assistant, beyond the light switch
+5. The frustrations of Show HN in the AI age
 
-🔶 Hacker News · ⬆️ 171 points · 💬 88 comments · 👤 knz42
+🔶 Hacker News · ⬆️ 375 points · 💬 224 comments · 👤 tjansen
 
-A link to dr-knz.net titled "Home Assistant, beyond the light switch".
+A link to timjansen.id titled "The frustrations of Show HN in the AI age", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51133521) · [Source](https://dr-knz.net/ha/)
+[Discuss on HN](https://news.ycombinator.com/item?id=51147905) · [Source](https://timjansen.id/p/feed/post/21)
 
-7. Open Problems in History
+6. Newer Claude seems more willing to implement user tracking
 
-🔶 Hacker News · ⬆️ 163 points · 💬 48 comments · 👤 whythismatters
+🔶 Hacker News · ⬆️ 302 points · 💬 109 comments · 👤 ModelForge
 
-A link to historyproblems.com titled "Open Problems in History".
+A link to lesswrong.com titled "Newer Claude seems more willing to implement user tracking", a popular story on the front page, drawing significant discussion.
 
-[Discuss on HN](https://news.ycombinator.com/item?id=51139625) · [Source](https://historyproblems.com/about)
+[Discuss on HN](https://news.ycombinator.com/item?id=51148557) · [Source](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)
 
-8. I just stole $960 from the lemmy.1095.me spambots
+7. 174 new Polymarket accounts bet 18.6x normal before the Iran strike
 
-🦞 Lobsters · ⬆️ 108 points · 💬 6 comments · 👤 FedericoSchonborn
+🔶 Hacker News · ⬆️ 270 points · 💬 152 comments · 👤 p-s-v
 
-A link to fedia.io titled "I just stole $960 from the lemmy.1095.me spambots".
+A link to petervijeh.com titled "174 new Polymarket accounts bet 18.6x normal before the Iran strike", a popular story on the front page, drawing significant discussion.
 
-[Discuss on Lobsters](https://lobste.rs/s/qx84tq) · [Source](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
+[Discuss on HN](https://news.ycombinator.com/item?id=51155182) · [Source](https://www.petervijeh.com/projects/iran-strike)
 
-9. Banning ZeroVer and verifying SemVer | Gleam v1.20.0
+8. The Mac I Want is Linux
 
-🦞 Lobsters · ⬆️ 100 points · 💬 16 comments · 👤 seafoamteal
+🦞 Lobsters · ⬆️ 99 points · 💬 43 comments · 👤 wezm
 
-A link to gleam.run titled "Banning ZeroVer and verifying SemVer | Gleam v1.20.0".
+A link to ignorethecode.net titled "The Mac I Want is Linux".
 
-[Discuss on Lobsters](https://lobste.rs/s/iylyjo) · [Source](https://gleam.run/news/banning-zerover-and-verifying-semver/)
+[Discuss on Lobsters](https://lobste.rs/s/ejjfrn) · [Source](https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/)
 
-10. Please Do Not Install Code Generated By LLMs Into GNU Packages
+9. Agents Don’t Hallucinate
 
-🦞 Lobsters · ⬆️ 48 points · 💬 22 comments · 👤 vu3rdd
+🦞 Lobsters · ⬆️ 73 points · 💬 47 comments · 👤 mitsuhiko
 
-A link to gnu.org titled "Please Do Not Install Code Generated By LLMs Into GNU Packages".
+A link to lucumr.pocoo.org titled "Agents Don’t Hallucinate".
 
-[Discuss on Lobsters](https://lobste.rs/s/0fidy2) · [Source](https://www.gnu.org/philosophy/tentative-no-llm-code.html)
+[Discuss on Lobsters](https://lobste.rs/s/y8xygr) · [Source](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)
 
-*daily-tech-digest · MileFisher · 2027-01-01T09:25:23.105Z*
+10. Sysadmins: Just use RSA-4096 and stop caring
+
+🦞 Lobsters · ⬆️ 57 points · 💬 33 comments · 👤 FedericoSchonborn
+
+A link to just-use-rsa-4096-and-stop-caring.com titled "Sysadmins: Just use RSA-4096 and stop caring".
+
+[Discuss on Lobsters](https://lobste.rs/s/qudndk) · [Source](https://just-use-rsa-4096-and-stop-caring.com/)
+
+*daily-tech-digest · MileFisher · 2027-01-02T08:51:26.509Z*
